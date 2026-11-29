@@ -28,6 +28,7 @@
     "Korm's Belt": "NextNodes",
     "SolNode181": "InternalName",
     "CrewBattleNode519": "InternalName",
+    "Effervo/Quotes": "Quotes",
     "SolNode713": "InternalName",
     "CrewBattleNode526": "InternalName",
     "SolNode719": "InternalName",
@@ -856,12 +857,12 @@
     "25.7": "Introduced",
     "26": "Introduced",
     "Isleweaver": "Link",
+    "IsleweaverMission.png": "Image",
     "Orokin Derelict": "Tileset",
     "Rathuum2": "DropTableAlias",
-    "CrewBattleNode543": "InternalName",
     "Fortuna/Quotes": "Quotes",
     "Disruption/Quotes": "Quotes",
-    "The Fragmented/Quotes": "Quotes",
+    "CrewBattleNode543": "InternalName",
     "The Sergeant": "Boss",
     "SolNode854": "InternalName",
     "SolNode717": "InternalName",
@@ -1351,7 +1352,7 @@
       "Link": "Neptune Proxima"
     },
     "The Icebind": {
-      "LocationNote": "*[[Yuvan Peak]], [[Earth]]; talk to [[Cephalon Melica]]; Must complete [[Angels in the Zariman]] quest, [[Whispers in the Walls]] quest, and unlocked [[Elite Archimedea]] to access.",
+      "LocationNote": "*[[Yuvan Peak]], [[Earth]]; talk to [[Cephalon Melica]]; Must complete [[Angels of the Zariman]] quest, [[Whispers in the Walls]] quest, and unlocked [[Elite Archimedea]] to access.",
       "Name": "The Icebind",
       "Link": "The Icebind"
     },
@@ -11538,7 +11539,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -11629,6 +11630,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -23813,7 +23815,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -23904,6 +23906,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -33779,7 +33782,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -33804,6 +33807,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -48468,7 +48472,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -48561,6 +48565,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -55055,6 +55060,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -55218,7 +55224,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -65642,6 +65648,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -69754,7 +69761,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -76723,7 +76730,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -84525,6 +84532,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -88854,7 +88862,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -93028,6 +93036,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -96972,6 +96981,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -105286,6 +105296,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -107858,7 +107869,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -111642,6 +111653,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -114910,7 +114922,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -123646,6 +123658,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -123681,7 +123694,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -129308,7 +129321,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -129366,6 +129379,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -145387,6 +145401,42 @@
           "FighterMinLevel": 55
         }
       ],
+      "Effervo/Quotes": [
+        {
+          "MasteryExp": 0,
+          "FactionImage": "TheFragmentedSuzerain.png",
+          "Requirements": "Must have [[Whispers in the Walls]] completed to access",
+          "IsCrossfire": false,
+          "Enemy": "The Murmur",
+          "Boss": "The Fragmented",
+          "MaxLevel": 60,
+          "DropTableAlias": "The Fragmented",
+          "Planet": "Deimos",
+          "InternalName": "SolNode715",
+          "Tileset": "Albrecht's Laboratories",
+          "Type": "Assassination",
+          "Link": "Effervo",
+          "Id": 325,
+          "Quotes": "Effervo/Quotes",
+          "CreditReward": 6400,
+          "IsDarkSector": false,
+          "PreviousNodes": [
+            "Sanctum Anatomica"
+          ],
+          "IsTracked": false,
+          "Name": "Effervo",
+          "Introduced": "35",
+          "Drops": {},
+          "RegionResources": [
+            "Nano Spores",
+            "Mutagen Sample",
+            "Orokin Cell",
+            "Neurodes"
+          ],
+          "MinLevel": 55,
+          "Pic": "TheFragmentedSuzerain.png"
+        }
+      ],
       "Mutalist Alad V/Quotes": [
         {
           "MasteryExp": 0,
@@ -147005,38 +147055,6 @@
           "Name": "The Guilty"
         }
       ],
-      "The Kuva Wytch/Quotes": [
-        {
-          "MasteryExp": 0,
-          "FactionImage": "IconCorpusB.svg",
-          "Requirements": "Must have [[Jade Shadows]] completed",
-          "IsCrossfire": false,
-          "FighterMaxLevel": 60,
-          "Enemy": "Corpus",
-          "Image": "GarudaShip.png",
-          "MaxLevel": 70,
-          "DropTableAlias": "UranusProximaTheKuvaWytch",
-          "Planet": "Uranus Proxima",
-          "AdditionalCreditReward": 0,
-          "InternalName": "CrewBattleNode560",
-          "Tileset": "Free Space",
-          "IsRailjack": true,
-          "Type": "Skirmish + Assassinate",
-          "ExtraDropTableAlias": "UranusProximaExtra",
-          "Link": "The Kuva Wytch",
-          "Id": 342,
-          "IsDarkSector": false,
-          "CreditReward": 7400,
-          "Introduced": "43",
-          "Objectives": 0,
-          "MaxFighters": 0,
-          "Name": "The Kuva Wytch",
-          "MaxCrewships": 0,
-          "Quotes": "The Kuva Wytch/Quotes",
-          "MinLevel": 65,
-          "FighterMinLevel": 55
-        }
-      ],
       "Interception/Quotes": [
         {
           "MasteryExp": 20,
@@ -148209,6 +148227,38 @@
           "Name": "Chrysalith"
         }
       ],
+      "The Kuva Wytch/Quotes": [
+        {
+          "MasteryExp": 0,
+          "FactionImage": "IconCorpusB.svg",
+          "Requirements": "Must have [[Jade Shadows]] completed",
+          "IsCrossfire": false,
+          "FighterMaxLevel": 60,
+          "Enemy": "Corpus",
+          "Image": "GarudaShip.png",
+          "MaxLevel": 70,
+          "DropTableAlias": "UranusProximaTheKuvaWytch",
+          "Planet": "Uranus Proxima",
+          "AdditionalCreditReward": 0,
+          "InternalName": "CrewBattleNode560",
+          "Tileset": "Free Space",
+          "IsRailjack": true,
+          "Type": "Skirmish + Assassinate",
+          "ExtraDropTableAlias": "UranusProximaExtra",
+          "Link": "The Kuva Wytch",
+          "Id": 342,
+          "IsDarkSector": false,
+          "CreditReward": 7400,
+          "Introduced": "43",
+          "Objectives": 0,
+          "MaxFighters": 0,
+          "Name": "The Kuva Wytch",
+          "MaxCrewships": 0,
+          "Quotes": "The Kuva Wytch/Quotes",
+          "MinLevel": 65,
+          "FighterMinLevel": 55
+        }
+      ],
       "Survival/Quotes#Scaldra": [
         {
           "MasteryExp": 0,
@@ -148238,37 +148288,6 @@
           ],
           "Introduced": "38",
           "Name": "Mischta Ramparts"
-        }
-      ],
-      "Legacyte Harvest/Quotes": [
-        {
-          "MasteryExp": 0,
-          "FactionImage": "TechrotIcon.png",
-          "Requirements": "Must have [[The Hex (Quest)]] completed to access",
-          "IsCrossfire": false,
-          "Enemy": "Techrot",
-          "MaxLevel": 70,
-          "DropTableAlias": "1999LegacyteHarvest",
-          "Planet": "H\u00f6llvania",
-          "InternalName": "SolNode850",
-          "Tileset": "H\u00f6llvania",
-          "Quotes": "Legacyte Harvest/Quotes",
-          "Link": "K\u00f6binn West",
-          "Id": 338,
-          "CreditReward": 7400,
-          "IsTracked": true,
-          "MinLevel": 65,
-          "IsDarkSector": false,
-          "Type": "Legacyte Harvest",
-          "RegionResources": [
-            "H\u00f6llvanian Pitchweave Fragment",
-            "Experimental Arc-Relay",
-            "Efervon Sample",
-            "Techrot Chitin",
-            "Techrot Motherboard"
-          ],
-          "Introduced": "38",
-          "Name": "K\u00f6binn West"
         }
       ],
       "Relay/Quotes": [
@@ -148414,6 +148433,64 @@
           "Name": "Kronia Relay"
         }
       ],
+      "Legacyte Harvest/Quotes": [
+        {
+          "MasteryExp": 0,
+          "FactionImage": "TechrotIcon.png",
+          "Requirements": "Must have [[The Hex (Quest)]] completed to access",
+          "IsCrossfire": false,
+          "Enemy": "Techrot",
+          "MaxLevel": 70,
+          "DropTableAlias": "1999LegacyteHarvest",
+          "Planet": "H\u00f6llvania",
+          "InternalName": "SolNode850",
+          "Tileset": "H\u00f6llvania",
+          "Quotes": "Legacyte Harvest/Quotes",
+          "Link": "K\u00f6binn West",
+          "Id": 338,
+          "CreditReward": 7400,
+          "IsTracked": true,
+          "MinLevel": 65,
+          "IsDarkSector": false,
+          "Type": "Legacyte Harvest",
+          "RegionResources": [
+            "H\u00f6llvanian Pitchweave Fragment",
+            "Experimental Arc-Relay",
+            "Efervon Sample",
+            "Techrot Chitin",
+            "Techrot Motherboard"
+          ],
+          "Introduced": "38",
+          "Name": "K\u00f6binn West"
+        }
+      ],
+      "Void Armageddon/Quotes": [
+        {
+          "MasteryExp": 0,
+          "FactionImage": "IconGrineerOrCorpus.png",
+          "Requirements": "Must have [[Angels of the Zariman]] completed to access",
+          "IsCrossfire": false,
+          "Enemy": "Grineer or Corpus",
+          "MaxLevel": 55,
+          "DropTableAlias": "VoidArmageddon",
+          "Planet": "Zariman",
+          "InternalName": "SolNode233",
+          "Tileset": "Zariman (Tileset)",
+          "Quotes": "Void Armageddon/Quotes",
+          "Link": "Oro Works",
+          "Id": 314,
+          "CreditReward": 5900,
+          "PreviousNodes": [
+            "Chrysalith"
+          ],
+          "Type": "Void Armageddon",
+          "MinLevel": 50,
+          "IsDarkSector": false,
+          "IsTracked": true,
+          "Introduced": "31.5",
+          "Name": "Oro Works"
+        }
+      ],
       "Survival/Quotes#Techrot": [
         {
           "MasteryExp": 0,
@@ -148443,33 +148520,6 @@
           ],
           "Introduced": "38",
           "Name": "Old Konderuk"
-        }
-      ],
-      "Void Armageddon/Quotes": [
-        {
-          "MasteryExp": 0,
-          "FactionImage": "IconGrineerOrCorpus.png",
-          "Requirements": "Must have [[Angels of the Zariman]] completed to access",
-          "IsCrossfire": false,
-          "Enemy": "Grineer or Corpus",
-          "MaxLevel": 55,
-          "DropTableAlias": "VoidArmageddon",
-          "Planet": "Zariman",
-          "InternalName": "SolNode233",
-          "Tileset": "Zariman (Tileset)",
-          "Quotes": "Void Armageddon/Quotes",
-          "Link": "Oro Works",
-          "Id": 314,
-          "CreditReward": 5900,
-          "PreviousNodes": [
-            "Chrysalith"
-          ],
-          "Type": "Void Armageddon",
-          "MinLevel": 50,
-          "IsDarkSector": false,
-          "IsTracked": true,
-          "Introduced": "31.5",
-          "Name": "Oro Works"
         }
       ],
       "Victory Plaza/Quotes": [
@@ -148504,6 +148554,36 @@
           ],
           "MinLevel": 65,
           "Pic": "H-09-Efervon-Tank-Icon.png"
+        }
+      ],
+      "H\u00f6llvania Central Mall/Quotes": [
+        {
+          "MasteryExp": 0,
+          "FactionImage": "IconTenno.png",
+          "Requirements": "Must have [[The Hex (Quest)]] completed to access",
+          "IsCrossfire": false,
+          "Enemy": "Tenno",
+          "MaxLevel": 0,
+          "Introduced": "38",
+          "Planet": "H\u00f6llvania",
+          "InternalName": "1999Hub",
+          "Tileset": "H\u00f6llvania",
+          "Quotes": "H\u00f6llvania Central Mall/Quotes",
+          "Link": "H\u00f6llvania Central Mall",
+          "Id": 21,
+          "CreditReward": 0,
+          "MinLevel": 0,
+          "Type": "Hub",
+          "IsDarkSector": false,
+          "RegionResources": [
+            "H\u00f6llvanian Pitchweave Fragment",
+            "Experimental Arc-Relay",
+            "Efervon Sample",
+            "Techrot Chitin",
+            "Techrot Motherboard"
+          ],
+          "IsTracked": false,
+          "Name": "H\u00f6llvania Central Mall"
         }
       ],
       "Faceoff/Quotes": [
@@ -148566,36 +148646,6 @@
           "Name": "Vehrvod District"
         }
       ],
-      "H\u00f6llvania Central Mall/Quotes": [
-        {
-          "MasteryExp": 0,
-          "FactionImage": "IconTenno.png",
-          "Requirements": "Must have [[The Hex (Quest)]] completed to access",
-          "IsCrossfire": false,
-          "Enemy": "Tenno",
-          "MaxLevel": 0,
-          "Introduced": "38",
-          "Planet": "H\u00f6llvania",
-          "InternalName": "1999Hub",
-          "Tileset": "H\u00f6llvania",
-          "Quotes": "H\u00f6llvania Central Mall/Quotes",
-          "Link": "H\u00f6llvania Central Mall",
-          "Id": 21,
-          "CreditReward": 0,
-          "MinLevel": 0,
-          "Type": "Hub",
-          "IsDarkSector": false,
-          "RegionResources": [
-            "H\u00f6llvanian Pitchweave Fragment",
-            "Experimental Arc-Relay",
-            "Efervon Sample",
-            "Techrot Chitin",
-            "Techrot Motherboard"
-          ],
-          "IsTracked": false,
-          "Name": "H\u00f6llvania Central Mall"
-        }
-      ],
       "Void Cascade/Quotes": [
         {
           "MasteryExp": 0,
@@ -148621,45 +148671,6 @@
           "IsTracked": true,
           "Introduced": "31.5",
           "Name": "Tuvul Commons"
-        }
-      ],
-      "Raptors/Quotes": [
-        {
-          "MasteryExp": 138,
-          "FactionImage": "Raptor_sigil_b.png",
-          "IsDarkSector": false,
-          "IsCrossfire": false,
-          "Enemy": "Corpus",
-          "Boss": "Raptors",
-          "MaxLevel": 23,
-          "DropTableAlias": "Raptor",
-          "Planet": "Europa",
-          "InternalName": "SolNode210",
-          "Tileset": "Corpus Ice Planet",
-          "Type": "Assassination",
-          "Link": "Naamah",
-          "Id": 166,
-          "CreditReward": 3000,
-          "Quotes": "Raptors/Quotes",
-          "NextNodes": [
-            "Armaros"
-          ],
-          "IsTracked": true,
-          "Name": "Naamah",
-          "PreviousNodes": [
-            "Kokabiel"
-          ],
-          "Drops": [
-            "Nova"
-          ],
-          "RegionResources": [
-            "Morphics",
-            "Rubedo",
-            "Fieldron Sample",
-            "Control Module"
-          ],
-          "MinLevel": 21,
-          "Pic": "Raptor_sigil_b.png"
         }
       ],
       "Defense/Quotes": [
@@ -149687,30 +149698,43 @@
           "FighterMinLevel": 20
         }
       ],
-      "Isleweaver/Quotes": [
+      "Raptors/Quotes": [
         {
-          "MasteryExp": 0,
-          "FactionImage": "MurmurIcon.png",
-          "Requirements": "Must have [[The Hex]] completed to access",
-          "IsCrossfire": false,
-          "Enemy": "The Murmur",
-          "MaxLevel": 62,
-          "DropTableAlias": "Isleweaver",
-          "Planet": "Duviri",
-          "InternalName": "SolNode236",
-          "Tileset": "Duviri",
-          "IsHidden": true,
-          "Type": "Free Roam",
-          "Link": "Isleweaver",
-          "Id": 328,
-          "CreditReward": 0,
-          "Quotes": "Isleweaver/Quotes",
+          "MasteryExp": 138,
+          "FactionImage": "Raptor_sigil_b.png",
           "IsDarkSector": false,
-          "Name": "Isleweaver",
+          "IsCrossfire": false,
+          "Enemy": "Corpus",
+          "Boss": "Raptors",
+          "MaxLevel": 23,
+          "DropTableAlias": "Raptor",
+          "Planet": "Europa",
+          "InternalName": "SolNode210",
+          "Tileset": "Corpus Ice Planet",
+          "Type": "Assassination",
+          "Link": "Naamah",
+          "Id": 166,
+          "CreditReward": 3000,
+          "Quotes": "Raptors/Quotes",
+          "NextNodes": [
+            "Armaros"
+          ],
           "IsTracked": true,
-          "Introduced": "39",
-          "MinLevel": 60,
-          "Pic": "MurmurIcon.png"
+          "Name": "Naamah",
+          "PreviousNodes": [
+            "Kokabiel"
+          ],
+          "Drops": [
+            "Nova"
+          ],
+          "RegionResources": [
+            "Morphics",
+            "Rubedo",
+            "Fieldron Sample",
+            "Control Module"
+          ],
+          "MinLevel": 21,
+          "Pic": "Raptor_sigil_b.png"
         }
       ],
       "Empyrean/Quotes": [
@@ -151038,40 +151062,31 @@
           "FighterMinLevel": 40
         }
       ],
-      "The Fragmented/Quotes": [
+      "Isleweaver/Quotes": [
         {
           "MasteryExp": 0,
-          "FactionImage": "TheFragmentedSuzerain.png",
-          "Requirements": "Must have [[Whispers in the Walls]] completed to access",
+          "FactionImage": "MurmurIcon.png",
+          "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
-          "Boss": "The Fragmented",
-          "MaxLevel": 60,
-          "DropTableAlias": "The Fragmented",
-          "Planet": "Deimos",
-          "InternalName": "SolNode715",
-          "Tileset": "Albrecht's Laboratories",
-          "Type": "Assassination",
-          "Link": "Effervo",
-          "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
-          "CreditReward": 6400,
+          "Image": "IsleweaverMission.png",
+          "MaxLevel": 62,
+          "DropTableAlias": "Isleweaver",
+          "Planet": "Duviri",
+          "InternalName": "SolNode236",
+          "Tileset": "Duviri",
+          "IsHidden": true,
+          "Type": "Free Roam",
+          "Link": "Isleweaver",
+          "Id": 328,
+          "CreditReward": 0,
+          "Quotes": "Isleweaver/Quotes",
           "IsDarkSector": false,
-          "PreviousNodes": [
-            "Sanctum Anatomica"
-          ],
-          "IsTracked": false,
-          "Name": "Effervo",
-          "Introduced": "35",
-          "Drops": {},
-          "RegionResources": [
-            "Nano Spores",
-            "Mutagen Sample",
-            "Orokin Cell",
-            "Neurodes"
-          ],
-          "MinLevel": 55,
-          "Pic": "TheFragmentedSuzerain.png"
+          "Name": "Isleweaver",
+          "IsTracked": true,
+          "Introduced": "39",
+          "MinLevel": 60,
+          "Pic": "MurmurIcon.png"
         }
       ],
       "Deepmines/Quotes": [
@@ -158074,7 +158089,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -166558,6 +166573,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -181201,7 +181217,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -181266,6 +181282,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -183880,31 +183897,31 @@
           "Name": "The Guilty"
         }
       ],
-      "Tau12MinHunhullus.png": [
+      "IsleweaverMission.png": [
         {
           "MasteryExp": 0,
-          "FactionImage": "Hunhullus.png",
-          "Requirements": "Must have [[The Old Peace]] completed to access",
+          "FactionImage": "MurmurIcon.png",
+          "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
-          "Enemy": "Anarchs",
-          "Image": "Tau12MinHunhullus.png",
-          "MaxLevel": 70,
-          "DropTableAlias": "Recall: Hunhullus",
-          "Planet": "Dark Refractory",
-          "InternalName": "SolNode250",
-          "Tileset": "Perita",
-          "Type": "The Perita Rebellion",
-          "Link": "The Perita Rebellion",
-          "Id": 345,
-          "CreditReward": 7400,
-          "Introduced": "41",
+          "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
+          "MaxLevel": 62,
+          "DropTableAlias": "Isleweaver",
+          "Planet": "Duviri",
+          "InternalName": "SolNode236",
+          "Tileset": "Duviri",
+          "IsHidden": true,
+          "Type": "Free Roam",
+          "Link": "Isleweaver",
+          "Id": 328,
+          "CreditReward": 0,
+          "Quotes": "Isleweaver/Quotes",
           "IsDarkSector": false,
-          "Quotes": "The Perita Rebellion/Quotes",
-          "Name": "Recall: Hunhullus",
-          "Boss": "Hunhullus",
+          "Name": "Isleweaver",
           "IsTracked": true,
-          "MinLevel": 65,
-          "Pic": "Hunhullus.png"
+          "Introduced": "39",
+          "MinLevel": 60,
+          "Pic": "MurmurIcon.png"
         }
       ],
       "FolliesHuntEntrance.jpg": [
@@ -183938,6 +183955,33 @@
           ],
           "MinLevel": 35,
           "Quotes": "Follie's Hunt/Quotes"
+        }
+      ],
+      "Tau12MinHunhullus.png": [
+        {
+          "MasteryExp": 0,
+          "FactionImage": "Hunhullus.png",
+          "Requirements": "Must have [[The Old Peace]] completed to access",
+          "IsCrossfire": false,
+          "Enemy": "Anarchs",
+          "Image": "Tau12MinHunhullus.png",
+          "MaxLevel": 70,
+          "DropTableAlias": "Recall: Hunhullus",
+          "Planet": "Dark Refractory",
+          "InternalName": "SolNode250",
+          "Tileset": "Perita",
+          "Type": "The Perita Rebellion",
+          "Link": "The Perita Rebellion",
+          "Id": 345,
+          "CreditReward": 7400,
+          "Introduced": "41",
+          "IsDarkSector": false,
+          "Quotes": "The Perita Rebellion/Quotes",
+          "Name": "Recall: Hunhullus",
+          "Boss": "Hunhullus",
+          "IsTracked": true,
+          "MinLevel": 65,
+          "Pic": "Hunhullus.png"
         }
       ],
       "Plains of Eidolon.png": [
@@ -184766,7 +184810,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -184858,6 +184902,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -191177,7 +191222,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -197779,6 +197824,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -214772,7 +214818,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -214867,6 +214913,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -216567,7 +216614,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -225889,6 +225936,7 @@
           "Requirements": "Must have [[The Hex]] completed to access",
           "IsCrossfire": false,
           "Enemy": "The Murmur",
+          "Image": "IsleweaverMission.png",
           "MaxLevel": 62,
           "DropTableAlias": "Isleweaver",
           "Planet": "Duviri",
@@ -228913,7 +228961,7 @@
           "Type": "Assassination",
           "Link": "Effervo",
           "Id": 325,
-          "Quotes": "The Fragmented/Quotes",
+          "Quotes": "Effervo/Quotes",
           "CreditReward": 6400,
           "IsDarkSector": false,
           "PreviousNodes": [
@@ -241700,7 +241748,7 @@
       "Type": "Assassination",
       "Link": "Effervo",
       "Id": 325,
-      "Quotes": "The Fragmented/Quotes",
+      "Quotes": "Effervo/Quotes",
       "CreditReward": 6400,
       "IsDarkSector": false,
       "PreviousNodes": [
@@ -241791,6 +241839,7 @@
       "Requirements": "Must have [[The Hex]] completed to access",
       "IsCrossfire": false,
       "Enemy": "The Murmur",
+      "Image": "IsleweaverMission.png",
       "MaxLevel": 62,
       "DropTableAlias": "Isleweaver",
       "Planet": "Duviri",

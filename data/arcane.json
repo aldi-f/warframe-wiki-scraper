@@ -925,7 +925,7 @@
     },
     "Arcane Pistoleer": {
       "Type": "Warframe",
-      "Description": "On Pistol Weak Point Kill:\r\n60% chance for +102% Ammo Efficiency for 12s",
+      "Description": "On Pistol Weak Point Kill:\r\n60% chance for Infinite Ammo for 12s",
       "Link": "Arcane Pistoleer",
       "Rarity": "Rare",
       "UpgradeTypes": [
@@ -1415,7 +1415,7 @@
     },
     "Eternal Logistics": {
       "Type": "Amp",
-      "Description": "On Void Sling:\r\n+72% Amp Ammo Efficiency for 8s",
+      "Description": "On Void Sling:\r\n+75% Amp Ammo Efficiency for 8s",
       "Link": "Eternal Logistics",
       "Rarity": "Rare",
       "UpgradeTypes": [
@@ -1854,7 +1854,7 @@
       "Description": "Gain 30% Melee Damage for every 200 current Shields, up to 420%. Bonus halved for Overshields.",
       "Link": "Melee Retaliation",
       "MaxRank": 5,
-      "Rarity": "Common",
+      "Rarity": "Uncommon",
       "IsRefreshable": true,
       "Image": "MeleeRetaliation.png",
       "Name": "Melee Retaliation",
@@ -1869,7 +1869,7 @@
       "Description": "On Melee Kill: +210 Armor for 10s",
       "Link": "Melee Fortification",
       "MaxRank": 5,
-      "Rarity": "Common",
+      "Rarity": "Uncommon",
       "IsRefreshable": true,
       "Image": "MeleeFortification.png",
       "Name": "Melee Fortification",

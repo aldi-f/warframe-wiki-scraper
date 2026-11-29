@@ -33328,7 +33328,7 @@
       "Scans": 1,
       "Image": "Volt_Thumb.png",
       "Name": "Volt Specter",
-      "Faction": "Anarch",
+      "Faction": "Anarchs",
       "Planets": [
         "Earth"
       ],
@@ -33657,7 +33657,7 @@
       "Scans": 1,
       "Image": "Ember_Thumb.png",
       "Name": "Ember Specter",
-      "Faction": "Anarch",
+      "Faction": "Anarchs",
       "Planets": [
         "Jupiter"
       ],
@@ -33980,7 +33980,7 @@
       "Scans": 1,
       "Image": "Mesa_Thumb.png",
       "Name": "Mesa Specter",
-      "Faction": "Anarch",
+      "Faction": "Anarchs",
       "Planets": [
         "Pluto"
       ],
@@ -38847,10 +38847,34 @@
   },
   "H-04 Efervon Tank": {
     "General": {
+      "Actor": "",
+      "Description": "",
+      "Missions": [
+        "Assassination",
+        "Victory Plaza"
+      ],
+      "Introduced": "38",
+      "Type": "Boss",
+      "Scans": 3,
+      "Link": "H-04 Efervon Tank",
+      "Name": "H-04 Efervon Tank",
       "Image": "LasrianTank.png",
-      "Faction": "Scaldra"
+      "Abilities": {},
+      "Faction": "Scaldra",
+      "Planets": [
+        "H\u00f6llvania"
+      ],
+      "Weapons": {},
+      "InternalName": "/Lotus/Types/Enemies/WF1999Lasrian/LasrianTank/LasrianTankQuestAgent",
+      "CodexSecret": false
     },
-    "Stats": {}
+    "Stats": {
+      "ProcResists": {},
+      "Health": 18000,
+      "BaseLevel": 1,
+      "Armor": 100,
+      "Affinity": 1000
+    }
   },
   "Scaldra Jaeger": {
     "General": {
@@ -42904,7 +42928,7 @@
       "Weapons": [
         ""
       ],
-      "InternalName": "",
+      "InternalName": "/Lotus/Types/NeutralCreatures/Catbrow/CatbrowAgent",
       "Introduced": "18.5"
     },
     "Stats": {

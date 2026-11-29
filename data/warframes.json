@@ -562,61 +562,6 @@
       "Energy": 200,
       "Name": "Yareli"
     },
-    "Styanax Prime": {
-      "MaxRank": 30,
-      "Themes": "Astyanax, Hoplite, Peltast, Shield & Spear Paradox",
-      "Tactical": "Rally Point",
-      "Passive": "Styanax's critical chance increases with his shields and doubles for spearguns.",
-      "Introduced": "43",
-      "Polarities": [
-        "Vazarin",
-        "Naramon",
-        "Naramon"
-      ],
-      "FullImages": [
-        {
-          "TabName": "Full Body",
-          "Image": "StyanaxPrime.png"
-        }
-      ],
-      "InternalName": "/Lotus/Powersuits/Hoplite/StyanaxPrime",
-      "Type": "Warframe",
-      "Link": "Styanax/Prime",
-      "Health": 270,
-      "Playstyle": [
-        "Damage",
-        "Support"
-      ],
-      "CodexSecret": false,
-      "Sprint": 1,
-      "Description": "Shield of the innocent. Spear of justice. Styanax Prime holds the line in defiance of tyranny.",
-      "Conclave": false,
-      "Helmet": "StyanaxPrimeHelmet.png",
-      "Image": "StyanaxPrime_Thumb.png",
-      "AugmentShop": [
-        "Arbiters of Hexis",
-        "New Loka"
-      ],
-      "Armor": 265,
-      "Progenitor": "Cold",
-      "SquadPortrait": "StyanaxPrimeLargePortrait.png",
-      "Vaulted": false,
-      "Shield": 925,
-      "InitialEnergy": 75,
-      "SellPrice": 25000,
-      "AuraPolarity": "Naramon",
-      "Abilities": [
-        "Axios Javelin",
-        "Tharros Strike",
-        "Rally Point",
-        "Final Stand"
-      ],
-      "Sex": "Male",
-      "Mastery": 0,
-      "Portrait": "StyanaxPrime_Thumb.png",
-      "Energy": 215,
-      "Name": "Styanax Prime"
-    },
     "Yareli Prime": {
       "EnergyRank30": 315,
       "MaxRank": 30,
@@ -676,6 +621,105 @@
       "Portrait": "YareliPrime_Thumb.png",
       "Energy": 215,
       "Name": "Yareli Prime"
+    },
+    "Styanax Prime": {
+      "MaxRank": 30,
+      "Themes": "Astyanax, Hoplite, Peltast, Shield & Spear Paradox",
+      "Tactical": "Rally Point",
+      "Passive": "Styanax's critical chance increases with his shields and doubles for spearguns.",
+      "Introduced": "43",
+      "Polarities": [
+        "Vazarin",
+        "Naramon",
+        "Naramon"
+      ],
+      "FullImages": [
+        {
+          "TabName": "Full Body",
+          "Image": "StyanaxPrime.png"
+        }
+      ],
+      "InternalName": "/Lotus/Powersuits/Hoplite/StyanaxPrime",
+      "Type": "Warframe",
+      "Link": "Styanax/Prime",
+      "Health": 270,
+      "Playstyle": [
+        "Damage",
+        "Support"
+      ],
+      "CodexSecret": false,
+      "Sprint": 1,
+      "Description": "Shield of the innocent. Spear of justice. Styanax Prime holds the line in defiance of tyranny.",
+      "Conclave": false,
+      "Helmet": "StyanaxPrimeHelmet.png",
+      "Image": "StyanaxPrime_Thumb.png",
+      "AugmentShop": [
+        "Arbiters of Hexis",
+        "New Loka"
+      ],
+      "Armor": 265,
+      "Progenitor": "Cold",
+      "SquadPortrait": "StyanaxPrimeLargePortrait.png",
+      "Vaulted": false,
+      "Shield": 925,
+      "InitialEnergy": 75,
+      "SellPrice": 25000,
+      "AuraPolarity": "Naramon",
+      "Abilities": [
+        "Axios Javelin",
+        "Tharros Strike",
+        "Rally Point",
+        "Final Stand"
+      ],
+      "Sex": "Male",
+      "Mastery": 0,
+      "Portrait": "StyanaxPrime_Thumb.png",
+      "Energy": 215,
+      "Name": "Styanax Prime"
+    },
+    "Kullervo Prime": {
+      "Description": "",
+      "Conclave": false,
+      "Helmet": "KullervoPrimeHelmet.png",
+      "ShieldRank30": 0,
+      "MaxRank": 30,
+      "Themes": "Betrayal, Criminal, Daggered Dax, Knife Block",
+      "Tactical": "Storm of Ukko",
+      "Image": "KullervoPrime_Thumb.png",
+      "AugmentShop": [
+        "New Loka",
+        "Steel Meridian"
+      ],
+      "FullImages": [
+        {
+          "TabName": "Full Body",
+          "Image": "KullervoPrime.png"
+        }
+      ],
+      "InternalName": "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
+      "_IgnoreEntry": true,
+      "SquadPortrait": "KullervoPrimeLargePortrait.png",
+      "Type": "Warframe",
+      "Link": "Kullervo/Prime",
+      "Mastery": 0,
+      "Shield": 0,
+      "Portrait": "KullervoPrime_Thumb.png",
+      "SellPrice": 25000,
+      "Subsumed": "Wrathful Advance",
+      "Progenitor": "Heat",
+      "Abilities": [
+        "Wrathful Advance",
+        "Recompense",
+        "Collective Curse",
+        "Storm of Ukko"
+      ],
+      "Sex": "Male",
+      "Playstyle": [
+        "Damage"
+      ],
+      "Passive": "Kullervo boasts +75% Heavy Attack Efficiency and +100% Heavy Attack Wind Up Speed on all melee weapons.",
+      "Name": "Kullervo Prime",
+      "CodexSecret": false
     },
     "Caliban Prime": {
       "MaxRank": 30,
@@ -2475,7 +2519,7 @@
       "MaxRank": 30,
       "Themes": "Sound, Wailing Spirit",
       "Tactical": "Silence",
-      "Passive": "Weapon noises are hushed so that enemies cannot hear them.",
+      "Passive": "Banshee pierces the ears of enemies within a 20m radius when casting Abilities, applying max <DT_PUNCTURE_COLOR>Puncture Status Effect. Additionally, Banshee's weapon noise is hushed.",
       "Introduced": "19.11.5",
       "Polarities": [
         "Madurai",
@@ -2948,7 +2992,7 @@
     "Banshee": {
       "Sprint": 1.1,
       "Type": "Warframe",
-      "Description": "Banshee\u2019s call heralds death. She maintains crowd control and identifies enemy weak points with sonic attacks. Few can hold their position when struck by her force.",
+      "Description": "Banshee's call heralds death. She maintains crowd control and identifies enemy weak points with sonic attacks. Few can hold their position when struck by her force.",
       "Conclave": true,
       "Helmet": "BansheeHelmet.png",
       "Name": "Banshee",
@@ -2972,7 +3016,7 @@
       "Shield": 270,
       "Progenitor": "Electricity",
       "SquadPortrait": "BansheeLargePortrait.png",
-      "Passive": "Weapon noises are hushed so that enemies cannot hear them.",
+      "Passive": "Banshee pierces the ears of enemies within a 20m radius when casting Abilities, applying max <DT_PUNCTURE_COLOR>Puncture Status Effect. Additionally, Banshee's weapon noise is hushed.",
       "Link": "Banshee",
       "SellPrice": 10000,
       "Portrait": "Banshee_Thumb.png",
@@ -5779,7 +5823,7 @@
       "Name": "Nidus"
     },
     "Narin": {
-      "EnergyRank30": 290,
+      "EnergyRank30": 300,
       "MaxRank": 30,
       "Themes": "Blade Dancer, Red-Crowned Crane, Winter",
       "Tactical": "Hakchum",
@@ -5999,11 +6043,10 @@
       "Conclave": false,
       "Helmet": "BryskoHelmet.png",
       "MaxRank": 30,
-      "Themes": "Chimera Sentient, Detective Noir",
-      "_IgnoreEntry": true,
+      "Themes": "Chimera Sentient, Detective Noir, Gambler, Houndmaster",
       "Image": "Brysko_Thumb.png",
       "AugmentShop": {},
-      "Introduced": "TBA",
+      "_IgnoreEntry": true,
       "Armor": 0,
       "FullImages": [
         {
@@ -6024,10 +6067,10 @@
       "Polarities": {},
       "Name": "Brysko",
       "Abilities": [
-        "Brysko ability 1",
-        "Brysko ability 2",
-        "Brysko ability 3",
-        "Brysko ability 4"
+        "Deadman's Hand",
+        "Takedown",
+        "Blood Gambit",
+        "Corecracker"
       ],
       "Sex": "Male",
       "Playstyle": {},

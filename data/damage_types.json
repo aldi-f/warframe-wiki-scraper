@@ -107,7 +107,7 @@
       ],
       "Introduced": "31.5",
       "Icon": "Overguard.png",
-      "InternalName": ""
+      "InternalName": "RK_OVERGUARD"
     },
     "Kuva Grineer": {
       "Negatives": [
@@ -1190,7 +1190,7 @@
       "CSSTextColorClass": "var(--dt-default-text-color)",
       "Name": "Parried",
       "Status": [
-        "Opens enemy up to a counter-finisher"
+        "Unknown effect"
       ],
       "InternalName": "PT_PARRIED",
       "Icon": "UnidentifiedItem.png",
@@ -1234,7 +1234,7 @@
       "CSSTextColorClass": "var(--dt-default-text-color)",
       "Name": "PT_VOID",
       "Status": [
-        "Unknown; may be old version of bullet attractor (PT_RADIANT)"
+        "Resets Sentient adaptations"
       ],
       "InternalName": "PT_VOID",
       "Icon": "UnidentifiedItem.png",
@@ -1530,6 +1530,23 @@
       "Icon": "WebbedEmbraceIcon(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
+    "Bullet Attractor": {
+      "GlyphImage": "EssentialVoidGlyph.png",
+      "Link": "Damage/Void Damage",
+      "Color": "#085e50",
+      "Status": [
+        "Spawn a bullet attraction field on target"
+      ],
+      "DarkModeColor": "#15c8ab",
+      "CSSBackgroundColorClass": "var(--dt-void-background-color)",
+      "Name": "Bullet Attractor",
+      "CSSTextColorClass": "var(--dt-void-text-color)",
+      "InternalName": "PT_RADIANT",
+      "ColorBackground": "#c3dfd9",
+      "CSSBorderColorClass": "var(--dt-void-border-color)",
+      "Icon": "DmgVoidSmall64.png",
+      "ColorBorder": "#1c8d76"
+    },
     "Intoxicate": {
       "GlyphImage": "ToxinModBundleIcon.png",
       "Link": "Damage/Toxin Damage#Railjack",
@@ -1549,22 +1566,19 @@
       "Icon": "DmgToxinSmall64.png",
       "IsRailjack": true
     },
-    "Bullet Attractor": {
-      "GlyphImage": "EssentialVoidGlyph.png",
-      "Link": "Damage/Void Damage",
-      "Color": "#085e50",
+    "Countered": {
+      "Link": "Countered",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Countered",
       "Status": [
-        "Spawn a bullet attraction field on target"
+        "(Duviri) Opens enemy up to a counter-finisher"
       ],
-      "DarkModeColor": "#15c8ab",
-      "CSSBackgroundColorClass": "var(--dt-void-background-color)",
-      "Name": "Bullet Attractor",
-      "CSSTextColorClass": "var(--dt-void-text-color)",
-      "InternalName": "PT_RADIANT",
-      "ColorBackground": "#c3dfd9",
-      "CSSBorderColorClass": "var(--dt-void-border-color)",
-      "Icon": "DmgVoidSmall64.png",
-      "ColorBorder": "#1c8d76"
+      "InternalName": "PT_COUNTERED",
+      "Icon": "UnidentifiedItem.png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Confusion": {
       "GlyphImage": "EssentialRadiationGlyph.png",
@@ -1606,14 +1620,14 @@
       "ColorBorder": "#201c8d"
     },
     "Stun": {
-      "Link": "Stagger",
+      "Link": "Stun",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
       "Name": "Stun",
       "Status": [
-        "Stuns the enemy, interrupting many actions for a time"
+        "Briefly opens enemy up to a finisher"
       ],
       "InternalName": "PT_STUNNED",
       "Icon": "StunIcon_b.png",

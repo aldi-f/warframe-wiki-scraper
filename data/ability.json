@@ -408,6 +408,10 @@
       "Polarize",
       "Crush"
     ],
+    "Operator": [
+      "Energy Pulse",
+      "Transference"
+    ],
     "Railjack": [
       "Munitions Vortex",
       "Shatter Burst",
@@ -426,15 +430,16 @@
       "Chaos",
       "Absorb"
     ],
-    "Operator": [
-      "Energy Pulse",
-      "Transference"
-    ],
     "Lavos": [
       "Ophidian Bite",
       "Vial Rush",
       "Transmutation Probe",
       "Catalyze"
+    ],
+    "Orion": [
+      "Gravitic Slash",
+      "Astral Shell",
+      "Event Horizon"
     ],
     "Uriel": [
       "Infernalis",
@@ -472,10 +477,11 @@
       "Parasitic Link",
       "Ravenous"
     ],
-    "Orion": [
-      "Gravitic Slash",
-      "Astral Shell",
-      "Event Horizon"
+    "Sevagoth": [
+      "Reap",
+      "Sow",
+      "Gloom",
+      "Exalted Shadow"
     ],
     "Styanax": [
       "Axios Javelin",
@@ -495,17 +501,14 @@
       "Gravemines",
       "Guard Mode"
     ],
-    "Sevagoth": [
-      "Reap",
-      "Sow",
-      "Gloom",
-      "Exalted Shadow"
-    ],
     "Stalker": [
       "Teleport (Stalker)",
       "Marked",
       "Smoke Screen (Stalker)",
       "Punishment"
+    ],
+    "Excalibur Umbra": [
+      "Radial Howl"
     ],
     "Narin": [
       "Neote",
@@ -531,8 +534,11 @@
       "Renewal",
       "Reckoning"
     ],
-    "Excalibur Umbra": [
-      "Radial Howl"
+    "Brysko": [
+      "Deadman's Hand",
+      "Takedown",
+      "Blood Gambit",
+      "Corecracker"
     ],
     "Helminth": [
       true,
@@ -2524,6 +2530,19 @@
       "PreviewFallback": "MolecularPrimePreview.jpg",
       "Icon": "MolecularPrimeIcon(xWhite).png"
     },
+    "Takedown": {
+      "Description": "Command Brysko\u2019s trusty hound Laika to round up nearby enemies, slowly drawing them in. Damage to any ensnared foe is distributed to all those afflicted.",
+      "Cost": 0,
+      "Powersuit": "Brysko",
+      "Key": 2,
+      "CardImage": "Takedownx256.png",
+      "Name": "Takedown",
+      "Introduced": "45",
+      "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundAbility",
+      "Preview": "TakedownPreview.webm",
+      "PreviewFallback": "TakedownPreview.jpg",
+      "Icon": "TakedownIcon(xWhite).png"
+    },
     "Dread Mirror": {
       "Description": "Rip the life force from an enemy and use it as a shield that captures damage, this kills significantly weakened enemies instantly. Charge to channel the captured damage into an explosive projectile.",
       "Cost": 25,
@@ -3007,21 +3026,20 @@
       "PreviewFallback": "MassVitrifyPreview.jpg",
       "Icon": "MassVitrifyIcon(xWhite).png"
     },
-    "Parasitic Link": {
-      "Description": "Bind to a target with parasitic link. When cast on an ally, both the host and Nidus have their Ability Strength and Weapon Damage increased. Linked enemies take some of the damage inflicted on Nidus.",
-      "Cost": 25,
-      "Augments": [
-        "Parasitic Vitality"
-      ],
-      "Powersuit": "Nidus",
-      "Key": 3,
-      "CardImage": "ParasiticLinkModx256.png",
-      "Name": "Parasitic Link",
-      "Introduced": "19.5",
-      "InternalName": "/Lotus/Powersuits/Infestation/Abilities/InfestLinkAbility",
-      "Preview": "ParasiticLinkPreview.webm",
-      "PreviewFallback": "ParasiticLinkPreview.jpg",
-      "Icon": "ParasiticLinkIcon(xWhite).png"
+    "Corecracker": {
+      "Description": "Brandish the Corecracker, Brysko\u2019s devastating Exalted revolver. Kill shots spawn an oversphere that targets nearby enemies with precision blasts of <DT_SENTIENT_COLOR>Tau Damage and Status Effect.",
+      "Cost": 0,
+      "Icon": "CorecrackerIcon(xWhite).png",
+      "Powersuit": "Brysko",
+      "Key": 4,
+      "IsChanneled": true,
+      "CardImage": "Corecrackerx256.png",
+      "Name": "Corecracker",
+      "Introduced": "45",
+      "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoRevolverAbility",
+      "Preview": "CorecrackerPreview.webm",
+      "PreviewFallback": "CorecrackerPreview.jpg",
+      "Weapon": "Corecracker (Weapon)"
     },
     "Quiver": {
       "Description": "Cycle through and shoot one of four tactical arrows. Cloak creates a stationary bubble that cloaks Ivara and allies. Dashwire creates a traversable zipline. Noise emits a high-pitched sound that attracts enemies to it. Sleep temporarily puts nearby enemies into a deep slumber.",
@@ -3040,6 +3058,34 @@
       "Preview": "QuiverPreview.webm",
       "PreviewFallback": "QuiverPreview.jpg",
       "Icon": "QuiverIcon(xWhite).png"
+    },
+    "Wyrd Scythes": {
+      "Description": "Wyrd Scythes surround Dagath and seek out nearby enemies. Those struck are slowed and suffer <DT_VIRAL_COLOR>Viral Damage with a guaranteed Status Effect. The scythes also spread Doom and extend its duration.",
+      "Cost": 25,
+      "Subsumable": true,
+      "Powersuit": "Dagath",
+      "Key": 1,
+      "CardImage": "WyrdScythes.png",
+      "Name": "Wyrd Scythes",
+      "Introduced": "34",
+      "InternalName": "/Lotus/Powersuits/Dagath/Abilities/DagathVolleyAbility",
+      "Preview": "WyrdScythesPreview.webm",
+      "PreviewFallback": "WyrdScythesPreview.jpg",
+      "Icon": "WyrdScythesIcon(xWhite).png"
+    },
+    "Wrathful Advance": {
+      "Description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\r\n(HOLD) Teleport to any marked location.",
+      "Cost": 25,
+      "Subsumable": true,
+      "Powersuit": "Kullervo",
+      "Key": 1,
+      "CardImage": "WrathfulAdvance.png",
+      "Name": "Wrathful Advance",
+      "Introduced": "33.5",
+      "InternalName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
+      "Preview": "WrathfulAdvancePreview.webm",
+      "PreviewFallback": "WrathfulAdvancePreview.jpg",
+      "Icon": "WrathfulAdvanceIcon(xWhite).png"
     },
     "Desiccation": {
       "Description": "Blast enemies with a wave of cursed sand that blinds them and steals their health.",
@@ -3090,50 +3136,22 @@
       "PreviewFallback": "CelestialTwinPreview.jpg",
       "Icon": "CelestialTwinIcon(xWhite).png"
     },
-    "Wyrd Scythes": {
-      "Description": "Wyrd Scythes surround Dagath and seek out nearby enemies. Those struck are slowed and suffer <DT_VIRAL_COLOR>Viral Damage with a guaranteed Status Effect. The scythes also spread Doom and extend its duration.",
-      "Cost": 25,
-      "Subsumable": true,
-      "Powersuit": "Dagath",
-      "Key": 1,
-      "CardImage": "WyrdScythes.png",
-      "Name": "Wyrd Scythes",
-      "Introduced": "34",
-      "InternalName": "/Lotus/Powersuits/Dagath/Abilities/DagathVolleyAbility",
-      "Preview": "WyrdScythesPreview.webm",
-      "PreviewFallback": "WyrdScythesPreview.jpg",
-      "Icon": "WyrdScythesIcon(xWhite).png"
-    },
-    "Wrathful Advance": {
-      "Description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\r\n(HOLD) Teleport to any marked location.",
-      "Cost": 25,
-      "Subsumable": true,
-      "Powersuit": "Kullervo",
-      "Key": 1,
-      "CardImage": "WrathfulAdvance.png",
-      "Name": "Wrathful Advance",
-      "Introduced": "33.5",
-      "InternalName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
-      "Preview": "WrathfulAdvancePreview.webm",
-      "PreviewFallback": "WrathfulAdvancePreview.jpg",
-      "Icon": "WrathfulAdvanceIcon(xWhite).png"
-    },
-    "Shuriken": {
-      "Description": "Launches a spinning blade of pain, dealing high damage and impaling enemies to walls.",
-      "Cost": 25,
+    "Shock": {
+      "Description": "Launch a voltaic projectile that stuns and damages its target. A chain of electricity extends from the target to shock nearby enemies.",
+      "Cost": 15,
       "Augments": [
-        "Seeking Shuriken"
+        "Shock Trooper"
       ],
       "Subsumable": true,
-      "Powersuit": "Ash",
+      "Powersuit": "Volt",
       "Key": 1,
-      "CardImage": "ShurikenModx256.png",
-      "Name": "Shuriken",
-      "Introduced": "Vanilla",
-      "InternalName": "/Lotus/Powersuits/Ninja/Abilities/GlaiveAbility",
-      "Preview": "ShurikenPreview.webm",
-      "PreviewFallback": "ShurikenPreview.jpg",
-      "Icon": "ShurikenIcon(xWhite).png"
+      "CardImage": "ShockModx256.png",
+      "Name": "Shock",
+      "Introduced": "5.3",
+      "InternalName": "/Lotus/Powersuits/Volt/Abilities/ShockAbility",
+      "Preview": "ShockPreview.webm",
+      "PreviewFallback": "ShockPreview.jpg",
+      "Icon": "ShockIcon(xWhite).png"
     },
     "Wil-O-Wisp": {
       "Description": "Cast forward a spectral image of Wisp to confuse and distract enemies. Reactivate to travel to its position. Hold to have the image travel faster and teleport to its position on release. ",
@@ -3148,18 +3166,22 @@
       "PreviewFallback": "Wil-O-WispPreview.jpg",
       "Icon": "Wil-O-WispIcon(xWhite).png"
     },
-    "Fighter Escort": {
-      "Description": "Deploys drones that fight alongside the Warframe, each detonating in a destructive blast when killed.",
-      "Cost": 100,
-      "Powersuit": "Itzal",
-      "Key": 4,
-      "CardImage": "FighterEscort.png",
-      "Name": "Fighter Escort",
-      "Introduced": "15.7.2",
-      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/DistractionDronesAbility",
-      "Preview": "FighterEscortPreview.webm",
-      "PreviewFallback": "FighterEscortPreview.jpg",
-      "Icon": "FighterEscortIcon(xWhite).png"
+    "Spectrorage": {
+      "Description": "Trap enemies in a carousel of mirrors, forcing them to attack visions of their true selves. Destroyed mirrors damage their attackers, as does the collapse of the carousel.",
+      "Cost": 75,
+      "Augments": [
+        "Spectrosiphon"
+      ],
+      "Subsumable": true,
+      "Powersuit": "Gara",
+      "Key": 3,
+      "CardImage": "SpectrorageModx256.png",
+      "Name": "Spectrorage",
+      "Introduced": "22",
+      "InternalName": "/Lotus/Powersuits/Glass/Abilities/GlassFragmentAbility",
+      "Preview": "SpectroragePreview.webm",
+      "PreviewFallback": "SpectroragePreview.jpg",
+      "Icon": "SpectrorageIcon(xWhite).png"
     },
     "Whipclaw": {
       "Description": "Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw.",
@@ -3178,21 +3200,19 @@
       "PreviewFallback": "WhipclawPreview.jpg",
       "Weapon": "Whipclaw"
     },
-    "Tornado": {
-      "Description": "Create deadly tornadoes that seek out and engulf enemies. Tornadoes deal the elemental Damage Type they absorb the most. Shoot engulfed enemies to inflict extra damage. Hold for stationary tornadoes or tap for wandering ones.",
-      "Cost": 100,
-      "Augments": [
-        "Funnel Clouds"
-      ],
-      "Powersuit": "Zephyr",
-      "Key": 4,
-      "CardImage": "TornadoModx256.png",
-      "Name": "Tornado",
-      "Introduced": "12",
-      "InternalName": "/Lotus/Powersuits/Tengu/Abilities/TornadoAbility",
-      "Preview": "TornadoPreview.webm",
-      "PreviewFallback": "TornadoPreview.jpg",
-      "Icon": "TornadoIcon(xWhite).png"
+    "Thumper": {
+      "Description": "Creates a localized storm of punishing explosions.",
+      "Cost": 75,
+      "Powersuit": "Elytron",
+      "Link": "Thumper (Elytron)",
+      "Key": 3,
+      "CardImage": "ThumperAbility.png",
+      "Name": "Thumper",
+      "Introduced": "15",
+      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/ArtilleryBarrageAbility",
+      "Preview": "ThumperPreview.webm",
+      "PreviewFallback": "ThumperPreview.jpg",
+      "Icon": "ThumperIcon(xWhite).png"
     },
     "Webbed Embrace": {
       "Description": "Oraxia throws a creeping web to ensnare her prey. Enemies caught within the widening radius are trapped inside a cocoon that increases their Damage Vulnerability.",
@@ -3207,6 +3227,46 @@
       "Preview": "WebbedEmbracePreview.webm",
       "PreviewFallback": "WebbedEmbracePreview.jpg",
       "Icon": "WebbedEmbraceIcon(xWhite).png"
+    },
+    "Watchful Swarm": {
+      "Description": "Tiny drones orbit the Warframe or an ally, and intercept enemy fire.",
+      "Cost": 25,
+      "Powersuit": "Amesha",
+      "Key": 1,
+      "CardImage": "WatchfulSwarmMod.png",
+      "Name": "Watchful Swarm",
+      "Introduced": "Specters of the Rail 0.0",
+      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/SupportDronesAbility",
+      "Preview": "WatchfulSwarmPreview.webm",
+      "PreviewFallback": "WatchfulSwarmPreview.jpg",
+      "Icon": "WatchfulSwarmIcon(xWhite).png"
+    },
+    "Warhead": {
+      "Description": "Launches a plodding missile capable of unleashing a massive explosion.",
+      "Cost": 100,
+      "Powersuit": "Elytron",
+      "Key": 4,
+      "CardImage": "Warhead.png",
+      "Name": "Warhead",
+      "Introduced": "15",
+      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/BigBoyAbility",
+      "Preview": "WarheadPreview.webm",
+      "PreviewFallback": "WarheadPreview.jpg",
+      "Icon": "WarheadIcon(xWhite).png"
+    },
+    "Warding Grace": {
+      "Description": "Renders the Warframe and nearby allies immune to Status Effects, while slowing nearby enemies.",
+      "Cost": 25,
+      "Powersuit": "Amesha",
+      "Key": 3,
+      "IsChanneled": true,
+      "CardImage": "WardingGraceMod.png",
+      "Name": "Warding Grace",
+      "Introduced": "Specters of the Rail 0.0",
+      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/SupportWardAbility",
+      "Preview": "WardingGracePreview.webm",
+      "PreviewFallback": "WardingGracePreview.jpg",
+      "Icon": "WardingGraceIcon(xWhite).png"
     },
     "Astral Shell": {
       "Description": "Envelop Orion in an Astral Shell. Upon taking damage the shell becomes a decoy that draws fire until it's destroyed.\r\n\r\n(HOLD) Swap to Sirius and use Jade Stars.",
@@ -3252,45 +3312,47 @@
       "PreviewFallback": "FracturedBlastPreview.jpg",
       "Icon": "FracturedBlastIcon(xWhite).png"
     },
-    "Watchful Swarm": {
-      "Description": "Tiny drones orbit the Warframe or an ally, and intercept enemy fire.",
-      "Cost": 25,
-      "Powersuit": "Amesha",
-      "Key": 1,
-      "CardImage": "WatchfulSwarmMod.png",
-      "Name": "Watchful Swarm",
-      "Introduced": "Specters of the Rail 0.0",
-      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/SupportDronesAbility",
-      "Preview": "WatchfulSwarmPreview.webm",
-      "PreviewFallback": "WatchfulSwarmPreview.jpg",
-      "Icon": "WatchfulSwarmIcon(xWhite).png"
+    "Mesmer Skin": {
+      "Description": "Become enveloped in Sentient energy, redirecting damage and stunning all those who dare attack. Stunned enemies can be Enthralled at no energy cost.",
+      "Cost": 50,
+      "Augments": [
+        "Mesmer Shield"
+      ],
+      "Powersuit": "Revenant",
+      "Key": 2,
+      "CardImage": "MesmerSkinModx256.png",
+      "Name": "Mesmer Skin",
+      "Introduced": "23.5",
+      "InternalName": "/Lotus/Powersuits/Revenant/Abilities/RevenantSentientAbility",
+      "Preview": "MesmerSkinPreview.webm",
+      "PreviewFallback": "MesmerSkinPreview.jpg",
+      "Icon": "MesmerSkinIcon(xWhite).png"
     },
-    "Warhead": {
-      "Description": "Launches a plodding missile capable of unleashing a massive explosion.",
-      "Cost": 100,
-      "Powersuit": "Elytron",
-      "Key": 4,
-      "CardImage": "Warhead.png",
-      "Name": "Warhead",
-      "Introduced": "15",
-      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/BigBoyAbility",
-      "Preview": "WarheadPreview.webm",
-      "PreviewFallback": "WarheadPreview.jpg",
-      "Icon": "WarheadIcon(xWhite).png"
+    "Voracious Metastasis": {
+      "Description": "Consume Energy to heal yourself and grant matching Energy to each ally.",
+      "Cost": 50,
+      "Subsumable": true,
+      "Powersuit": "Helminth",
+      "CardImage": "VoraciousMetastasisIcon(xWhite).png",
+      "Name": "Voracious Metastasis",
+      "Introduced": "30.5",
+      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/HelminthEnergyShareAbility",
+      "Preview": "VoraciousMetastasisPreview.webm",
+      "PreviewFallback": "VoraciousMetastasisPreview.jpg",
+      "Icon": "VoraciousMetastasisIcon(xWhite).png"
     },
-    "Warding Grace": {
-      "Description": "Renders the Warframe and nearby allies immune to Status Effects, while slowing nearby enemies.",
-      "Cost": 25,
-      "Powersuit": "Amesha",
+    "Void Hole": {
+      "Description": "A black hole that draws in enemies, dealing damage.",
+      "Cost": 200,
+      "Powersuit": "Railjack",
       "Key": 3,
-      "IsChanneled": true,
-      "CardImage": "WardingGraceMod.png",
-      "Name": "Warding Grace",
-      "Introduced": "Specters of the Rail 0.0",
-      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/SupportWardAbility",
-      "Preview": "WardingGracePreview.webm",
-      "PreviewFallback": "WardingGracePreview.jpg",
-      "Icon": "WardingGraceIcon(xWhite).png"
+      "CardImage": "VoidHoleMod.png",
+      "Name": "Void Hole",
+      "Introduced": "29.10",
+      "InternalName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipBlackHoleAbilityCard",
+      "Preview": "VoidHolePreview.webm",
+      "PreviewFallback": "VoidHolePreview.jpg",
+      "Icon": "VoidHole.png"
     },
     "Energy Vampire": {
       "Description": "Allies will gain energy over time when enemies are marked with Energy Vampire.",
@@ -3321,21 +3383,21 @@
       "PreviewFallback": "BunrakuPreview.jpg",
       "Icon": "BunrakuIcon(xWhite).png"
     },
-    "Mesmer Skin": {
-      "Description": "Become enveloped in Sentient energy, redirecting damage and stunning all those who dare attack. Stunned enemies can be Enthralled at no energy cost.",
-      "Cost": 50,
+    "Virulence": {
+      "Description": "Rupture the ground with a damaging fungal growth that steals energy from each enemy it strikes. For every five enemies hit, the Infestation mutates, multiplying its destructive force.",
+      "Cost": 40,
       "Augments": [
-        "Mesmer Shield"
+        "Teeming Virulence"
       ],
-      "Powersuit": "Revenant",
-      "Key": 2,
-      "CardImage": "MesmerSkinModx256.png",
-      "Name": "Mesmer Skin",
-      "Introduced": "23.5",
-      "InternalName": "/Lotus/Powersuits/Revenant/Abilities/RevenantSentientAbility",
-      "Preview": "MesmerSkinPreview.webm",
-      "PreviewFallback": "MesmerSkinPreview.jpg",
-      "Icon": "MesmerSkinIcon(xWhite).png"
+      "Powersuit": "Nidus",
+      "Key": 1,
+      "CardImage": "VirulenceModx256.png",
+      "Name": "Virulence",
+      "Introduced": "19.5",
+      "InternalName": "/Lotus/Powersuits/Infestation/Abilities/InfestRuptureAbility",
+      "Preview": "VirulencePreview.webm",
+      "PreviewFallback": "VirulencePreview.jpg",
+      "Icon": "VirulenceIcon(xWhite).png"
     },
     "Recompense": {
       "Description": "Kullervo surrounds himself with daggers. Each dagger that strikes an enemy restores his health, but each dagger that misses an enemy strikes Kullervo, dealing a bit of damage. When Kullervo has max Health, he receives Overguard from struck enemies.",
@@ -3369,47 +3431,50 @@
       "PreviewFallback": "ArcspherePreview.jpg",
       "Icon": "ArcsphereIcon(xWhite).png"
     },
-    "Voracious Metastasis": {
-      "Description": "Consume Energy to heal yourself and grant matching Energy to each ally.",
-      "Cost": 50,
+    "Vial Rush": {
+      "Description": "Dash forward, crashing through enemies and leaving an icy trail of broken vials.\r\n\r\nHold to imbue the next ability cast with <DT_FREEZE_COLOR>Cold.",
+      "Cost": 5,
       "Subsumable": true,
-      "Powersuit": "Helminth",
-      "CardImage": "VoraciousMetastasisIcon(xWhite).png",
-      "Name": "Voracious Metastasis",
-      "Introduced": "30.5",
-      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/HelminthEnergyShareAbility",
-      "Preview": "VoraciousMetastasisPreview.webm",
-      "PreviewFallback": "VoraciousMetastasisPreview.jpg",
-      "Icon": "VoraciousMetastasisIcon(xWhite).png"
+      "Powersuit": "Lavos",
+      "Key": 2,
+      "InternalName": "/Lotus/Powersuits/Alchemist/Abilities/AlchemistVialAbility",
+      "CardImage": "VialRushModx256.png",
+      "Name": "Vial Rush",
+      "Introduced": "29.6",
+      "Icon": "VialRushIcon(xWhite).png",
+      "Preview": "VialRushPreview.webm",
+      "PreviewFallback": "VialRushPreview.jpg",
+      "CostType": "time"
     },
-    "Void Hole": {
-      "Description": "A black hole that draws in enemies, dealing damage.",
-      "Cost": 200,
-      "Powersuit": "Railjack",
-      "Key": 3,
-      "CardImage": "VoidHoleMod.png",
-      "Name": "Void Hole",
-      "Introduced": "29.10",
-      "InternalName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipBlackHoleAbilityCard",
-      "Preview": "VoidHolePreview.webm",
-      "PreviewFallback": "VoidHolePreview.jpg",
-      "Icon": "VoidHole.png"
-    },
-    "Virulence": {
-      "Description": "Rupture the ground with a damaging fungal growth that steals energy from each enemy it strikes. For every five enemies hit, the Infestation mutates, multiplying its destructive force.",
-      "Cost": 40,
+    "Vex Armor": {
+      "Description": "Chroma fortifies squad Armor when his Shields are damaged or he kills an enemy with a melee weapon. He increases squad Weapon Damage when he loses Health or he kills an enemy with a ranged weapon, double the effect on weak point kills.",
+      "Cost": 75,
       "Augments": [
-        "Teeming Virulence"
+        "Guardian Armor",
+        "Vexing Retaliation"
       ],
-      "Powersuit": "Nidus",
-      "Key": 1,
-      "CardImage": "VirulenceModx256.png",
-      "Name": "Virulence",
-      "Introduced": "19.5",
-      "InternalName": "/Lotus/Powersuits/Infestation/Abilities/InfestRuptureAbility",
-      "Preview": "VirulencePreview.webm",
-      "PreviewFallback": "VirulencePreview.jpg",
-      "Icon": "VirulenceIcon(xWhite).png"
+      "Powersuit": "Chroma",
+      "Key": 3,
+      "CardImage": "VexArmorModx256.png",
+      "Name": "Vex Armor",
+      "Introduced": "16",
+      "InternalName": "/Lotus/Powersuits/Dragon/Abilities/DragonScalesAbility",
+      "Preview": "VexArmorPreview.webm",
+      "PreviewFallback": "VexArmorPreview.jpg",
+      "Icon": "VexArmorIcon(xWhite).png"
+    },
+    "Vengeful Rush": {
+      "Description": "All damage taken is transformed into Energy, while abilities gain enhanced Range, Duration and Power. Affects the Warframe and nearby allies.",
+      "Cost": 100,
+      "Powersuit": "Amesha",
+      "Key": 4,
+      "CardImage": "VengefulRushMod.png",
+      "Name": "Vengeful Rush",
+      "Introduced": "Specters of the Rail 0.0",
+      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/SupportEnergyAbility",
+      "Preview": "VengefulRushPreview.webm",
+      "PreviewFallback": "VengefulRushPreview.jpg",
+      "Icon": "VengefulRushIcon(xWhite).png"
     },
     "Axios Javelin": {
       "Description": "Throw an Axios Javelin. When the javelin impales an enemy against a wall, surrounding enemies are pulled into the area and suffer a burst of damage.",
@@ -3461,65 +3526,6 @@
       "PreviewFallback": "EclipsePreview.jpg",
       "Icon": "EclipseIcon(xWhite).png"
     },
-    "Vial Rush": {
-      "Description": "Dash forward, crashing through enemies and leaving an icy trail of broken vials.\r\n\r\nHold to imbue the next ability cast with <DT_FREEZE_COLOR>Cold.",
-      "Cost": 5,
-      "Subsumable": true,
-      "Powersuit": "Lavos",
-      "Key": 2,
-      "InternalName": "/Lotus/Powersuits/Alchemist/Abilities/AlchemistVialAbility",
-      "CardImage": "VialRushModx256.png",
-      "Name": "Vial Rush",
-      "Introduced": "29.6",
-      "Icon": "VialRushIcon(xWhite).png",
-      "Preview": "VialRushPreview.webm",
-      "PreviewFallback": "VialRushPreview.jpg",
-      "CostType": "time"
-    },
-    "Vex Armor": {
-      "Description": "Chroma fortifies squad Armor when his Shields are damaged or he kills an enemy with a melee weapon. He increases squad Weapon Damage when he loses Health or he kills an enemy with a ranged weapon, double the effect on weak point kills.",
-      "Cost": 75,
-      "Augments": [
-        "Guardian Armor",
-        "Vexing Retaliation"
-      ],
-      "Powersuit": "Chroma",
-      "Key": 3,
-      "CardImage": "VexArmorModx256.png",
-      "Name": "Vex Armor",
-      "Introduced": "16",
-      "InternalName": "/Lotus/Powersuits/Dragon/Abilities/DragonScalesAbility",
-      "Preview": "VexArmorPreview.webm",
-      "PreviewFallback": "VexArmorPreview.jpg",
-      "Icon": "VexArmorIcon(xWhite).png"
-    },
-    "Vengeful Rush": {
-      "Description": "All damage taken is transformed into Energy, while abilities gain enhanced Range, Duration and Power. Affects the Warframe and nearby allies.",
-      "Cost": 100,
-      "Powersuit": "Amesha",
-      "Key": 4,
-      "CardImage": "VengefulRushMod.png",
-      "Name": "Vengeful Rush",
-      "Introduced": "Specters of the Rail 0.0",
-      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/SupportEnergyAbility",
-      "Preview": "VengefulRushPreview.webm",
-      "PreviewFallback": "VengefulRushPreview.jpg",
-      "Icon": "VengefulRushIcon(xWhite).png"
-    },
-    "Catalyze": {
-      "Description": "Catalyst Probes erupt from Lavos and douse combatants in a fiery gel. Damage is doubled for each element afflicting an enemy.\r\n\r\nHold to imbue the next ability cast with <DT_FIRE_COLOR>Heat.",
-      "Cost": 30,
-      "Powersuit": "Lavos",
-      "Key": 4,
-      "InternalName": "/Lotus/Powersuits/Alchemist/Abilities/AlchemistDistillAbility",
-      "CardImage": "CatalyzeModx256.png",
-      "Name": "Catalyze",
-      "Introduced": "29.6",
-      "Icon": "CatalyzeIcon(xWhite).png",
-      "Preview": "CatalyzePreview.webm",
-      "PreviewFallback": "CatalyzePreview.jpg",
-      "CostType": "time"
-    },
     "Venari": {
       "Description": "Command Venari to focus on a target. Hold to cycle between Attack, Protect, and Heal postures. If Venari is killed, use this ability to revive her instantly.",
       "Cost": 0,
@@ -3535,6 +3541,65 @@
       "Preview": "VenariPreview.webm",
       "PreviewFallback": "VenariPreview.jpg",
       "Icon": "VenariIcon(xWhite).png"
+    },
+    "Ulfrun's Descent": {
+      "Description": "(TAP) Voruna drops to all fours and prepares 5 brutal charges that lock onto enemies. Ulfrun, the most powerful wolf, leads the attack as Voruna dashes toward her target. The pack deals increased damage to targets and nearby enemies that are inflicted by Status Effects. Lethal attacks double the damage of Voruna's remaining charges.\r\n\r\n(HOLD) Ulfrun guards Voruna. If Voruna falls during this time, Ulfrun dies in her place.",
+      "Cost": 100,
+      "Augments": [
+        "Ulfrun's Endurance"
+      ],
+      "Powersuit": "Voruna",
+      "Key": 4,
+      "CardImage": "Ulfrun'sDescent.png",
+      "Name": "Ulfrun's Descent",
+      "Introduced": "32.2",
+      "InternalName": "/Lotus/Powersuits/Werewolf/Abilities/WerewolfHowlAbility",
+      "Preview": "Ulfrun'sDescentPreview.webm",
+      "PreviewFallback": "Ulfrun'sDescentPreview.jpg",
+      "Icon": "Ulfrun'sDescentIcon(xWhite).png"
+    },
+    "Turbulence": {
+      "Description": "Creates a wind shield around Zephyr, redirecting all incoming projectiles.",
+      "Cost": 75,
+      "Augments": [
+        "Jet Stream"
+      ],
+      "Powersuit": "Zephyr",
+      "Key": 3,
+      "CardImage": "TurbulenceModx256.png",
+      "Name": "Turbulence",
+      "Introduced": "12",
+      "InternalName": "/Lotus/Powersuits/Tengu/Abilities/TurbulenceAbility",
+      "Preview": "TurbulencePreview.webm",
+      "PreviewFallback": "TurbulencePreview.jpg",
+      "Icon": "TurbulenceIcon(xWhite).png"
+    },
+    "Catalyze": {
+      "Description": "Catalyst Probes erupt from Lavos and douse combatants in a fiery gel. Damage is doubled for each element afflicting an enemy.\r\n\r\nHold to imbue the next ability cast with <DT_FIRE_COLOR>Heat.",
+      "Cost": 30,
+      "Powersuit": "Lavos",
+      "Key": 4,
+      "InternalName": "/Lotus/Powersuits/Alchemist/Abilities/AlchemistDistillAbility",
+      "CardImage": "CatalyzeModx256.png",
+      "Name": "Catalyze",
+      "Introduced": "29.6",
+      "Icon": "CatalyzeIcon(xWhite).png",
+      "Preview": "CatalyzePreview.webm",
+      "PreviewFallback": "CatalyzePreview.jpg",
+      "CostType": "time"
+    },
+    "Tribute": {
+      "Description": "Cycle through and extract one of the four Buffs when cast on an enemy. Thorns reduces incoming damage. Dust degrades enemy accuracy. Full Moon increases companion damage. Entangle slows enemies within range.",
+      "Cost": 25,
+      "Powersuit": "Titania",
+      "Key": 2,
+      "CardImage": "TributeModx256.png",
+      "Name": "Tribute",
+      "Introduced": "The Silver Grove",
+      "InternalName": "/Lotus/Powersuits/Fairy/Abilities/FairySoulAbility",
+      "Preview": "Tribute.webm",
+      "PreviewFallback": "Tribute.jpg",
+      "Icon": "TributeIcon(xWhite).png"
     },
     "Repel": {
       "Description": "The Warframe emits a massive pulse of energy, stunning nearby enemies and sending them flying.",
@@ -3583,65 +3648,6 @@
       "PreviewFallback": "PrimalFuryPreview.jpg",
       "Weapon": "Iron Staff"
     },
-    "Ulfrun's Descent": {
-      "Description": "(TAP) Voruna drops to all fours and prepares 5 brutal charges that lock onto enemies. Ulfrun, the most powerful wolf, leads the attack as Voruna dashes toward her target. The pack deals increased damage to targets and nearby enemies that are inflicted by Status Effects. Lethal attacks double the damage of Voruna's remaining charges.\r\n\r\n(HOLD) Ulfrun guards Voruna. If Voruna falls during this time, Ulfrun dies in her place.",
-      "Cost": 100,
-      "Augments": [
-        "Ulfrun's Endurance"
-      ],
-      "Powersuit": "Voruna",
-      "Key": 4,
-      "CardImage": "Ulfrun'sDescent.png",
-      "Name": "Ulfrun's Descent",
-      "Introduced": "32.2",
-      "InternalName": "/Lotus/Powersuits/Werewolf/Abilities/WerewolfHowlAbility",
-      "Preview": "Ulfrun'sDescentPreview.webm",
-      "PreviewFallback": "Ulfrun'sDescentPreview.jpg",
-      "Icon": "Ulfrun'sDescentIcon(xWhite).png"
-    },
-    "Turbulence": {
-      "Description": "Creates a wind shield around Zephyr, redirecting all incoming projectiles.",
-      "Cost": 75,
-      "Augments": [
-        "Jet Stream"
-      ],
-      "Powersuit": "Zephyr",
-      "Key": 3,
-      "CardImage": "TurbulenceModx256.png",
-      "Name": "Turbulence",
-      "Introduced": "12",
-      "InternalName": "/Lotus/Powersuits/Tengu/Abilities/TurbulenceAbility",
-      "Preview": "TurbulencePreview.webm",
-      "PreviewFallback": "TurbulencePreview.jpg",
-      "Icon": "TurbulenceIcon(xWhite).png"
-    },
-    "Tribute": {
-      "Description": "Cycle through and extract one of the four Buffs when cast on an enemy. Thorns reduces incoming damage. Dust degrades enemy accuracy. Full Moon increases companion damage. Entangle slows enemies within range.",
-      "Cost": 25,
-      "Powersuit": "Titania",
-      "Key": 2,
-      "CardImage": "TributeModx256.png",
-      "Name": "Tribute",
-      "Introduced": "The Silver Grove",
-      "InternalName": "/Lotus/Powersuits/Fairy/Abilities/FairySoulAbility",
-      "Preview": "Tribute.webm",
-      "PreviewFallback": "Tribute.jpg",
-      "Icon": "TributeIcon(xWhite).png"
-    },
-    "Exalted Shadow": {
-      "Description": "When the Death Well fills, Sevagoth's Shadow form is ready to be released. Tear the enemy asunder with a collection of melee-focused abilities. ",
-      "Cost": 0,
-      "Icon": "ExaltedShadowIcon(xWhite).png",
-      "Powersuit": "Sevagoth",
-      "Key": 4,
-      "CardImage": "ExaltedShadowModx256.png",
-      "Name": "Exalted Shadow",
-      "Introduced": "30",
-      "InternalName": "/Lotus/Powersuits/Wraith/Abilities/WraithReaperAbility",
-      "Preview": "ExaltedShadowPreview.webm",
-      "PreviewFallback": "ExaltedShadowPreview.jpg",
-      "Weapon": "Shadow Claws"
-    },
     "Transmutation Probe": {
       "Description": "Launch a probe that converts Health and Energy Orbs into Universal Orbs that provide both, and ammo pickups into Universal Ammo Pickups. The probe shocks enemies in close proximity. Each electrocuted foe reduces other ability cooldowns by 1.5s.\r\n\r\nHold to imbue the next ability cast with <DT_ELECTRICITY_COLOR>Electricity.",
       "Cost": 10,
@@ -3668,18 +3674,81 @@
       "Icon": "Transference.png",
       "InternalName": "/Lotus/Powersuits/PowersuitAbilities/OperatorTransferenceAbility"
     },
-    "Teleport (Stalker)": {
-      "Description": "Teleport to a target and perform a finisher. If the finisher kills the target, Stalker regains a portion of the energy spent.",
+    "Seek": {
+      "Description": "Plant an antenna that projects a forward wave scan. Detected enemies take increased Weak Point Damage, and become visible through walls. Weapons gain Punch through.",
       "Cost": 25,
-      "Powersuit": "Stalker",
+      "Powersuit": "Cyte-09",
       "Key": 1,
-      "CardImage": "TeleportModx256.png",
-      "Name": "Teleport (Stalker)",
-      "Introduced": "33",
-      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/StalkerTeleportToAbility",
-      "Preview": "TeleportPreview.webm",
-      "PreviewFallback": "TeleportPreview.jpg",
-      "Icon": "TeleportIcon(xWhite).png"
+      "CardImage": "SeekModx256.png",
+      "Name": "Seek",
+      "Introduced": "38",
+      "InternalName": "/Lotus/Powersuits/Frumentarius/Abilities/FrumentariusScanAbility",
+      "Preview": "SeekPreview.webm",
+      "PreviewFallback": "SeekPreview.jpg",
+      "Icon": "SeekIcon(xWhite).png"
+    },
+    "Exalted Shadow": {
+      "Description": "When the Death Well fills, Sevagoth's Shadow form is ready to be released. Tear the enemy asunder with a collection of melee-focused abilities. ",
+      "Cost": 0,
+      "Icon": "ExaltedShadowIcon(xWhite).png",
+      "Powersuit": "Sevagoth",
+      "Key": 4,
+      "CardImage": "ExaltedShadowModx256.png",
+      "Name": "Exalted Shadow",
+      "Introduced": "30",
+      "InternalName": "/Lotus/Powersuits/Wraith/Abilities/WraithReaperAbility",
+      "Preview": "ExaltedShadowPreview.webm",
+      "PreviewFallback": "ExaltedShadowPreview.jpg",
+      "Weapon": "Shadow Claws"
+    },
+    "Fire Walker": {
+      "Description": "Blaze a trail of flames, scorching enemies and cleansing allies. Teleporting blasts the landing area with a ring of fire.",
+      "Cost": 25,
+      "Augments": [
+        "Pyroclastic Flow"
+      ],
+      "Subsumable": true,
+      "Powersuit": "Nezha",
+      "Key": 1,
+      "CardImage": "FireWalkerModx256.png",
+      "Name": "Fire Walker",
+      "Introduced": "18.1",
+      "InternalName": "/Lotus/Powersuits/Nezha/Abilities/NezhaTrailAbility",
+      "Preview": "FireWalkerPreview.webm",
+      "PreviewFallback": "FireWalkerPreview.jpg",
+      "Icon": "FireWalkerIcon(xWhite).png"
+    },
+    "Tornado": {
+      "Description": "Create deadly tornadoes that seek out and engulf enemies. Tornadoes deal the elemental Damage Type they absorb the most. Shoot engulfed enemies to inflict extra damage. Hold for stationary tornadoes or tap for wandering ones.",
+      "Cost": 100,
+      "Augments": [
+        "Funnel Clouds"
+      ],
+      "Powersuit": "Zephyr",
+      "Key": 4,
+      "CardImage": "TornadoModx256.png",
+      "Name": "Tornado",
+      "Introduced": "12",
+      "InternalName": "/Lotus/Powersuits/Tengu/Abilities/TornadoAbility",
+      "Preview": "TornadoPreview.webm",
+      "PreviewFallback": "TornadoPreview.jpg",
+      "Icon": "TornadoIcon(xWhite).png"
+    },
+    "Tidal Surge": {
+      "Description": "Crash through enemies in a ferocious wall of water.",
+      "Cost": 50,
+      "Augments": [
+        "Tidal Impunity"
+      ],
+      "Powersuit": "Hydroid",
+      "Key": 2,
+      "CardImage": "TidalSurgeModx256.png",
+      "Name": "Tidal Surge",
+      "Introduced": "13",
+      "InternalName": "/Lotus/Powersuits/Pirate/Abilities/TidalWaveAbility",
+      "Preview": "TidalSurgePreview.webm",
+      "PreviewFallback": "TidalSurgePreview.jpg",
+      "Icon": "TidalSurgeIcon(xWhite).png"
     },
     "Prismatic Gem": {
       "Description": "Deploy a gem that shoots prismatic beams. The gem targets enemies that are taking weapon damage from Citrine and her allies. Its beams inflict Heat, Cold, Toxin, and Electricity Status Effects. Status Chance and Status Duration increase for nearby allies.",
@@ -3697,23 +3766,21 @@
       "PreviewFallback": "PrismaticGemPreview.jpg",
       "Icon": "PrismaticGemIcon(xWhite).png"
     },
-    "Razorwing": {
-      "Description": "Shrink down and take flight, while razorflies attack nearby enemies and amplify the damage they take.",
+    "Thurible": {
+      "Description": "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Weak Points produce extra energy.",
       "Cost": 25,
       "Augments": [
-        "Razorwing Blitz",
-        "Ironclad Flight"
+        "Warding Thurible"
       ],
-      "Powersuit": "Titania",
-      "Key": 4,
-      "IsChanneled": true,
-      "CardImage": "RazorwingModx256.png",
-      "Name": "Razorwing",
-      "Introduced": "The Silver Grove",
-      "InternalName": "/Lotus/Powersuits/Fairy/Abilities/FairyFlightAbility",
-      "Preview": "RazorwingPreview.webm",
-      "PreviewFallback": "RazorwingPreview.jpg",
-      "Icon": "RazorwingIcon(xWhite).png"
+      "Powersuit": "Harrow",
+      "Key": 3,
+      "CardImage": "ThuribleModx256.png",
+      "Name": "Thurible",
+      "Introduced": "21",
+      "InternalName": "/Lotus/Powersuits/Priest/Abilities/PriestRavageAbility",
+      "Preview": "ThuriblePreview.webm",
+      "PreviewFallback": "ThuriblePreview.jpg",
+      "Icon": "ThuribleIcon(xWhite).png"
     },
     "Well of Life": {
       "Description": "Create a well of life on an enemy who will absorb Status Effect damage intended for nearby allies. Allies gain additional Health when they attack the target. If allies die, enemies in the well of life die in their stead.",
@@ -3732,82 +3799,6 @@
       "PreviewFallback": "WellOfLifePreview.jpg",
       "Icon": "WellOfLifeIcon(xWhite).png"
     },
-    "Tidal Surge": {
-      "Description": "Crash through enemies in a ferocious wall of water.",
-      "Cost": 50,
-      "Augments": [
-        "Tidal Impunity"
-      ],
-      "Powersuit": "Hydroid",
-      "Key": 2,
-      "CardImage": "TidalSurgeModx256.png",
-      "Name": "Tidal Surge",
-      "Introduced": "13",
-      "InternalName": "/Lotus/Powersuits/Pirate/Abilities/TidalWaveAbility",
-      "Preview": "TidalSurgePreview.webm",
-      "PreviewFallback": "TidalSurgePreview.jpg",
-      "Icon": "TidalSurgeIcon(xWhite).png"
-    },
-    "Blood Altar": {
-      "Description": "Impale an enemy on an altar of talons and siphon health for Garuda and her allies.",
-      "Cost": 50,
-      "Subsumable": true,
-      "Powersuit": "Garuda",
-      "Key": 2,
-      "CardImage": "BloodAltarModx256.png",
-      "Name": "Blood Altar",
-      "Introduced": "24",
-      "InternalName": "/Lotus/Powersuits/Garuda/Abilities/GarudaSiphonAbility",
-      "Preview": "BloodAltarPreview.webm",
-      "PreviewFallback": "BloodAltarPreview.jpg",
-      "Icon": "BloodAltarIcon(xWhite).png"
-    },
-    "Thurible": {
-      "Description": "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Weak Points produce extra energy.",
-      "Cost": 25,
-      "Augments": [
-        "Warding Thurible"
-      ],
-      "Powersuit": "Harrow",
-      "Key": 3,
-      "CardImage": "ThuribleModx256.png",
-      "Name": "Thurible",
-      "Introduced": "21",
-      "InternalName": "/Lotus/Powersuits/Priest/Abilities/PriestRavageAbility",
-      "Preview": "ThuriblePreview.webm",
-      "PreviewFallback": "ThuriblePreview.jpg",
-      "Icon": "ThuribleIcon(xWhite).png"
-    },
-    "Thumper": {
-      "Description": "Creates a localized storm of punishing explosions.",
-      "Cost": 75,
-      "Powersuit": "Elytron",
-      "Link": "Thumper (Elytron)",
-      "Key": 3,
-      "CardImage": "ThumperAbility.png",
-      "Name": "Thumper",
-      "Introduced": "15",
-      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/ArtilleryBarrageAbility",
-      "Preview": "ThumperPreview.webm",
-      "PreviewFallback": "ThumperPreview.jpg",
-      "Icon": "ThumperIcon(xWhite).png"
-    },
-    "Paralysis": {
-      "Description": "Unleash a damaging blast, slowing its victims while increasing their Melee Damage Vulnerability.",
-      "Cost": 25,
-      "Augments": [
-        "Prolonged Paralysis"
-      ],
-      "Powersuit": "Valkyr",
-      "Key": 3,
-      "CardImage": "ParalysisModx256.png",
-      "Name": "Paralysis",
-      "Introduced": "11",
-      "InternalName": "/Lotus/Powersuits/Berserker/Abilities/ShieldBashAbility",
-      "Preview": "ParalysisPreview.webm",
-      "PreviewFallback": "ParalysisPreview.jpg",
-      "Icon": "ParalysisIcon(xWhite).png"
-    },
     "Thermal Sunder": {
       "Description": "Siphon kinetic energy from the area, charging the battery and inflicting <DT_FREEZE_COLOR>Cold Status on nearby enemies. Hold reverses the process, draining the battery and inflicting <DT_FIRE_COLOR>Heat Status on nearby enemies.",
       "Cost": 50,
@@ -3825,21 +3816,19 @@
       "PreviewFallback": "ThermalSunderPreview.jpg",
       "Icon": "ThermalSunderIcon(xWhite).png"
     },
-    "Blaze Artillery": {
-      "Description": "Deploys an artillery unit to blast plasma charges at enemies it faces. Each enemy hit increases the power of subsequent plasma attacks.",
+    "Blood Altar": {
+      "Description": "Impale an enemy on an altar of talons and siphon health for Garuda and her allies.",
       "Cost": 50,
-      "Augments": [
-        "Temporal Artillery"
-      ],
-      "Powersuit": "Protea",
+      "Subsumable": true,
+      "Powersuit": "Garuda",
       "Key": 2,
-      "CardImage": "BlazeArtilleryModx256.png",
-      "Name": "Blaze Artillery",
-      "Introduced": "28",
-      "InternalName": "/Lotus/Powersuits/Odalisk/Abilities/OdaliskBFGAbility",
-      "Preview": "BlazeArtilleryPreview.webm",
-      "PreviewFallback": "BlazeArtilleryPreview.jpg",
-      "Icon": "BlazeArtilleryIcon(xWhite).png"
+      "CardImage": "BloodAltarModx256.png",
+      "Name": "Blood Altar",
+      "Introduced": "24",
+      "InternalName": "/Lotus/Powersuits/Garuda/Abilities/GarudaSiphonAbility",
+      "Preview": "BloodAltarPreview.webm",
+      "PreviewFallback": "BloodAltarPreview.jpg",
+      "Icon": "BloodAltarIcon(xWhite).png"
     },
     "The Lost": {
       "Description": "Cycle through a trio of lost Warframe powers. Accuse manifests a Void fissure to corrupt enemies into allies. Gaze grasps targets in Void tendrils that capture damage and inflict it when the target is released. Deny annihilates with a beam of Void energy, wiping Sentient resistances.",
@@ -3856,6 +3845,88 @@
       "Preview": "TheLostPreview.webm",
       "PreviewFallback": "TheLostPreview.jpg",
       "Icon": "TheLostIcon(xWhite).png"
+    },
+    "Rotorswell": {
+      "Description": "Gyre's mechanisms spin at incredible speeds, generating an Electric Field that shocks nearby enemies. When Gyre gets a critical hit, a large electrical discharge will chain from the enemy that was hit to nearby enemies.",
+      "Cost": 100,
+      "Augments": [
+        "Reverse Rotorswell"
+      ],
+      "Powersuit": "Gyre",
+      "Key": 4,
+      "CardImage": "RotorswellModx256.png",
+      "Name": "Rotorswell",
+      "Introduced": "31.5",
+      "InternalName": "/Lotus/Powersuits/Gyre/Abilities/GyreOverchargedAbility",
+      "Preview": "RotorswellPreview.webm",
+      "PreviewFallback": "RotorswellPreview.jpg",
+      "Icon": "RotorswellIcon(xWhite).png"
+    },
+    "Paralysis": {
+      "Description": "Unleash a damaging blast, slowing its victims while increasing their Melee Damage Vulnerability.",
+      "Cost": 25,
+      "Augments": [
+        "Prolonged Paralysis"
+      ],
+      "Powersuit": "Valkyr",
+      "Key": 3,
+      "CardImage": "ParalysisModx256.png",
+      "Name": "Paralysis",
+      "Introduced": "11",
+      "InternalName": "/Lotus/Powersuits/Berserker/Abilities/ShieldBashAbility",
+      "Preview": "ParalysisPreview.webm",
+      "PreviewFallback": "ParalysisPreview.jpg",
+      "Icon": "ParalysisIcon(xWhite).png"
+    },
+    "Tesla Nervos": {
+      "Description": "Deploy a roller drone that attaches itself to enemies and delivers bursts of arcing <DT_ELECTRICITY_COLOR> Electricity Damage to anything in the immediate area.",
+      "Cost": 25,
+      "Augments": [
+        "Tesla Bank"
+      ],
+      "Subsumable": true,
+      "Powersuit": "Vauban",
+      "Key": 1,
+      "CardImage": "TeslaNervosModx256.png",
+      "Name": "Tesla Nervos",
+      "Introduced": "26",
+      "InternalName": "/Lotus/Powersuits/Trapper/Abilities/ZapTrapAbility",
+      "Preview": "TeslaNervosPreview.webm",
+      "PreviewFallback": "TeslaNervosPreview.jpg",
+      "Icon": "TeslaNervosIcon(xWhite).png"
+    },
+    "Blaze Artillery": {
+      "Description": "Deploys an artillery unit to blast plasma charges at enemies it faces. Each enemy hit increases the power of subsequent plasma attacks.",
+      "Cost": 50,
+      "Augments": [
+        "Temporal Artillery"
+      ],
+      "Powersuit": "Protea",
+      "Key": 2,
+      "CardImage": "BlazeArtilleryModx256.png",
+      "Name": "Blaze Artillery",
+      "Introduced": "28",
+      "InternalName": "/Lotus/Powersuits/Odalisk/Abilities/OdaliskBFGAbility",
+      "Preview": "BlazeArtilleryPreview.webm",
+      "PreviewFallback": "BlazeArtilleryPreview.jpg",
+      "Icon": "BlazeArtilleryIcon(xWhite).png"
+    },
+    "Terrify": {
+      "Description": "Cast fear into the hearts of nearby enemies, causing them to run away in terror.",
+      "Cost": 75,
+      "Augments": [
+        "Creeping Terrify"
+      ],
+      "Subsumable": true,
+      "Powersuit": "Nekros",
+      "Key": 2,
+      "CardImage": "TerrifyModx256.png",
+      "Name": "Terrify",
+      "Introduced": "10",
+      "InternalName": "/Lotus/Powersuits/Necro/Abilities/TerrorTotemAbility",
+      "Preview": "TerrifyPreview.webm",
+      "PreviewFallback": "TerrifyPreview.jpg",
+      "Icon": "TerrifyIcon(xWhite).png"
     },
     "Redline": {
       "Description": "Push Gauss' battery beyond the redline, supercharging his Abilities and setting Fire Rate, Attack Speed, Reload Speed, and Casting Speed into overdrive. When past the redline, bolts of arcing electricity dance periodically from Gauss, exploding en masse when the ability is deactivated.",
@@ -3884,22 +3955,19 @@
       "PreviewFallback": "Lycath'sHuntPreview.jpg",
       "Icon": "Lycath'sHuntIcon(xWhite).png"
     },
-    "Larva": {
-      "Description": "Spawn an Infested pod that erupts with tendrils, latches onto nearby enemies and pulls them in. Enemies killed while held have a chance of generating a Mutation stack.",
-      "Cost": 25,
-      "Augments": [
-        "Larva Burst"
-      ],
-      "Subsumable": true,
-      "Powersuit": "Nidus",
-      "Key": 2,
-      "CardImage": "LarvaModx256.png",
-      "Name": "Larva",
-      "Introduced": "19.5",
-      "InternalName": "/Lotus/Powersuits/Infestation/Abilities/InfestTendrilsAbility",
-      "Preview": "LarvaPreview.webm",
-      "PreviewFallback": "LarvaPreview.jpg",
-      "Icon": "LarvaIcon(xWhite).png"
+    "Steadfast Dismount": {
+      "Description": "While riding a Kaithe, press 4 to dismount and gain 150 [[Overguard]]. 150 second cooldown between uses.\t",
+      "Cost": 150,
+      "Powersuit": "Kaithe",
+      "Key": 4,
+      "InternalName": "",
+      "CardImage": "SteadfastDismount(Drifter)Icon(xLight).png",
+      "Name": "Steadfast Dismount",
+      "Introduced": "33",
+      "Icon": "SteadfastDismount(Drifter)Icon(xLight).png",
+      "Preview": "SteadfastDismount(Drifter)Preview.webm",
+      "PreviewFallback": "SteadfastDismount(Drifter)Preview.jpg",
+      "CostType": "time"
     },
     "Naraemagi": {
       "Description": "Recover Shields by absorbing <DT_FREEZE_COLOR> Cold Status Effect from nearby enemies. Gain <OVERGUARD_GAIN> Overguard if at full Shields.\r\n\r\nGain Ice for each enemy hit.",
@@ -3913,56 +3981,6 @@
       "Preview": "NaraemagiPreview.webm",
       "PreviewFallback": "NaraemagiPreview.jpg",
       "Icon": "Naraemagi(xWhite).png"
-    },
-    "Tesla Nervos": {
-      "Description": "Deploy a roller drone that attaches itself to enemies and delivers bursts of arcing <DT_ELECTRICITY_COLOR> Electricity Damage to anything in the immediate area.",
-      "Cost": 25,
-      "Augments": [
-        "Tesla Bank"
-      ],
-      "Subsumable": true,
-      "Powersuit": "Vauban",
-      "Key": 1,
-      "CardImage": "TeslaNervosModx256.png",
-      "Name": "Tesla Nervos",
-      "Introduced": "26",
-      "InternalName": "/Lotus/Powersuits/Trapper/Abilities/ZapTrapAbility",
-      "Preview": "TeslaNervosPreview.webm",
-      "PreviewFallback": "TeslaNervosPreview.jpg",
-      "Icon": "TeslaNervosIcon(xWhite).png"
-    },
-    "Terrify": {
-      "Description": "Cast fear into the hearts of nearby enemies, causing them to run away in terror.",
-      "Cost": 75,
-      "Augments": [
-        "Creeping Terrify"
-      ],
-      "Subsumable": true,
-      "Powersuit": "Nekros",
-      "Key": 2,
-      "CardImage": "TerrifyModx256.png",
-      "Name": "Terrify",
-      "Introduced": "10",
-      "InternalName": "/Lotus/Powersuits/Necro/Abilities/TerrorTotemAbility",
-      "Preview": "TerrifyPreview.webm",
-      "PreviewFallback": "TerrifyPreview.jpg",
-      "Icon": "TerrifyIcon(xWhite).png"
-    },
-    "Strangledome": {
-      "Description": "Weave a dome of living chain that ensnares and strangles any enemy within, and any foolish enough to approach. Foes outside the trap will try to hasten their comrade's deaths by shooting them. Crack Whipclaw on the dome to further damage any trapped enemies.",
-      "Cost": 100,
-      "Augments": [
-        "Pilfering Strangledome"
-      ],
-      "Powersuit": "Khora",
-      "Key": 4,
-      "CardImage": "StrangledomeModx256.png",
-      "Name": "Strangledome",
-      "Introduced": "22.18",
-      "InternalName": "/Lotus/Powersuits/Khora/Abilities/KhoraCageAbility",
-      "Preview": "StrangledomePreview.webm",
-      "PreviewFallback": "StrangledomePreview.jpg",
-      "Icon": "StrangledomeIcon(xWhite).png"
     },
     "Teleport": {
       "Description": "Teleport to a target and perform a Finisher. If the finisher kills the target, Ash regains a portion of the energy spent.",
@@ -3980,32 +3998,18 @@
       "PreviewFallback": "TeleportPreview.jpg",
       "Icon": "TeleportIcon(xWhite).png"
     },
-    "Golden Instinct": {
-      "Description": "Send out a short-lived Void Spark that is drawn toward the nearest Medallion, Ayatan Sculpture, rare crate, unscanned Kuria or unscanned Fragment.",
-      "Cost": 50,
-      "Subsumable": true,
-      "Powersuit": "Helminth",
-      "CardImage": "GoldenInstinctIcon(xWhite).png",
-      "Name": "Golden Instinct",
-      "Introduced": "30.5",
-      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/HelminthTreasureAbility",
-      "Preview": "GoldenInstinctPreview.webm",
-      "PreviewFallback": "GoldenInstinctPreview.jpg",
-      "Icon": "GoldenInstinctIcon(xWhite).png"
-    },
-    "Transference Surge": {
-      "Description": "Summon your Warframe and its weapons onto Duviri for a brief time when Transference Surge is fully charged.",
-      "Cost": 0,
-      "Powersuit": "Drifter",
-      "Key": 5,
-      "InternalName": "/Lotus/Types/Friendly/PlayerControllable/Abilities/DrifterTransferenceAbility",
-      "CardImage": "Panel.png",
-      "Name": "Transference Surge",
+    "Teleport (Stalker)": {
+      "Description": "Teleport to a target and perform a finisher. If the finisher kills the target, Stalker regains a portion of the energy spent.",
+      "Cost": 25,
+      "Powersuit": "Stalker",
+      "Key": 1,
+      "CardImage": "TeleportModx256.png",
+      "Name": "Teleport (Stalker)",
       "Introduced": "33",
-      "Icon": "Panel.png",
-      "Preview": "PanelPreview.webm",
-      "PreviewFallback": "PanelPreview.jpg",
-      "CostType": "time"
+      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/StalkerTeleportToAbility",
+      "Preview": "TeleportPreview.webm",
+      "PreviewFallback": "TeleportPreview.jpg",
+      "Icon": "TeleportIcon(xWhite).png"
     },
     "Tectonics": {
       "Description": "Summon a Bulwark rock-wall, activate again to send the rocks crashing toward the enemy. Bulwarks attacked by enemies release an area-of-effect Slash powered by the Health it has lost.",
@@ -4039,22 +4043,32 @@
       "PreviewFallback": "TailWindPreview.jpg",
       "Icon": "TailWindIcon(xWhite).png"
     },
-    "Fire Walker": {
-      "Description": "Blaze a trail of flames, scorching enemies and cleansing allies. Teleporting blasts the landing area with a ring of fire.",
-      "Cost": 25,
-      "Augments": [
-        "Pyroclastic Flow"
-      ],
+    "Golden Instinct": {
+      "Description": "Send out a short-lived Void Spark that is drawn toward the nearest Medallion, Ayatan Sculpture, rare crate, unscanned Kuria or unscanned Fragment.",
+      "Cost": 50,
       "Subsumable": true,
-      "Powersuit": "Nezha",
-      "Key": 1,
-      "CardImage": "FireWalkerModx256.png",
-      "Name": "Fire Walker",
-      "Introduced": "18.1",
-      "InternalName": "/Lotus/Powersuits/Nezha/Abilities/NezhaTrailAbility",
-      "Preview": "FireWalkerPreview.webm",
-      "PreviewFallback": "FireWalkerPreview.jpg",
-      "Icon": "FireWalkerIcon(xWhite).png"
+      "Powersuit": "Helminth",
+      "CardImage": "GoldenInstinctIcon(xWhite).png",
+      "Name": "Golden Instinct",
+      "Introduced": "30.5",
+      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/HelminthTreasureAbility",
+      "Preview": "GoldenInstinctPreview.webm",
+      "PreviewFallback": "GoldenInstinctPreview.jpg",
+      "Icon": "GoldenInstinctIcon(xWhite).png"
+    },
+    "Transference Surge": {
+      "Description": "Summon your Warframe and its weapons onto Duviri for a brief time when Transference Surge is fully charged.",
+      "Cost": 0,
+      "Powersuit": "Drifter",
+      "Key": 5,
+      "InternalName": "/Lotus/Types/Friendly/PlayerControllable/Abilities/DrifterTransferenceAbility",
+      "CardImage": "Panel.png",
+      "Name": "Transference Surge",
+      "Introduced": "33",
+      "Icon": "Panel.png",
+      "Preview": "PanelPreview.webm",
+      "PreviewFallback": "PanelPreview.jpg",
+      "CostType": "time"
     },
     "Switch Teleport": {
       "Description": "Loki instantaneously swaps positions with a target, confusing the enemy.",
@@ -4072,22 +4086,21 @@
       "PreviewFallback": "SwitchTeleportPreview.jpg",
       "Icon": "SwitchTeleportIcon(xWhite).png"
     },
-    "Tempest Barrage": {
-      "Description": "Summon a tempest to rain down upon a target area.",
-      "Cost": 25,
+    "Strangledome": {
+      "Description": "Weave a dome of living chain that ensnares and strangles any enemy within, and any foolish enough to approach. Foes outside the trap will try to hasten their comrade's deaths by shooting them. Crack Whipclaw on the dome to further damage any trapped enemies.",
+      "Cost": 100,
       "Augments": [
-        "Viral Tempest"
+        "Pilfering Strangledome"
       ],
-      "Subsumable": true,
-      "Powersuit": "Hydroid",
-      "Key": 1,
-      "CardImage": "TempestBarrageModx256.png",
-      "Name": "Tempest Barrage",
-      "Introduced": "13",
-      "InternalName": "/Lotus/Powersuits/Pirate/Abilities/CannonBarrageAbility",
-      "Preview": "TempestBarragePreview.webm",
-      "PreviewFallback": "TempestBarragePreview.jpg",
-      "Icon": "TempestBarrageIcon(xWhite).png"
+      "Powersuit": "Khora",
+      "Key": 4,
+      "CardImage": "StrangledomeModx256.png",
+      "Name": "Strangledome",
+      "Introduced": "22.18",
+      "InternalName": "/Lotus/Powersuits/Khora/Abilities/KhoraCageAbility",
+      "Preview": "StrangledomePreview.webm",
+      "PreviewFallback": "StrangledomePreview.jpg",
+      "Icon": "StrangledomeIcon(xWhite).png"
     },
     "Storm of Ukko": {
       "Description": "The Void answers Kullervo's invocation with a storm of daggers that rain down upon his enemies.",
@@ -4118,6 +4131,49 @@
       "PreviewFallback": "StinkbrainPreview.jpg",
       "Icon": "StinkbrainIcon(xWhite).png"
     },
+    "Tempest Barrage": {
+      "Description": "Summon a tempest to rain down upon a target area.",
+      "Cost": 25,
+      "Augments": [
+        "Viral Tempest"
+      ],
+      "Subsumable": true,
+      "Powersuit": "Hydroid",
+      "Key": 1,
+      "CardImage": "TempestBarrageModx256.png",
+      "Name": "Tempest Barrage",
+      "Introduced": "13",
+      "InternalName": "/Lotus/Powersuits/Pirate/Abilities/CannonBarrageAbility",
+      "Preview": "TempestBarragePreview.webm",
+      "PreviewFallback": "TempestBarragePreview.jpg",
+      "Icon": "TempestBarrageIcon(xWhite).png"
+    },
+    "Stasis": {
+      "Description": "Freezes Rift-bound enemies. While active, enemy projectiles are arrested in mid-air, resuming its trajectory when stasis ends.",
+      "Cost": 50,
+      "Powersuit": "Limbo",
+      "Key": 2,
+      "CardImage": "StasisModx256.png",
+      "Name": "Stasis",
+      "Introduced": "20",
+      "InternalName": "/Lotus/Powersuits/Magician/Abilities/MagicianStasisAbility",
+      "Preview": "StasisPreview.webm",
+      "PreviewFallback": "StasisPreview.jpg",
+      "Icon": "StasisIcon(xWhite).png"
+    },
+    "Fighter Escort": {
+      "Description": "Deploys drones that fight alongside the Warframe, each detonating in a destructive blast when killed.",
+      "Cost": 100,
+      "Powersuit": "Itzal",
+      "Key": 4,
+      "CardImage": "FighterEscort.png",
+      "Name": "Fighter Escort",
+      "Introduced": "15.7.2",
+      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/DistractionDronesAbility",
+      "Preview": "FighterEscortPreview.webm",
+      "PreviewFallback": "FighterEscortPreview.jpg",
+      "Icon": "FighterEscortIcon(xWhite).png"
+    },
     "Jade Stars": {
       "Description": "Sirius conjures Jade Light motes that slowly regenerate over time. Attacking enemies launches the motes, dealing <DT_FIRE_COLOR>Heat Damage and Status Effect.\r\n\r\n(HOLD) Swap to Orion and use Astral Shell.",
       "Cost": 50,
@@ -4132,19 +4188,18 @@
       "PreviewFallback": "JadeStarsPreview.jpg",
       "Icon": "JadeStarsIcon(xWhite).png"
     },
-    "Steadfast Dismount": {
-      "Description": "While riding a Kaithe, press 4 to dismount and gain 150 [[Overguard]]. 150 second cooldown between uses.\t",
-      "Cost": 150,
-      "Powersuit": "Kaithe",
-      "Key": 4,
-      "InternalName": "",
-      "CardImage": "SteadfastDismount(Drifter)Icon(xLight).png",
-      "Name": "Steadfast Dismount",
-      "Introduced": "33",
-      "Icon": "SteadfastDismount(Drifter)Icon(xLight).png",
-      "Preview": "SteadfastDismount(Drifter)Preview.webm",
-      "PreviewFallback": "SteadfastDismount(Drifter)Preview.jpg",
-      "CostType": "time"
+    "Parasitic Armor": {
+      "Description": "Sacrifice Shields to reinforce Armor for a period of time.",
+      "Cost": 50,
+      "Subsumable": true,
+      "Powersuit": "Helminth",
+      "CardImage": "ParasiticArmorIcon(xWhite).png",
+      "Name": "Parasitic Armor",
+      "Introduced": "30.5",
+      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/HelminthShieldArmorAbility",
+      "Preview": "ParasiticArmorPreview.webm",
+      "PreviewFallback": "ParasiticArmorPreview.jpg",
+      "Icon": "ParasiticArmorIcon(xWhite).png"
     },
     "Hysteria": {
       "Description": "Valkyr bares her deadly claws, unleashing devastating attacks that also heal her. Valkyr becomes immune to Status Effects and her Armor bonus from Warcry is multiplied while using the claws.",
@@ -4165,18 +4220,22 @@
       "PreviewFallback": "HysteriaPreview.jpg",
       "Weapon": "Valkyr Talons"
     },
-    "Stasis": {
-      "Description": "Freezes Rift-bound enemies. While active, enemy projectiles are arrested in mid-air, resuming its trajectory when stasis ends.",
-      "Cost": 50,
-      "Powersuit": "Limbo",
-      "Key": 2,
-      "CardImage": "StasisModx256.png",
-      "Name": "Stasis",
-      "Introduced": "20",
-      "InternalName": "/Lotus/Powersuits/Magician/Abilities/MagicianStasisAbility",
-      "Preview": "StasisPreview.webm",
-      "PreviewFallback": "StasisPreview.jpg",
-      "Icon": "StasisIcon(xWhite).png"
+    "Spellbind": {
+      "Description": "Enemies fumble their weapons as they are whisked into the air. Nearby allies become immune to Status Effects. Hold the ability to cast the immunity onto Titania.",
+      "Cost": 25,
+      "Augments": [
+        "Spellbound Harvest"
+      ],
+      "Subsumable": true,
+      "Powersuit": "Titania",
+      "Key": 1,
+      "CardImage": "SpellbindModx256.png",
+      "Name": "Spellbind",
+      "Introduced": "The Silver Grove",
+      "InternalName": "/Lotus/Powersuits/Fairy/Abilities/FairyDustAbility",
+      "Preview": "SpellbindPreview.webm",
+      "PreviewFallback": "SpellbindPreview.jpg",
+      "Icon": "SpellbindIcon(xWhite).png"
     },
     "Neote": {
       "Description": "Lunge with Narin's ice rapier Neote, inflicting <DT_FREEZE_COLOR> Cold Damage and <DT_FREEZE_COLOR> Cold and <DT_PUNCTURE_COLOR> Puncture Status Effect on foes directly ahead of her.\r\n\r\nGain Ice for each enemy hit.",
@@ -4208,55 +4267,54 @@
       "PreviewFallback": "Widow'sBroodPreview.jpg",
       "Icon": "Widow'sBroodIcon(xWhite).png"
     },
-    "Smoke Screen": {
-      "Description": "Drops a smoke bomb that stuns enemies and obscures their vision, rendering Ash invisible for a short time.",
-      "Cost": 35,
-      "Augments": [
-        "Smoke Shadow"
-      ],
-      "Powersuit": "Ash",
-      "Key": 2,
-      "CardImage": "SmokeScreenModx256.png",
-      "Name": "Smoke Screen",
-      "Introduced": "Vanilla",
-      "InternalName": "/Lotus/Powersuits/Ninja/Abilities/SmokeScreenAbility",
-      "Preview": "SmokeScreenPreview.webm",
-      "PreviewFallback": "SmokeScreenPreview.jpg",
-      "Icon": "SmokeScreenIcon(xWhite).png"
-    },
-    "Spellbind": {
-      "Description": "Enemies fumble their weapons as they are whisked into the air. Nearby allies become immune to Status Effects. Hold the ability to cast the immunity onto Titania.",
-      "Cost": 25,
-      "Augments": [
-        "Spellbound Harvest"
-      ],
-      "Subsumable": true,
-      "Powersuit": "Titania",
-      "Key": 1,
-      "CardImage": "SpellbindModx256.png",
-      "Name": "Spellbind",
-      "Introduced": "The Silver Grove",
-      "InternalName": "/Lotus/Powersuits/Fairy/Abilities/FairyDustAbility",
-      "Preview": "SpellbindPreview.webm",
-      "PreviewFallback": "SpellbindPreview.jpg",
-      "Icon": "SpellbindIcon(xWhite).png"
-    },
-    "Spectrorage": {
-      "Description": "Trap enemies in a carousel of mirrors, forcing them to attack visions of their true selves. Destroyed mirrors damage their attackers, as does the collapse of the carousel.",
+    "Polarize": {
+      "Description": "Emit an energy pulse that depletes enemy shields and armor as it restores ally shields. Debris left over from the pulse becomes Polarize Shards. Nearby Polarize Shards orbit Mag and cut enemies, inflicting <DT_SLASH_COLOR>Slash Status Effect.",
       "Cost": 75,
       "Augments": [
-        "Spectrosiphon"
+        "Counter Pulse"
       ],
-      "Subsumable": true,
-      "Powersuit": "Gara",
+      "Powersuit": "Mag",
       "Key": 3,
-      "CardImage": "SpectrorageModx256.png",
-      "Name": "Spectrorage",
-      "Introduced": "22",
-      "InternalName": "/Lotus/Powersuits/Glass/Abilities/GlassFragmentAbility",
-      "Preview": "SpectroragePreview.webm",
-      "PreviewFallback": "SpectroragePreview.jpg",
-      "Icon": "SpectrorageIcon(xWhite).png"
+      "CardImage": "PolarizeModx256.png",
+      "Name": "Polarize",
+      "Introduced": "Vanilla",
+      "InternalName": "/Lotus/Powersuits/Mag/Abilities/ShieldRegenAbility",
+      "Preview": "PolarizePreview.webm",
+      "PreviewFallback": "PolarizePreview.jpg",
+      "Icon": "PolarizeIcon(xWhite).png"
+    },
+    "Sow": {
+      "Description": "Plant a death seed in nearby targets to drain their lifeforce. Reap what has been sown to detonate afflicted enemies, dealing a percentage of their health as radial damage. The souls of the dead fill the Death Well. ",
+      "Cost": 50,
+      "Augments": [
+        "Dark Propagation"
+      ],
+      "Powersuit": "Sevagoth",
+      "Key": 2,
+      "CardImage": "SowModx256.png",
+      "Name": "Sow",
+      "Introduced": "30",
+      "InternalName": "/Lotus/Powersuits/Wraith/Abilities/WraithSowAbility",
+      "Preview": "SowPreview.webm",
+      "PreviewFallback": "SowPreview.jpg",
+      "Icon": "SowIcon(xWhite).png"
+    },
+    "Sol Gate": {
+      "Description": "Open a portal to the sun to irradiate enemies with a devastating beam of pure solar plasma. Hold fire to double Damage at the cost of increased energy consumption. For the duration of an attack enemies damaged by Sol Gate are increasingly more vulnerable to it.",
+      "Cost": 25,
+      "Augments": [
+        "Cataclysmic Gate"
+      ],
+      "Powersuit": "Wisp",
+      "Key": 4,
+      "IsChanneled": true,
+      "CardImage": "SolGate.png",
+      "Name": "Sol Gate",
+      "Introduced": "25",
+      "InternalName": "/Lotus/Powersuits/Wisp/Abilities/WispSunAbility",
+      "Preview": "SolGatePreview.webm",
+      "PreviewFallback": "SolGatePreview.jpg",
+      "Icon": "SolGateIcon(xWhite).png"
     },
     "Mach Rush": {
       "Description": "Burst into a hyper-sprint bowling over enemies and charging the battery. Crashing into solid objects generates a powerful shockwave. Hold to rush continuously.",
@@ -4291,38 +4349,34 @@
       "PreviewFallback": "AntimatterDropPreview.jpg",
       "Icon": "AntimatterDropIcon(xWhite).png"
     },
-    "Immolation": {
-      "Description": "Protect Ember with flame armor that burns stronger over time, consuming energy once its meter is at full strength. Cast again to extinguish the flame.",
-      "Cost": 50,
+    "Smoke Screen": {
+      "Description": "Drops a smoke bomb that stuns enemies and obscures their vision, rendering Ash invisible for a short time.",
+      "Cost": 35,
       "Augments": [
-        "Immolated Radiance"
+        "Smoke Shadow"
       ],
-      "Powersuit": "Ember",
+      "Powersuit": "Ash",
       "Key": 2,
-      "IsChanneled": true,
-      "CardImage": "ImmolationModx256.png",
-      "Name": "Immolation",
-      "Introduced": "26",
-      "InternalName": "/Lotus/Powersuits/Ember/Abilities/EmberImmolationAbility",
-      "Preview": "ImmolationPreview.webm",
-      "PreviewFallback": "ImmolationPreview.jpg",
-      "Icon": "ImmolationIcon(xWhite).png"
+      "CardImage": "SmokeScreenModx256.png",
+      "Name": "Smoke Screen",
+      "Introduced": "Vanilla",
+      "InternalName": "/Lotus/Powersuits/Ninja/Abilities/SmokeScreenAbility",
+      "Preview": "SmokeScreenPreview.webm",
+      "PreviewFallback": "SmokeScreenPreview.jpg",
+      "Icon": "SmokeScreenIcon(xWhite).png"
     },
-    "Sow": {
-      "Description": "Plant a death seed in nearby targets to drain their lifeforce. Reap what has been sown to detonate afflicted enemies, dealing a percentage of their health as radial damage. The souls of the dead fill the Death Well. ",
-      "Cost": 50,
-      "Augments": [
-        "Dark Propagation"
-      ],
-      "Powersuit": "Sevagoth",
-      "Key": 2,
-      "CardImage": "SowModx256.png",
-      "Name": "Sow",
-      "Introduced": "30",
-      "InternalName": "/Lotus/Powersuits/Wraith/Abilities/WraithSowAbility",
-      "Preview": "SowPreview.webm",
-      "PreviewFallback": "SowPreview.jpg",
-      "Icon": "SowIcon(xWhite).png"
+    "Smoke Screen (Stalker)": {
+      "Description": "Cast a shadow that stuns enemies and obscures their vision, briefly making Stalker invisible.",
+      "Cost": 75,
+      "Powersuit": "Stalker",
+      "Key": 3,
+      "CardImage": "SmokeScreen.png",
+      "Name": "Smoke Screen (Stalker)",
+      "Introduced": "33",
+      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/StalkerSmokeScreenAbility",
+      "Preview": "SmokeScreenPreview.webm",
+      "PreviewFallback": "SmokeScreenPreview.jpg",
+      "Icon": "SmokeScreenIcon(xWhite).png"
     },
     "Smoke Screen (Drifter)": {
       "Description": "",
@@ -4338,22 +4392,18 @@
       "PreviewFallback": "SmokeScreen(Drifter)Preview.jpg",
       "CostType": "time"
     },
-    "Sol Gate": {
-      "Description": "Open a portal to the sun to irradiate enemies with a devastating beam of pure solar plasma. Hold fire to double Damage at the cost of increased energy consumption. For the duration of an attack enemies damaged by Sol Gate are increasingly more vulnerable to it.",
-      "Cost": 25,
-      "Augments": [
-        "Cataclysmic Gate"
-      ],
-      "Powersuit": "Wisp",
-      "Key": 4,
-      "IsChanneled": true,
-      "CardImage": "SolGate.png",
-      "Name": "Sol Gate",
-      "Introduced": "25",
-      "InternalName": "/Lotus/Powersuits/Wisp/Abilities/WispSunAbility",
-      "Preview": "SolGatePreview.webm",
-      "PreviewFallback": "SolGatePreview.jpg",
-      "Icon": "SolGateIcon(xWhite).png"
+    "Blood Gambit": {
+      "Description": "Finish the fight at any cost. With Blood Gambit active, upfront damage is reduced and the remainder is distributed as <DT_SLASH_COLOR>Slash Status Effect over time. Ability Attacks gain Life Steal and a large Multishot bonus. Kills have a chance to clear the <DT_SLASH_COLOR>Slash Status Effect.",
+      "Cost": 0,
+      "Powersuit": "Brysko",
+      "Key": 3,
+      "CardImage": "BloodGambitx256.png",
+      "Name": "Blood Gambit",
+      "Introduced": "45",
+      "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoGritAbility",
+      "Preview": "BloodGambitPreview.webm",
+      "PreviewFallback": "BloodGambitPreview.jpg",
+      "Icon": "BloodGambitIcon(xWhite).png"
     },
     "Splinter Storm": {
       "Description": "Gara's armor splinters into a maelstrom of shattered glass. Allies who contact the cloud are fortified against damage.",
@@ -4371,18 +4421,21 @@
       "PreviewFallback": "SplinterStormPreview.jpg",
       "Icon": "SplinterStormIcon(xWhite).png"
     },
-    "Smoke Screen (Stalker)": {
-      "Description": "Cast a shadow that stuns enemies and obscures their vision, briefly making Stalker invisible.",
-      "Cost": 75,
-      "Powersuit": "Stalker",
-      "Key": 3,
-      "CardImage": "SmokeScreen.png",
-      "Name": "Smoke Screen (Stalker)",
-      "Introduced": "33",
-      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/StalkerSmokeScreenAbility",
-      "Preview": "SmokeScreenPreview.webm",
-      "PreviewFallback": "SmokeScreenPreview.jpg",
-      "Icon": "SmokeScreenIcon(xWhite).png"
+    "Sleight of Hand": {
+      "Description": "Booby trap nearby objects while conjuring an irresistible jewel that bursts with radial blind when touched in darkness, or a radial explosion in light. Conjure multiple smaller jewels with the help of Hall of Mirrors.",
+      "Cost": 50,
+      "Augments": [
+        "Explosive Legerdemain"
+      ],
+      "Powersuit": "Mirage",
+      "Key": 2,
+      "CardImage": "SleightOfHandModx256.png",
+      "Name": "Sleight of Hand",
+      "Introduced": "14",
+      "InternalName": "/Lotus/Powersuits/Harlequin/Abilities/HarlequinObjectChangeAbility",
+      "Preview": "SleightOfHandPreview.webm",
+      "PreviewFallback": "SleightOfHandPreview.jpg",
+      "Icon": "SleightOfHandIcon(xWhite).png"
     },
     "Reave": {
       "Description": "Dash through enemies as a wall of sentient energy, leeching shields and health from any encountered, enhanced for thralls.",
@@ -4401,18 +4454,21 @@
       "PreviewFallback": "ReavePreview.jpg",
       "Icon": "ReaveIcon(xWhite).png"
     },
-    "Parasitic Armor": {
-      "Description": "Sacrifice Shields to reinforce Armor for a period of time.",
+    "Omikuji": {
+      "Description": "Koumei glimpses a favorable future and the precise steps needed to reach it. Complete the challenge to earn a Decree. Unlucky rolls add a debuff, but you can hold the ability to reject the Omikuji.\r\n\r\nA roll of triple sixes grants a Decree without a challenge.",
       "Cost": 50,
-      "Subsumable": true,
-      "Powersuit": "Helminth",
-      "CardImage": "ParasiticArmorIcon(xWhite).png",
-      "Name": "Parasitic Armor",
-      "Introduced": "30.5",
-      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/HelminthShieldArmorAbility",
-      "Preview": "ParasiticArmorPreview.webm",
-      "PreviewFallback": "ParasiticArmorPreview.jpg",
-      "Icon": "ParasiticArmorIcon(xWhite).png"
+      "Augments": [
+        "Omikuji's Fortune"
+      ],
+      "Powersuit": "Koumei",
+      "Key": 2,
+      "CardImage": "OmikujiModx256.png",
+      "Name": "Omikuji",
+      "Introduced": "37",
+      "InternalName": "/Lotus/Powersuits/Koumei/Abilities/KoumeiFortuneAbility",
+      "Preview": "OmikujiPreview.webm",
+      "PreviewFallback": "OmikujiPreview.jpg",
+      "Icon": "OmikujiIcon(xWhite).png"
     },
     "Silken Stride": {
       "Description": "Unfurl Oraxia's spider legs and go on the prowl. Oraxia is immune to Status Effects and has increased Maximum Health. Ranged Weapons are imbued with <DT_POISON_COLOR> Toxin Damage. Killing enemies causes them to burst with <DT_POISON_COLOR>Toxin.\r\n\r\nSilken Thread: Tap Dodge to leap to a targeted surface.",
@@ -4428,21 +4484,22 @@
       "PreviewFallback": "SilkenStridePreview.jpg",
       "Icon": "SilkenStrideIcon(xWhite).png"
     },
-    "Sleight of Hand": {
-      "Description": "Booby trap nearby objects while conjuring an irresistible jewel that bursts with radial blind when touched in darkness, or a radial explosion in light. Conjure multiple smaller jewels with the help of Hall of Mirrors.",
-      "Cost": 50,
+    "Silence": {
+      "Description": "Using Silence surrounds Banshee in an aura that stuns enemies, limits their perception and tactical response to gunfire and Warframe attacks, and renders them unable to activate their abilities.",
+      "Cost": 75,
       "Augments": [
-        "Explosive Legerdemain"
+        "Savage Silence"
       ],
-      "Powersuit": "Mirage",
-      "Key": 2,
-      "CardImage": "SleightOfHandModx256.png",
-      "Name": "Sleight of Hand",
-      "Introduced": "14",
-      "InternalName": "/Lotus/Powersuits/Harlequin/Abilities/HarlequinObjectChangeAbility",
-      "Preview": "SleightOfHandPreview.webm",
-      "PreviewFallback": "SleightOfHandPreview.jpg",
-      "Icon": "SleightOfHandIcon(xWhite).png"
+      "Subsumable": true,
+      "Powersuit": "Banshee",
+      "Key": 3,
+      "CardImage": "SilenceModx256.png",
+      "Name": "Silence",
+      "Introduced": "7",
+      "InternalName": "/Lotus/Powersuits/Banshee/Abilities/SilenceAbility",
+      "Preview": "SilencePreview.webm",
+      "PreviewFallback": "SilencePreview.jpg",
+      "Icon": "SilenceIcon(xWhite).png"
     },
     "Arch Line": {
       "Description": "Launch a tethered hook that either pulls enemies close, or pulls the Warframe toward any stationary objects it hooks onto.",
@@ -4471,52 +4528,6 @@
       "PreviewFallback": "GuardModePreview.jpg",
       "Icon": "GuardModeIcon(xWhite).png"
     },
-    "Omikuji": {
-      "Description": "Koumei glimpses a favorable future and the precise steps needed to reach it. Complete the challenge to earn a Decree. Unlucky rolls add a debuff, but you can hold the ability to reject the Omikuji.\r\n\r\nA roll of triple sixes grants a Decree without a challenge.",
-      "Cost": 50,
-      "Augments": [
-        "Omikuji's Fortune"
-      ],
-      "Powersuit": "Koumei",
-      "Key": 2,
-      "CardImage": "OmikujiModx256.png",
-      "Name": "Omikuji",
-      "Introduced": "37",
-      "InternalName": "/Lotus/Powersuits/Koumei/Abilities/KoumeiFortuneAbility",
-      "Preview": "OmikujiPreview.webm",
-      "PreviewFallback": "OmikujiPreview.jpg",
-      "Icon": "OmikujiIcon(xWhite).png"
-    },
-    "Silence": {
-      "Description": "Using Silence surrounds Banshee in an aura that stuns enemies, limits their perception and tactical response to gunfire and Warframe attacks, and renders them unable to activate their abilities.",
-      "Cost": 75,
-      "Augments": [
-        "Savage Silence"
-      ],
-      "Subsumable": true,
-      "Powersuit": "Banshee",
-      "Key": 3,
-      "CardImage": "SilenceModx256.png",
-      "Name": "Silence",
-      "Introduced": "7",
-      "InternalName": "/Lotus/Powersuits/Banshee/Abilities/SilenceAbility",
-      "Preview": "SilencePreview.webm",
-      "PreviewFallback": "SilencePreview.jpg",
-      "Icon": "SilenceIcon(xWhite).png"
-    },
-    "Hakchum": {
-      "Description": "Tap to leap into the air, tap again to land at target location. Applies <DT_FREEZE_COLOR> Cold Damage Vulnerability and Status Effect in a large radius upon landing.\r\n\r\nGain Ice for each enemy hit.",
-      "Cost": 75,
-      "Powersuit": "Narin",
-      "Key": 3,
-      "CardImage": "Hakchum(xWhite).png",
-      "Name": "Hakchum",
-      "Introduced": "44",
-      "InternalName": "/Lotus/Powersuits/Duelist/Abilities/DuelistLeapAbility",
-      "Preview": "HakchumPreview.webm",
-      "PreviewFallback": "HakchumPreview.jpg",
-      "Icon": "Hakchum(xWhite).png"
-    },
     "Sickening Pulse": {
       "Description": "Emit a pulse that adds stacks to Status Effects already afflicting enemies. The damage of <DT_SLASH_COLOR>Slash, <DT_FIRE_COLOR>Heat, and <DT_POISON_COLOR>Toxin effects, excluding those created by Sickening Pulse itself, are added together to create a new instance of the Effect with a refreshed timer",
       "Cost": 50,
@@ -4530,21 +4541,35 @@
       "PreviewFallback": "SickeningPulsePreview.jpg",
       "Icon": "SickeningPulseIcon(xWhite).png"
     },
-    "Wormhole": {
-      "Description": "Creates a wormhole allowing instantaneous travel. Hold the ability to visualize placement.",
-      "Cost": 75,
+    "Shuriken": {
+      "Description": "Launches a spinning blade of pain, dealing high damage and impaling enemies to walls.",
+      "Cost": 25,
       "Augments": [
-        "Escape Velocity"
+        "Seeking Shuriken"
       ],
-      "Powersuit": "Nova",
+      "Subsumable": true,
+      "Powersuit": "Ash",
+      "Key": 1,
+      "CardImage": "ShurikenModx256.png",
+      "Name": "Shuriken",
+      "Introduced": "Vanilla",
+      "InternalName": "/Lotus/Powersuits/Ninja/Abilities/GlaiveAbility",
+      "Preview": "ShurikenPreview.webm",
+      "PreviewFallback": "ShurikenPreview.jpg",
+      "Icon": "ShurikenIcon(xWhite).png"
+    },
+    "Hakchum": {
+      "Description": "Tap to leap into the air, tap again to land at target location. Applies <DT_FREEZE_COLOR> Cold Damage Vulnerability and Status Effect in a large radius upon landing.\r\n\r\nGain Ice for each enemy hit.",
+      "Cost": 75,
+      "Powersuit": "Narin",
       "Key": 3,
-      "CardImage": "WormHoleModx256.png",
-      "Name": "Wormhole",
-      "Introduced": "9",
-      "InternalName": "/Lotus/Powersuits/AntiMatter/Abilities/WormHoleAbility",
-      "Preview": "WormHolePreview.webm",
-      "PreviewFallback": "WormHolePreview.jpg",
-      "Icon": "WormholeIcon(xWhite).png"
+      "CardImage": "Hakchum(xWhite).png",
+      "Name": "Hakchum",
+      "Introduced": "44",
+      "InternalName": "/Lotus/Powersuits/Duelist/Abilities/DuelistLeapAbility",
+      "Preview": "HakchumPreview.webm",
+      "PreviewFallback": "HakchumPreview.jpg",
+      "Icon": "Hakchum(xWhite).png"
     },
     "Shooting Gallery": {
       "Description": "Gives an ally Extra Damage while jamming the guns of nearby enemies. This power shifts between team members.",
@@ -4563,38 +4588,21 @@
       "PreviewFallback": "ShootingGalleryPreview.jpg",
       "Icon": "ShootingGalleryIcon(xWhite).png"
     },
-    "Shock": {
-      "Description": "Launch a voltaic projectile that stuns and damages its target. A chain of electricity extends from the target to shock nearby enemies.",
-      "Cost": 15,
+    "Wormhole": {
+      "Description": "Creates a wormhole allowing instantaneous travel. Hold the ability to visualize placement.",
+      "Cost": 75,
       "Augments": [
-        "Shock Trooper"
+        "Escape Velocity"
       ],
-      "Subsumable": true,
-      "Powersuit": "Volt",
-      "Key": 1,
-      "CardImage": "ShockModx256.png",
-      "Name": "Shock",
-      "Introduced": "5.3",
-      "InternalName": "/Lotus/Powersuits/Volt/Abilities/ShockAbility",
-      "Preview": "ShockPreview.webm",
-      "PreviewFallback": "ShockPreview.jpg",
-      "Icon": "ShockIcon(xWhite).png"
-    },
-    "Energy Shell": {
-      "Description": "Forms a protective energy shell around the Warframe",
-      "Cost": 25,
-      "Augments": [
-        "Energy Field"
-      ],
-      "Powersuit": "Odonata",
-      "Key": 1,
-      "CardImage": "EnergyShell.png",
-      "Name": "Energy Shell",
-      "Introduced": "15",
-      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/FireShieldAbility",
-      "Preview": "EnergyShellPreview.webm",
-      "PreviewFallback": "EnergyShellPreview.jpg",
-      "Icon": "EnergyShellIcon(xWhite).png"
+      "Powersuit": "Nova",
+      "Key": 3,
+      "CardImage": "WormHoleModx256.png",
+      "Name": "Wormhole",
+      "Introduced": "9",
+      "InternalName": "/Lotus/Powersuits/AntiMatter/Abilities/WormHoleAbility",
+      "Preview": "WormHolePreview.webm",
+      "PreviewFallback": "WormHolePreview.jpg",
+      "Icon": "WormholeIcon(xWhite).png"
     },
     "Light Verse": {
       "Description": "Dante's vitalizing composition grants him and his allies Overguard and restores their Health.",
@@ -4625,6 +4633,52 @@
       "PreviewFallback": "ShadowsOfTheDeadPreview.jpg",
       "Icon": "ShadowsOfTheDeadIcon(xWhite).png"
     },
+    "Energy Shell": {
+      "Description": "Forms a protective energy shell around the Warframe",
+      "Cost": 25,
+      "Augments": [
+        "Energy Field"
+      ],
+      "Powersuit": "Odonata",
+      "Key": 1,
+      "CardImage": "EnergyShell.png",
+      "Name": "Energy Shell",
+      "Introduced": "15",
+      "InternalName": "/Lotus/Powersuits/Archwing/ArchwingAbilities/FireShieldAbility",
+      "Preview": "EnergyShellPreview.webm",
+      "PreviewFallback": "EnergyShellPreview.jpg",
+      "Icon": "EnergyShellIcon(xWhite).png"
+    },
+    "Shadowgraph": {
+      "Description": "Bring shadowgraphs from Follie's sketchbook to life as items that can be used for tactical advantage. Shadowgraphs splash Inkblot onto nearby enemies when created.\r\n\r\nHOLD to open the Shadowgraph gear wheel.",
+      "Cost": 25,
+      "Powersuit": "Follie",
+      "Key": 2,
+      "CardImage": "Shadowgraph.png",
+      "Name": "Shadowgraph",
+      "Introduced": "42",
+      "InternalName": "/Lotus/Powersuits/Inkblot/Abilities/InkSketchAbility",
+      "Preview": "ShadowgraphPreview.webm",
+      "PreviewFallback": "ShadowgraphPreview.jpg",
+      "Icon": "ShadowgraphIcon(xWhite).png"
+    },
+    "Serene Storm": {
+      "Description": "With his Restraint eroded, Baruuk commands the Desert Wind to deliver powerful radial strikes with his fists and feet. Each moment commanding the storm restores his Restraint.",
+      "Cost": 0,
+      "Augments": [
+        "Reactive Storm"
+      ],
+      "Icon": "SereneStormIcon(xWhite).png",
+      "Powersuit": "Baruuk",
+      "Key": 4,
+      "CardImage": "SereneStormModx256.png",
+      "Name": "Serene Storm",
+      "Introduced": "24.2",
+      "InternalName": "/Lotus/Powersuits/Pacifist/Abilities/PacifistFistAbility",
+      "Preview": "SereneStormPreview.webm",
+      "PreviewFallback": "SereneStormPreview.jpg",
+      "Weapon": "Desert Wind"
+    },
     "Remedium": {
       "Description": "Uriel heals himself and his demons. If his demons are dead, they are resurrected.",
       "Cost": 50,
@@ -4640,18 +4694,18 @@
       "PreviewFallback": "UrielRemediumPreview.jpg",
       "Icon": "RemediumIcon(xWhite).png"
     },
-    "Shadowgraph": {
-      "Description": "Bring shadowgraphs from Follie's sketchbook to life as items that can be used for tactical advantage. Shadowgraphs splash Inkblot onto nearby enemies when created.\r\n\r\nHOLD to open the Shadowgraph gear wheel.",
-      "Cost": 25,
-      "Powersuit": "Follie",
-      "Key": 2,
-      "CardImage": "Shadowgraph.png",
-      "Name": "Shadowgraph",
-      "Introduced": "42",
-      "InternalName": "/Lotus/Powersuits/Inkblot/Abilities/InkSketchAbility",
-      "Preview": "ShadowgraphPreview.webm",
-      "PreviewFallback": "ShadowgraphPreview.jpg",
-      "Icon": "ShadowgraphIcon(xWhite).png"
+    "Deadman's Hand": {
+      "Description": "Throw a volley of kinetic Portau cards, inflicting high <DT_ELECTRICITY_COLOR>Electricity Damage and Status Effect on nearby foes.",
+      "Cost": 0,
+      "Powersuit": "Brysko",
+      "Key": 1,
+      "CardImage": "Deadman'sHandx256.png",
+      "Name": "Deadman's Hand",
+      "Introduced": "45",
+      "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoCardsAbility",
+      "Preview": "Deadman'sHandPreview.webm",
+      "PreviewFallback": "Deadman'sHandPreview.jpg",
+      "Icon": "Deadman'sHandIcon(xWhite).png"
     },
     "Containment Wall": {
       "Description": "Contain the threat. Qorvex summons walls that slam together, damaging all enemies caught between them and inflicting <DT_RADIATION_COLOR>Radiation Status.",
@@ -4684,23 +4738,6 @@
       "PreviewFallback": "Restorative(Drifter)Preview.jpg",
       "CostType": "time"
     },
-    "Serene Storm": {
-      "Description": "With his Restraint eroded, Baruuk commands the Desert Wind to deliver powerful radial strikes with his fists and feet. Each moment commanding the storm restores his Restraint.",
-      "Cost": 0,
-      "Augments": [
-        "Reactive Storm"
-      ],
-      "Icon": "SereneStormIcon(xWhite).png",
-      "Powersuit": "Baruuk",
-      "Key": 4,
-      "CardImage": "SereneStormModx256.png",
-      "Name": "Serene Storm",
-      "Introduced": "24.2",
-      "InternalName": "/Lotus/Powersuits/Pacifist/Abilities/PacifistFistAbility",
-      "Preview": "SereneStormPreview.webm",
-      "PreviewFallback": "SereneStormPreview.jpg",
-      "Weapon": "Desert Wind"
-    },
     "Seeking Fire": {
       "Description": "Fires a large volley of homing missiles.",
       "Cost": 75,
@@ -4713,6 +4750,22 @@
       "Preview": "SeekingFirePreview.webm",
       "PreviewFallback": "SeekingFirePreview.jpg",
       "Icon": "SeekingFireIcon(xWhite).png"
+    },
+    "Radial Javelin": {
+      "Description": "Radial javelins impale nearby enemies, inflicting <DT_SLASH_COLOR>Slash Status.",
+      "Cost": 75,
+      "Augments": [
+        "Furious Javelin"
+      ],
+      "Powersuit": "Excalibur",
+      "Key": 3,
+      "CardImage": "RadialJavelinModx256.png",
+      "Name": "Radial Javelin",
+      "Introduced": "Vanilla",
+      "InternalName": "/Lotus/Powersuits/Excalibur/Abilities/RadialJavelinAbility",
+      "Preview": "RadialJavelinPreview.webm",
+      "PreviewFallback": "RadialJavelinPreview.jpg",
+      "Icon": "RadialJavelinIcon(xWhite).png"
     },
     "Riptide": {
       "Description": "Drag enemies into a crushing maelstrom and then blow them away in a watery burst. Each enemy trapped in the vortex increases the burst's damage.",
@@ -4773,19 +4826,6 @@
       "PreviewFallback": "CrystallizePreview.jpg",
       "Icon": "CrystallizeIcon(xWhite).png"
     },
-    "Seek": {
-      "Description": "Plant an antenna that projects a forward wave scan. Detected enemies take increased Weak Point Damage, and become visible through walls. Weapons gain Punch through.",
-      "Cost": 25,
-      "Powersuit": "Cyte-09",
-      "Key": 1,
-      "CardImage": "SeekModx256.png",
-      "Name": "Seek",
-      "Introduced": "38",
-      "InternalName": "/Lotus/Powersuits/Frumentarius/Abilities/FrumentariusScanAbility",
-      "Preview": "SeekPreview.webm",
-      "PreviewFallback": "SeekPreview.jpg",
-      "Icon": "SeekIcon(xWhite).png"
-    },
     "Scarab Shell": {
       "Description": "Activate to form Armor by draining Inaros' Health. Activate again to stop the formation early. The protective layer reduces incoming Damage and absorbs Status Effects.",
       "Cost": 0,
@@ -4817,6 +4857,23 @@
       "Preview": "SandstormPreview.webm",
       "PreviewFallback": "SandstormPreview.jpg",
       "Icon": "SandstormIcon(xWhite).png"
+    },
+    "Larva": {
+      "Description": "Spawn an Infested pod that erupts with tendrils, latches onto nearby enemies and pulls them in. Enemies killed while held have a chance of generating a Mutation stack.",
+      "Cost": 25,
+      "Augments": [
+        "Larva Burst"
+      ],
+      "Subsumable": true,
+      "Powersuit": "Nidus",
+      "Key": 2,
+      "CardImage": "LarvaModx256.png",
+      "Name": "Larva",
+      "Introduced": "19.5",
+      "InternalName": "/Lotus/Powersuits/Infestation/Abilities/InfestTendrilsAbility",
+      "Preview": "LarvaPreview.webm",
+      "PreviewFallback": "LarvaPreview.jpg",
+      "Icon": "LarvaIcon(xWhite).png"
     },
     "Invisibility": {
       "Description": "Loki camouflages himself, becoming invisible to enemies.",
@@ -4851,22 +4908,6 @@
       "PreviewFallback": "TharrosStrikePreview.jpg",
       "Icon": "TharrosStrikeIcon(xWhite).png"
     },
-    "Rotorswell": {
-      "Description": "Gyre's mechanisms spin at incredible speeds, generating an Electric Field that shocks nearby enemies. When Gyre gets a critical hit, a large electrical discharge will chain from the enemy that was hit to nearby enemies.",
-      "Cost": 100,
-      "Augments": [
-        "Reverse Rotorswell"
-      ],
-      "Powersuit": "Gyre",
-      "Key": 4,
-      "CardImage": "RotorswellModx256.png",
-      "Name": "Rotorswell",
-      "Introduced": "31.5",
-      "InternalName": "/Lotus/Powersuits/Gyre/Abilities/GyreOverchargedAbility",
-      "Preview": "RotorswellPreview.webm",
-      "PreviewFallback": "RotorswellPreview.jpg",
-      "Icon": "RotorswellIcon(xWhite).png"
-    },
     "Marked": {
       "Description": "Stun a target. When a target dies, a portion of damage dealt to the target is dealt to other nearby enemies.",
       "Cost": 50,
@@ -4879,6 +4920,19 @@
       "Preview": "MarkedPreview.webm",
       "PreviewFallback": "MarkedPreview.jpg",
       "Icon": "MarkedIcon(xWhite).png"
+    },
+    "Ripper's Wail": {
+      "Description": "Rip on the guitar to make Temple briefly invulnerable while healing them. Ally's weapons in <AFFINITY_SHARE>Affinity Range are lit-up with extra <DT_FIRE_COLOR>Heat Damage each time an ability is used on the Backbeat and successfully hits enemies.\r\n\r\nBackbeat Timing: Invulnerability lasts longer.",
+      "Cost": 50,
+      "Powersuit": "Temple",
+      "Key": 3,
+      "CardImage": "Ripper'sWail.png",
+      "Name": "Ripper's Wail",
+      "Introduced": "38.5",
+      "InternalName": "/Lotus/Powersuits/Temple/Abilities/TempleSoloAbility",
+      "Preview": "Ripper'sWailPreview.webm",
+      "PreviewFallback": "Ripper'sWailPreview.jpg",
+      "Icon": "Ripper'sWailIcon(xWhite).png"
     },
     "Atomi-Shadow": {
       "Description": "Jump off the Atmonicycle and become invisible for a brief period.",
@@ -4911,18 +4965,21 @@
       "PreviewFallback": "RavenousPreview.jpg",
       "CostType": "mutation"
     },
-    "Ripper's Wail": {
-      "Description": "Rip on the guitar to make Temple briefly invulnerable while healing them. Ally's weapons in <AFFINITY_SHARE>Affinity Range are lit-up with extra <DT_FIRE_COLOR>Heat Damage each time an ability is used on the Backbeat and successfully hits enemies.\r\n\r\nBackbeat Timing: Invulnerability lasts longer.",
-      "Cost": 50,
-      "Powersuit": "Temple",
-      "Key": 3,
-      "CardImage": "Ripper'sWail.png",
-      "Name": "Ripper's Wail",
-      "Introduced": "38.5",
-      "InternalName": "/Lotus/Powersuits/Temple/Abilities/TempleSoloAbility",
-      "Preview": "Ripper'sWailPreview.webm",
-      "PreviewFallback": "Ripper'sWailPreview.jpg",
-      "Icon": "Ripper'sWailIcon(xWhite).png"
+    "Rhino Stomp": {
+      "Description": "Rhino stomps with force sufficient to disrupt time, tumbling enemies around him in stasis.",
+      "Cost": 100,
+      "Augments": [
+        "Reinforcing Stomp"
+      ],
+      "Powersuit": "Rhino",
+      "Key": 4,
+      "CardImage": "RhinoStompModx256.png",
+      "Name": "Rhino Stomp",
+      "Introduced": "Vanilla",
+      "InternalName": "/Lotus/Powersuits/Rhino/Abilities/RhinoStompAbility",
+      "Preview": "RhinoStompPreview.webm",
+      "PreviewFallback": "RhinoStompPreview.jpg",
+      "Icon": "RhinoStompIcon(xWhite).png"
     },
     "Pacify & Provoke": {
       "Description": "In Night-Form, reduces damage inflicted by nearby enemies. In Day-Form, increases Ability Strength of nearby allies.",
@@ -4967,35 +5024,6 @@
       "PreviewFallback": "MetronomePreview.jpg",
       "Icon": "MetronomeIcon(xWhite).png"
     },
-    "Rhino Stomp": {
-      "Description": "Rhino stomps with force sufficient to disrupt time, tumbling enemies around him in stasis.",
-      "Cost": 100,
-      "Augments": [
-        "Reinforcing Stomp"
-      ],
-      "Powersuit": "Rhino",
-      "Key": 4,
-      "CardImage": "RhinoStompModx256.png",
-      "Name": "Rhino Stomp",
-      "Introduced": "Vanilla",
-      "InternalName": "/Lotus/Powersuits/Rhino/Abilities/RhinoStompAbility",
-      "Preview": "RhinoStompPreview.webm",
-      "PreviewFallback": "RhinoStompPreview.jpg",
-      "Icon": "RhinoStompIcon(xWhite).png"
-    },
-    "Consume": {
-      "Description": "Dash through enemies and rip out their souls to heal Shadow.",
-      "Cost": 25,
-      "Powersuit": "Sevagoth's Shadow",
-      "Key": 2,
-      "CardImage": "ConsumeModx256.png",
-      "Name": "Consume",
-      "Introduced": "30",
-      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/ReaperHarvestAbility",
-      "Preview": "ConsumePreview.webm",
-      "PreviewFallback": "ConsumePreview.jpg",
-      "Icon": "ConsumeIcon(xWhite).png"
-    },
     "Cloud Walker": {
       "Description": "Evaporate into a cloud of mist and float through the battlefield, dazing any enemies encountered, while healing Wukong and his twin.",
       "Cost": 25,
@@ -5012,6 +5040,19 @@
       "PreviewFallback": "CloudWalkerPreview.jpg",
       "Icon": "CloudWalkerIcon(xWhite).png"
     },
+    "Consume": {
+      "Description": "Dash through enemies and rip out their souls to heal Shadow.",
+      "Cost": 25,
+      "Powersuit": "Sevagoth's Shadow",
+      "Key": 2,
+      "CardImage": "ConsumeModx256.png",
+      "Name": "Consume",
+      "Introduced": "30",
+      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/ReaperHarvestAbility",
+      "Preview": "ConsumePreview.webm",
+      "PreviewFallback": "ConsumePreview.jpg",
+      "Icon": "ConsumeIcon(xWhite).png"
+    },
     "Reroot": {
       "Description": "Revert to Sprodling form, spawning orbs that heal Nokko and grant a speed boost. While in this state, Nokko is untargetable and heals gradually.",
       "Cost": 50,
@@ -5027,6 +5068,24 @@
       "Preview": "RerootPreview.webm",
       "PreviewFallback": "RerootPreview.jpg",
       "Icon": "RerootIcon(xWhite).png"
+    },
+    "Razorwing": {
+      "Description": "Shrink down and take flight, while razorflies attack nearby enemies and amplify the damage they take.",
+      "Cost": 25,
+      "Augments": [
+        "Razorwing Blitz",
+        "Ironclad Flight"
+      ],
+      "Powersuit": "Titania",
+      "Key": 4,
+      "IsChanneled": true,
+      "CardImage": "RazorwingModx256.png",
+      "Name": "Razorwing",
+      "Introduced": "The Silver Grove",
+      "InternalName": "/Lotus/Powersuits/Fairy/Abilities/FairyFlightAbility",
+      "Preview": "RazorwingPreview.webm",
+      "PreviewFallback": "RazorwingPreview.jpg",
+      "Icon": "RazorwingIcon(xWhite).png"
     },
     "Toxic Lash": {
       "Description": "While active, attacks deal additional <DT_POISON_COLOR>Toxin Damage; this effect is doubled for Melee Strikes. Instantly burst spores when attacking afflicted enemies.",
@@ -5070,37 +5129,6 @@
       "PreviewFallback": "SeekerVolleyPreview.jpg",
       "Icon": "SeekerVolley.png"
     },
-    "Radial Javelin": {
-      "Description": "Radial javelins impale nearby enemies, inflicting <DT_SLASH_COLOR>Slash Status.",
-      "Cost": 75,
-      "Augments": [
-        "Furious Javelin"
-      ],
-      "Powersuit": "Excalibur",
-      "Key": 3,
-      "CardImage": "RadialJavelinModx256.png",
-      "Name": "Radial Javelin",
-      "Introduced": "Vanilla",
-      "InternalName": "/Lotus/Powersuits/Excalibur/Abilities/RadialJavelinAbility",
-      "Preview": "RadialJavelinPreview.webm",
-      "PreviewFallback": "RadialJavelinPreview.jpg",
-      "Icon": "RadialJavelinIcon(xWhite).png"
-    },
-    "Gloom": {
-      "Description": "Summon a radial pulse wave that ensnares and slows enemies, siphoning their lifeforce for the Death Well. Allies within the wave steal health with each attack. ",
-      "Cost": 50,
-      "Subsumable": true,
-      "Powersuit": "Sevagoth",
-      "Key": 3,
-      "IsChanneled": true,
-      "CardImage": "GloomModx256.png",
-      "Name": "Gloom",
-      "Introduced": "30",
-      "InternalName": "/Lotus/Powersuits/Wraith/Abilities/WraithGloomAbility",
-      "Preview": "GloomPreview.webm",
-      "PreviewFallback": "GloomPreview.jpg",
-      "Icon": "GloomIcon(xWhite).png"
-    },
     "Radial Blind": {
       "Description": "Emit a bright flash of light, blinding all nearby enemies.",
       "Cost": 50,
@@ -5119,6 +5147,21 @@
       "PreviewFallback": "RadialBlindPreview.jpg",
       "Icon": "RadialBlindIcon(xWhite).png"
     },
+    "Gloom": {
+      "Description": "Summon a radial pulse wave that ensnares and slows enemies, siphoning their lifeforce for the Death Well. Allies within the wave steal health with each attack. ",
+      "Cost": 50,
+      "Subsumable": true,
+      "Powersuit": "Sevagoth",
+      "Key": 3,
+      "IsChanneled": true,
+      "CardImage": "GloomModx256.png",
+      "Name": "Gloom",
+      "Introduced": "30",
+      "InternalName": "/Lotus/Powersuits/Wraith/Abilities/WraithGloomAbility",
+      "Preview": "GloomPreview.webm",
+      "PreviewFallback": "GloomPreview.jpg",
+      "Icon": "GloomIcon(xWhite).png"
+    },
     "Pyrotechnics": {
       "Description": "Blast targeted enemies with pillars of <DT_FIRE_COLOR>Heat Damage. \r\n\r\nBackbeat Timing: Ignite even more pillars. Increases the Duration and <DT_FIRE_COLOR>Heat Damage of Ripper's Wail when it deals damage.",
       "Cost": 25,
@@ -5132,6 +5175,23 @@
       "Preview": "PyrotechnicsPreview.webm",
       "PreviewFallback": "PyrotechnicsPreview.jpg",
       "Icon": "PyrotechnicsIcon(xWhite).png"
+    },
+    "Mind Control": {
+      "Description": "Nyx seizes control of a target's mind, compelling them to fight for the Tenno cause. Controlled enemies have increased <DT_RADIATION_COLOR>Radiation Status Chance. When Nyx shoots them, they also have an increased Damage Multiplier.",
+      "Cost": 25,
+      "Augments": [
+        "Mind Freak"
+      ],
+      "Subsumable": true,
+      "Powersuit": "Nyx",
+      "Key": 1,
+      "CardImage": "MindControlModx256.png",
+      "Name": "Mind Control",
+      "Introduced": "6",
+      "InternalName": "/Lotus/Powersuits/Jade/Abilities/MindControlAbility",
+      "Preview": "MindControlPreview.webm",
+      "PreviewFallback": "MindControlPreview.jpg",
+      "Icon": "MindControlIcon(xWhite).png"
     },
     "Fangs of Raksh": {
       "Description": "(TAP) Raksh's fangs tear into your enemies. 5 random Status Effects are applied at 10 Stacks each on an enemy. On target's death, spread the Status Effects to other nearby enemies.\r\n\r\n(HOLD) Raksh guards Voruna with Status Effect resistance.",
@@ -5163,22 +5223,22 @@
       "PreviewFallback": "BanishPreview.jpg",
       "Icon": "BanishIcon(xWhite).png"
     },
-    "Mind Control": {
-      "Description": "Nyx seizes control of a target's mind, compelling them to fight for the Tenno cause. Controlled enemies have increased <DT_RADIATION_COLOR>Radiation Status Chance. When Nyx shoots them, they also have an increased Damage Multiplier.",
-      "Cost": 25,
+    "Immolation": {
+      "Description": "Protect Ember with flame armor that burns stronger over time, consuming energy once its meter is at full strength. Cast again to extinguish the flame.",
+      "Cost": 50,
       "Augments": [
-        "Mind Freak"
+        "Immolated Radiance"
       ],
-      "Subsumable": true,
-      "Powersuit": "Nyx",
-      "Key": 1,
-      "CardImage": "MindControlModx256.png",
-      "Name": "Mind Control",
-      "Introduced": "6",
-      "InternalName": "/Lotus/Powersuits/Jade/Abilities/MindControlAbility",
-      "Preview": "MindControlPreview.webm",
-      "PreviewFallback": "MindControlPreview.jpg",
-      "Icon": "MindControlIcon(xWhite).png"
+      "Powersuit": "Ember",
+      "Key": 2,
+      "IsChanneled": true,
+      "CardImage": "ImmolationModx256.png",
+      "Name": "Immolation",
+      "Introduced": "26",
+      "InternalName": "/Lotus/Powersuits/Ember/Abilities/EmberImmolationAbility",
+      "Preview": "ImmolationPreview.webm",
+      "PreviewFallback": "ImmolationPreview.jpg",
+      "Icon": "ImmolationIcon(xWhite).png"
     },
     "Spectral Scream": {
       "Description": "Exhale a deep breath of elemental destruction. Tap to cycle through elements, hold to cast. The chosen element applies to all of Chroma's abilities.",
@@ -5210,22 +5270,6 @@
       "PreviewFallback": "BloomerPreview.jpg",
       "Icon": "BloomerIcon(xWhite).png"
     },
-    "Polarize": {
-      "Description": "Emit an energy pulse that depletes enemy shields and armor as it restores ally shields. Debris left over from the pulse becomes Polarize Shards. Nearby Polarize Shards orbit Mag and cut enemies, inflicting <DT_SLASH_COLOR>Slash Status Effect.",
-      "Cost": 75,
-      "Augments": [
-        "Counter Pulse"
-      ],
-      "Powersuit": "Mag",
-      "Key": 3,
-      "CardImage": "PolarizeModx256.png",
-      "Name": "Polarize",
-      "Introduced": "Vanilla",
-      "InternalName": "/Lotus/Powersuits/Mag/Abilities/ShieldRegenAbility",
-      "Preview": "PolarizePreview.webm",
-      "PreviewFallback": "PolarizePreview.jpg",
-      "Icon": "PolarizeIcon(xWhite).png"
-    },
     "Penumbra": {
       "Description": "Activates a cloaking field that hides the Warframe and any nearby allies who remain stationary.",
       "Cost": 15,
@@ -5239,6 +5283,22 @@
       "Preview": "PenumbraPreview.webm",
       "PreviewFallback": "PenumbraPreview.jpg",
       "Icon": "PenumbraIcon(xWhite).png"
+    },
+    "Parasitic Link": {
+      "Description": "Bind to a target with parasitic link. When cast on an ally, both the host and Nidus have their Ability Strength and Weapon Damage increased. Linked enemies take some of the damage inflicted on Nidus.",
+      "Cost": 25,
+      "Augments": [
+        "Parasitic Vitality"
+      ],
+      "Powersuit": "Nidus",
+      "Key": 3,
+      "CardImage": "ParasiticLinkModx256.png",
+      "Name": "Parasitic Link",
+      "Introduced": "19.5",
+      "InternalName": "/Lotus/Powersuits/Infestation/Abilities/InfestLinkAbility",
+      "Preview": "ParasiticLinkPreview.webm",
+      "PreviewFallback": "ParasiticLinkPreview.jpg",
+      "Icon": "ParasiticLinkIcon(xWhite).png"
     },
     "Smite": {
       "Description": "Focuses deadly energy within a target, dealing massive damage and removing all of its defenses, including Overguard. Enemies near the target also take a portion of the damage.",

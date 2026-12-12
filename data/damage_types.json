@@ -208,11 +208,11 @@
       "Color": "#5B7067",
       "Positives": [
         [
-          "Magnetic",
+          "Gas",
           50
         ],
         [
-          "Gas",
+          "Magnetic",
           50
         ]
       ],
@@ -239,11 +239,11 @@
       "Color": "#856146",
       "Positives": [
         [
-          "Radiation",
+          "Cold",
           50
         ],
         [
-          "Cold",
+          "Radiation",
           50
         ]
       ],
@@ -296,6 +296,21 @@
       "Nickname": "Machine",
       "InternalName": "RK_MACHINERY",
       "Introduced": "11"
+    },
+    "Fornax Drowners": {
+      "Type": "Health",
+      "Link": "Damage/Fornax Drowners",
+      "Color": "#856146",
+      "DarkModeColor": "#d58e58",
+      "ColorBorder": "#A77A57",
+      "CSSTextColorClass": "var(--faction-sentient-text-color)",
+      "Faction": [
+        "Fornax Drowners"
+      ],
+      "ColorBackground": "#E4D7CC",
+      "Name": "Fornax Drowners",
+      "InternalName": "",
+      "Introduced": "45"
     },
     "Object": {
       "Nickname": "Object",
@@ -767,11 +782,11 @@
       "Color": "#74576F",
       "Positives": [
         [
-          "Blast",
+          "Gas",
           50
         ],
         [
-          "Gas",
+          "Blast",
           50
         ]
       ],
@@ -798,11 +813,11 @@
       "Color": "#847F47",
       "Positives": [
         [
-          "Puncture",
+          "Viral",
           50
         ],
         [
-          "Viral",
+          "Puncture",
           50
         ]
       ],
@@ -816,19 +831,6 @@
       "Name": "Orokin",
       "InternalName": "RK_OROKIN_FACTION",
       "Introduced": "36"
-    },
-    "Tenno Armor": {
-      "Type": "Armor",
-      "Link": "Tenno Armor",
-      "Color": "#6B6B60",
-      "DarkModeColor": "#c2c25e",
-      "Name": "Tenno Armor",
-      "Faction": [
-        "Tenno"
-      ],
-      "ColorBackground": "#DADAD6",
-      "InternalName": "RK_TENNO_ARMOR",
-      "ColorBorder": "#858579"
     },
     "Shield": {
       "Negatives": [
@@ -875,30 +877,18 @@
       ],
       "InternalName": "RK_SHIELD"
     },
-    "Infested": {
-      "Type": "Health",
-      "Link": "Damage/Infested",
-      "Color": "#606B6B",
-      "Positives": [
-        [
-          "Heat",
-          50
-        ],
-        [
-          "Slash",
-          50
-        ]
-      ],
-      "DarkModeColor": "#9db9b9",
-      "ColorBorder": "#798585",
-      "CSSTextColorClass": "var(--faction-infested-text-color)",
+    "Tenno Armor": {
+      "Type": "Armor",
+      "Link": "Tenno Armor",
+      "Color": "#6B6B60",
+      "DarkModeColor": "#c2c25e",
+      "Name": "Tenno Armor",
       "Faction": [
-        "Infested"
+        "Tenno"
       ],
-      "ColorBackground": "#D6DADA",
-      "Name": "Infested",
-      "InternalName": "RK_INFESTED_FACTION",
-      "Introduced": "36"
+      "ColorBackground": "#DADAD6",
+      "InternalName": "RK_TENNO_ARMOR",
+      "ColorBorder": "#858579"
     },
     "Fossilized": {
       "Negatives": [
@@ -943,10 +933,60 @@
       "InternalName": "RK_FOSSILIZED",
       "Introduced": "11"
     },
+    "Infested": {
+      "Type": "Health",
+      "Link": "Damage/Infested",
+      "Color": "#606B6B",
+      "Positives": [
+        [
+          "Heat",
+          50
+        ],
+        [
+          "Slash",
+          50
+        ]
+      ],
+      "DarkModeColor": "#9db9b9",
+      "ColorBorder": "#798585",
+      "CSSTextColorClass": "var(--faction-infested-text-color)",
+      "Faction": [
+        "Infested"
+      ],
+      "ColorBackground": "#D6DADA",
+      "Name": "Infested",
+      "InternalName": "RK_INFESTED_FACTION",
+      "Introduced": "36"
+    },
+    "Sump Dazannah": {
+      "Type": "Health",
+      "Link": "Damage/Sump Dazannah",
+      "Color": "#5B7067",
+      "Positives": [
+        [
+          "Tau",
+          50
+        ]
+      ],
+      "DarkModeColor": "#97bbac",
+      "ColorBorder": "#728C80",
+      "CSSTextColorClass": "var(--faction-anarch-text-color)",
+      "Faction": [
+        "Sump Dazannah"
+      ],
+      "ColorBackground": "#D4DCD9",
+      "Name": "Sump Dazannah",
+      "InternalName": "",
+      "Introduced": "45"
+    },
     "Tenno Shield": {
       "Negatives": [
         [
-          "Radiation",
+          "Gas",
+          50
+        ],
+        [
+          "Viral",
           50
         ],
         [
@@ -962,11 +1002,11 @@
           50
         ],
         [
-          "Viral",
+          "Slash",
           50
         ],
         [
-          "Slash",
+          "Toxin",
           50
         ],
         [
@@ -982,11 +1022,11 @@
           50
         ],
         [
-          "Toxin",
+          "Tau",
           50
         ],
         [
-          "Tau",
+          "Radiation",
           50
         ],
         [
@@ -995,10 +1035,6 @@
         ],
         [
           "Electricity",
-          50
-        ],
-        [
-          "Gas",
           50
         ]
       ],
@@ -1183,17 +1219,17 @@
       "ColorBorder": "#1c8d30"
     },
     "Parried": {
-      "Link": "Parry",
+      "Link": "Melee#Blocking",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
       "Name": "Parried",
       "Status": [
-        "Unknown effect"
+        "Negates damage when blocking"
       ],
       "InternalName": "PT_PARRIED",
-      "Icon": "UnidentifiedItem.png",
+      "Icon": "DrifterIntrinsicEndurance(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Lifted": {
@@ -1210,21 +1246,20 @@
       "Icon": "Lifted_b.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Inaccuracy": {
-      "Link": "Damage 2.0/Blast Damage",
-      "Color": "#b32a00",
+    "Bind": {
+      "GlyphImage": "BindGlyph.png",
+      "Link": "Damage/Bind Damage",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Bind",
       "Status": [
-        "Accuracy reduction"
+        "Killed enemies pull in other enemies within 5 meters"
       ],
-      "DarkModeColor": "#dd704e",
-      "CSSBackgroundColorClass": "var(--dt-blast-background-color)",
-      "Name": "Inaccuracy",
-      "CSSTextColorClass": "var(--dt-blast-text-color)",
-      "InternalName": "PT_FLASHBANG",
-      "ColorBackground": "#dfcac3",
-      "CSSBorderColorClass": "var(--dt-blast-border-color)",
-      "Icon": "DmgBlastSmall64.png",
-      "ColorBorder": "#8d361c"
+      "InternalName": "PT_",
+      "Icon": "IconBind(xWhite).png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "PT_VOID": {
       "Link": "WARFRAME Wiki",
@@ -1464,6 +1499,43 @@
       "Icon": "DmgGasSmall64.png",
       "ColorBorder": "#1c8d5a"
     },
+    "Bullet Attractor": {
+      "GlyphImage": "EssentialVoidGlyph.png",
+      "Link": "Damage/Void Damage",
+      "Color": "#085e50",
+      "Status": [
+        "Spawn a bullet attraction field on target"
+      ],
+      "DarkModeColor": "#15c8ab",
+      "CSSBackgroundColorClass": "var(--dt-void-background-color)",
+      "Name": "Bullet Attractor",
+      "CSSTextColorClass": "var(--dt-void-text-color)",
+      "InternalName": "PT_RADIANT",
+      "ColorBackground": "#c3dfd9",
+      "CSSBorderColorClass": "var(--dt-void-border-color)",
+      "Icon": "DmgVoidSmall64.png",
+      "ColorBorder": "#1c8d76"
+    },
+    "Confusion": {
+      "GlyphImage": "EssentialRadiationGlyph.png",
+      "Link": "Damage/Radiation Damage",
+      "Color": "#806000",
+      "CSSBorderColorClass": "var(--dt-radiation-border-color)",
+      "Status": [
+        "Friendly fire"
+      ],
+      "DarkModeColor": "#dda600",
+      "CSSBackgroundColorClass": "var(--dt-radiation-background-color)",
+      "Name": "Confusion",
+      "CSSTextColorClass": "var(--dt-radiation-text-color)",
+      "InternalName": "PT_RAD_TOX",
+      "ColorBackground": "#dfd8c3",
+      "StatusNotes": [
+        1
+      ],
+      "Icon": "DmgRadiationSmall64.png",
+      "ColorBorder": "#8d701c"
+    },
     "Weakened": {
       "GlyphImage": "EssentialPunctureGlyph.png",
       "Link": "Damage/Puncture Damage",
@@ -1526,26 +1598,59 @@
       "Status": [
         "Slows the enemy"
       ],
-      "InternalName": "PT_GLUE",
+      "InternalName": "",
       "Icon": "WebbedEmbraceIcon(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Bullet Attractor": {
-      "GlyphImage": "EssentialVoidGlyph.png",
-      "Link": "Damage/Void Damage",
-      "Color": "#085e50",
+    "Stun": {
+      "Link": "Stun",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Stun",
       "Status": [
-        "Spawn a bullet attraction field on target"
+        "Briefly opens enemy up to a finisher"
       ],
-      "DarkModeColor": "#15c8ab",
-      "CSSBackgroundColorClass": "var(--dt-void-background-color)",
-      "Name": "Bullet Attractor",
-      "CSSTextColorClass": "var(--dt-void-text-color)",
-      "InternalName": "PT_RADIANT",
-      "ColorBackground": "#c3dfd9",
-      "CSSBorderColorClass": "var(--dt-void-border-color)",
-      "Icon": "DmgVoidSmall64.png",
-      "ColorBorder": "#1c8d76"
+      "InternalName": "PT_STUNNED",
+      "Icon": "StunIcon_b.png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
+    },
+    "Knockback": {
+      "GlyphImage": "EssentialImpactGlyph.png",
+      "Link": "Damage/Impact Damage",
+      "Color": "#3d5e5e",
+      "CSSBorderColorClass": "var(--dt-impact-border-color)",
+      "Status": [
+        "Stagger",
+        "Increased health threshold for Mercy Kill"
+      ],
+      "DarkModeColor": "#80c4c4",
+      "CSSBackgroundColorClass": "var(--dt-impact-background-color)",
+      "Name": "Knockback",
+      "CSSTextColorClass": "var(--dt-impact-text-color)",
+      "InternalName": "PT_KNOCKBACK",
+      "ColorBackground": "#cad8d8",
+      "StatusNotes": [
+        1,
+        2
+      ],
+      "Icon": "DmgImpactSmall64.png",
+      "ColorBorder": "#486061"
+    },
+    "Sleep": {
+      "Link": "Sleep",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Sleep",
+      "Status": [
+        "Puts enemy to sleep, preserving their alert state and opening them to finishers"
+      ],
+      "InternalName": "PT_SLEEP",
+      "Icon": "RestRageIcon(xWhite).png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Intoxicate": {
       "GlyphImage": "ToxinModBundleIcon.png",
@@ -1577,28 +1682,22 @@
         "(Duviri) Opens enemy up to a counter-finisher"
       ],
       "InternalName": "PT_COUNTERED",
-      "Icon": "UnidentifiedItem.png",
+      "Icon": "DrifterIntrinsicCombat(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Confusion": {
-      "GlyphImage": "EssentialRadiationGlyph.png",
-      "Link": "Damage/Radiation Damage",
-      "Color": "#806000",
-      "CSSBorderColorClass": "var(--dt-radiation-border-color)",
+    "Silence": {
+      "Link": "Silence (Status Effect)",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Silence",
       "Status": [
-        "Friendly fire"
+        "Deafens the enemy and disables most active abilities"
       ],
-      "DarkModeColor": "#dda600",
-      "CSSBackgroundColorClass": "var(--dt-radiation-background-color)",
-      "Name": "Confusion",
-      "CSSTextColorClass": "var(--dt-radiation-text-color)",
-      "InternalName": "PT_RAD_TOX",
-      "ColorBackground": "#dfd8c3",
-      "StatusNotes": [
-        1
-      ],
-      "Icon": "DmgRadiationSmall64.png",
-      "ColorBorder": "#8d701c"
+      "InternalName": "PT_SILENCED",
+      "Icon": "SilenceIcon(xWhite).png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Disrupt": {
       "GlyphImage": "EssentialMagneticGlyph.png",
@@ -1618,62 +1717,6 @@
       "CSSBorderColorClass": "var(--dt-magnetic-border-color)",
       "Icon": "DmgMagneticSmall64.png",
       "ColorBorder": "#201c8d"
-    },
-    "Stun": {
-      "Link": "Stun",
-      "Color": "#5d5d5d",
-      "DarkModeColor": "#d5d5d5",
-      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
-      "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Stun",
-      "Status": [
-        "Briefly opens enemy up to a finisher"
-      ],
-      "InternalName": "PT_STUNNED",
-      "Icon": "StunIcon_b.png",
-      "CSSBorderColorClass": "var(--dt-default-border-color)"
-    },
-    "Silence": {
-      "Link": "Silence (Status Effect)",
-      "Color": "#5d5d5d",
-      "DarkModeColor": "#d5d5d5",
-      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
-      "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Silence",
-      "Status": [
-        "Deafens the enemy and disables most active abilities"
-      ],
-      "InternalName": "PT_SILENCED",
-      "Icon": "SilenceIcon(xWhite).png",
-      "CSSBorderColorClass": "var(--dt-default-border-color)"
-    },
-    "Sleep": {
-      "Link": "Sleep",
-      "Color": "#5d5d5d",
-      "DarkModeColor": "#d5d5d5",
-      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
-      "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Sleep",
-      "Status": [
-        "Puts enemy to sleep, preserving their alert state and opening them to finishers"
-      ],
-      "InternalName": "PT_SLEEP",
-      "Icon": "RestRageIcon(xWhite).png",
-      "CSSBorderColorClass": "var(--dt-default-border-color)"
-    },
-    "Stagger": {
-      "Link": "Stagger",
-      "Color": "#5d5d5d",
-      "DarkModeColor": "#d5d5d5",
-      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
-      "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Stagger",
-      "Status": [
-        "Staggers the enemy, interrupting many actions"
-      ],
-      "InternalName": "PT_STAGGERED",
-      "Icon": "MeleeStagger_d.png",
-      "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Sear": {
       "CSSBorderColorClass": "var(--dt-heat-border-color)",
@@ -1695,6 +1738,63 @@
       "StatusNotes": {},
       "Icon": "DmgFireSmall64.png",
       "IsRailjack": true
+    },
+    "Rend": {
+      "GlyphImage": "RendGlyph.png",
+      "Link": "Damage/Rend Damage",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Rend",
+      "Status": [
+        "Increased odds of health orb and energy orb pickups"
+      ],
+      "InternalName": "PT_",
+      "Icon": "IconRend(xWhite).png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
+    },
+    "Disarmed": {
+      "Link": "Disarm",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Disarmed",
+      "Status": [
+        "Equipped weapon is disarmed"
+      ],
+      "InternalName": "PT_DISARMED",
+      "Icon": "RadialDisarm.png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
+    },
+    "Stagger": {
+      "Link": "Stagger",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Stagger",
+      "Status": [
+        "Staggers the enemy, interrupting many actions"
+      ],
+      "InternalName": "PT_STAGGERED",
+      "Icon": "MeleeStagger_d.png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
+    },
+    "Impair": {
+      "Link": "Impair",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Impair",
+      "Status": [
+        "Disables jumping, bullet jump, and sprinting"
+      ],
+      "InternalName": "PT_ROOTS",
+      "Icon": "DmgImpairSmall64.png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Knockdown": {
       "Link": "Knockdown",
@@ -1755,62 +1855,57 @@
       "Icon": "MeleeStagger_d.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Impair": {
-      "Link": "Impair",
+    "Glue": {
+      "Link": "Scyto Raknoid",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Impair",
+      "Name": "Glue",
       "Status": [
-        "Disables jumping, bullet jump, and sprinting"
+        "Slows the enemy"
       ],
-      "InternalName": "PT_ROOTS",
-      "Icon": "DmgImpairSmall64.png",
+      "InternalName": "",
+      "Icon": "WebbedEmbraceIcon(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Knockback": {
-      "GlyphImage": "EssentialImpactGlyph.png",
-      "Link": "Damage/Impact Damage",
-      "Color": "#3d5e5e",
-      "CSSBorderColorClass": "var(--dt-impact-border-color)",
+    "Inaccuracy": {
+      "Link": "Damage 2.0/Blast Damage",
+      "Color": "#b32a00",
       "Status": [
-        "Stagger",
-        "Increased health threshold for Mercy Kill"
+        "Accuracy reduction"
       ],
-      "DarkModeColor": "#80c4c4",
-      "CSSBackgroundColorClass": "var(--dt-impact-background-color)",
-      "Name": "Knockback",
-      "CSSTextColorClass": "var(--dt-impact-text-color)",
-      "InternalName": "PT_KNOCKBACK",
-      "ColorBackground": "#cad8d8",
-      "StatusNotes": [
-        1,
-        2
-      ],
-      "Icon": "DmgImpactSmall64.png",
-      "ColorBorder": "#486061"
+      "DarkModeColor": "#dd704e",
+      "CSSBackgroundColorClass": "var(--dt-blast-background-color)",
+      "Name": "Inaccuracy",
+      "CSSTextColorClass": "var(--dt-blast-text-color)",
+      "InternalName": "PT_FLASHBANG",
+      "ColorBackground": "#dfcac3",
+      "CSSBorderColorClass": "var(--dt-blast-border-color)",
+      "Icon": "DmgBlastSmall64.png",
+      "ColorBorder": "#8d361c"
     },
-    "Disarmed": {
-      "Link": "Disarm",
+    "Marrow": {
+      "GlyphImage": "MarrowGlyph.png",
+      "Link": "Damage/Marrow Damage",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Disarmed",
+      "Name": "Marrow",
       "Status": [
-        "Equipped weapon is disarmed"
+        "Damage dealt to the player is redirected to the afflicted enemy"
       ],
-      "InternalName": "PT_DISARMED",
-      "Icon": "RadialDisarm.png",
+      "InternalName": "PT_",
+      "Icon": "IconMarrow(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     }
   },
   "total": {
     "The Murmur": {
-      "Radiation": 50,
+      "Viral": -50,
       "Electricity": 50,
-      "Viral": -50
+      "Radiation": 50
     },
     "Overguard": {
       "Void": 50
@@ -1834,19 +1929,17 @@
       "Tenno Shield": -50,
       "Corpus": 50
     },
-    "Corrosive": {
-      "Kuva Grineer": 50,
-      "Tenno Shield": -50,
-      "Sentient": -50,
-      "Scaldra": 50,
-      "Grineer": 50
+    "Techrot": {
+      "Gas": 50,
+      "Magnetic": 50,
+      "Cold": -50
     },
     "Finisher": {
       "Armor": 0
     },
     "Sentient": {
-      "Radiation": 50,
       "Corrosive": -50,
+      "Radiation": 50,
       "Cold": 50
     },
     "Magnetic": {
@@ -1896,46 +1989,23 @@
       "Finisher": 0,
       "Cinematic": 0
     },
-    "Scaldra": {
-      "Corrosive": 50,
-      "Gas": -50,
-      "Impact": 50
-    },
-    "Gas": {
+    "Electricity": {
+      "Corpus Amalgam": 50,
+      "The Murmur": 50,
       "Tenno Shield": -50,
-      "Techrot": 50,
-      "Scaldra": -50,
-      "Infested Deimos": 50
+      "Anarchs": 50
     },
-    "True": {
-      "Armor": 0,
-      "Shield": 0
-    },
-    "Narmer": {
-      "Slash": 50,
-      "Magnetic": -50,
-      "Toxin": 50
+    "Scaldra": {
+      "Gas": -50,
+      "Corrosive": 50,
+      "Impact": 50
     },
     "Zariman": {
       "Void": 50
     },
-    "Infested Deimos": {
-      "Blast": 50,
-      "Viral": -50,
-      "Gas": 50
-    },
-    "Slash": {
-      "Infested": 50,
-      "Tenno Shield": -50,
-      "Narmer": 50
-    },
-    "Orokin": {
-      "Puncture": 50,
-      "Radiation": -50,
-      "Viral": 50
-    },
-    "Tau": {
-      "Tenno Shield": -50
+    "True": {
+      "Armor": 0,
+      "Shield": 0
     },
     "Radiation": {
       "Tenno Shield": -50,
@@ -1944,29 +2014,27 @@
       "Orokin": -50,
       "The Murmur": 50
     },
-    "Tenno Shield": {
-      "Puncture": -50,
-      "Viral": -50,
-      "Slash": -50,
-      "Gas": -50,
-      "Magnetic": -50,
-      "Impact": -50,
-      "Blast": -50,
-      "Corrosive": -50,
-      "Toxin": 0,
-      "Tau": -50,
-      "Void": -50,
-      "Electricity": -50,
-      "Radiation": -50,
-      "Cold": -50
+    "Sump Dazannah": {
+      "Tau": 50
     },
-    "Infested": {
-      "Slash": 50,
-      "Heat": 50
+    "Infested Deimos": {
+      "Blast": 50,
+      "Gas": 50,
+      "Viral": -50
     },
-    "Toxin": {
-      "Tenno Shield": 0,
+    "Slash": {
+      "Infested": 50,
+      "Tenno Shield": -50,
       "Narmer": 50
+    },
+    "Orokin": {
+      "Puncture": 50,
+      "Viral": 50,
+      "Radiation": -50
+    },
+    "Tau": {
+      "Tenno Shield": -50,
+      "Sump Dazannah": 50
     },
     "Viral": {
       "The Murmur": -50,
@@ -1974,21 +2042,52 @@
       "Tenno Shield": -50,
       "Infested Deimos": -50
     },
+    "Tenno Shield": {
+      "Puncture": -50,
+      "Corrosive": -50,
+      "Slash": -50,
+      "Electricity": -50,
+      "Magnetic": -50,
+      "Impact": -50,
+      "Blast": -50,
+      "Viral": -50,
+      "Radiation": -50,
+      "Tau": -50,
+      "Void": -50,
+      "Gas": -50,
+      "Toxin": 0,
+      "Cold": -50
+    },
+    "Infested": {
+      "Slash": 50,
+      "Heat": 50
+    },
+    "Corrosive": {
+      "Kuva Grineer": 50,
+      "Tenno Shield": -50,
+      "Sentient": -50,
+      "Scaldra": 50,
+      "Grineer": 50
+    },
     "Corpus Amalgam": {
       "Blast": -50,
       "Electricity": 50,
       "Magnetic": 50
     },
-    "Electricity": {
-      "Corpus Amalgam": 50,
-      "The Murmur": 50,
-      "Tenno Shield": -50,
-      "Anarchs": 50
+    "Narmer": {
+      "Toxin": 50,
+      "Magnetic": -50,
+      "Slash": 50
     },
-    "Techrot": {
-      "Gas": 50,
-      "Magnetic": 50,
-      "Cold": -50
+    "Gas": {
+      "Tenno Shield": -50,
+      "Techrot": 50,
+      "Scaldra": -50,
+      "Infested Deimos": 50
+    },
+    "Toxin": {
+      "Tenno Shield": 0,
+      "Narmer": 50
     },
     "Grineer": {
       "Impact": 50,
@@ -2215,6 +2314,26 @@
       "InternalName": "DT_FIRE",
       "ColorBorder": "#8d501c"
     },
+    "Rend": {
+      "GlyphImage": "RendGlyph.png",
+      "Link": "Damage/Rend Damage",
+      "Color": "#5d5d5d",
+      "CSSBorderColorClass": "var(--dt-default-border-color)",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "Name": "Rend",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "ProcInternalName": "PT_",
+      "Status": [
+        "Increased odds of health orb and energy orb pickups"
+      ],
+      "InternalName": "DT_",
+      "Icon": "IconRend(xWhite).png",
+      "Types": [
+        "Slash",
+        "Tau"
+      ]
+    },
     "Cinematic": {
       "Link": "Damage/Cinematic Damage",
       "Color": "#5d5d5d",
@@ -2231,39 +2350,85 @@
       ],
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Radiation": {
-      "Negatives": [
-        "Orokin",
-        "Tenno Shield",
-        "Anarchs"
-      ],
-      "GlyphImage": "EssentialRadiationGlyph.png",
-      "Color": "#806000",
-      "DarkModeColor": "#ceac49",
-      "CSSTextColorClass": "var(--dt-radiation-text-color)",
+    "Bind": {
+      "GlyphImage": "BindGlyph.png",
+      "Link": "Damage/Bind Damage",
+      "Color": "#5d5d5d",
+      "CSSBorderColorClass": "var(--dt-default-border-color)",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "Name": "Bind",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "ProcInternalName": "PT_",
       "Status": [
-        "Friendly Fire"
+        "Killed enemies pull in other enemies within 5 meters"
       ],
-      "StatusNotes": [
-        1
+      "InternalName": "DT_",
+      "Icon": "IconBind(xWhite).png",
+      "Types": [
+        "Impact",
+        "Tau"
+      ]
+    },
+    "Gas": {
+      "Negatives": [
+        "Tenno Shield",
+        "Scaldra"
       ],
-      "Icon": "DmgRadiationSmall64.png",
+      "GlyphImage": "EssentialGasGlyph.png",
+      "Color": "#063",
+      "DarkModeColor": "#0c6",
+      "CSSTextColorClass": "var(--dt-gas-text-color)",
+      "Status": [
+        "Gas Cloud DoT"
+      ],
+      "Icon": "DmgGasSmall64.png",
       "Types": [
         "Heat",
-        "Electricity"
+        "Toxin"
       ],
-      "Link": "Damage/Radiation Damage",
-      "CSSBorderColorClass": "var(--dt-radiation-border-color)",
+      "Link": "Damage/Gas Damage",
+      "CSSBorderColorClass": "var(--dt-gas-border-color)",
       "Positives": [
-        "Sentient",
+        "Infested Deimos",
+        "Techrot"
+      ],
+      "CSSBackgroundColorClass": "var(--dt-gas-background-color)",
+      "Name": "Gas",
+      "ColorBackground": "#c3dfd2",
+      "ProcInternalName": "PT_ASPHYXIATION",
+      "InternalName": "DT_GAS",
+      "ColorBorder": "#1c8d5a"
+    },
+    "Viral": {
+      "Negatives": [
+        "Infested Deimos",
+        "Tenno Shield",
         "The Murmur"
       ],
-      "CSSBackgroundColorClass": "var(--dt-radiation-background-color)",
-      "Name": "Radiation",
-      "ColorBackground": "#dfd8c3",
-      "ProcInternalName": "PT_RAD_TOX",
-      "InternalName": "DT_RADIATION",
-      "ColorBorder": "#8d701c"
+      "GlyphImage": "EssentialViralGlyph.png",
+      "Color": "#b71658",
+      "DarkModeColor": "#f093b9",
+      "CSSTextColorClass": "var(--dt-viral-text-color)",
+      "Status": [
+        "Increased Health Damage"
+      ],
+      "Icon": "DmgViralSmall64.png",
+      "Types": [
+        "Cold",
+        "Toxin"
+      ],
+      "Link": "Damage/Viral Damage",
+      "CSSBorderColorClass": "var(--dt-viral-border-color)",
+      "Positives": [
+        "Orokin"
+      ],
+      "CSSBackgroundColorClass": "var(--dt-viral-background-color)",
+      "Name": "Viral",
+      "ColorBackground": "#dfc3cf",
+      "ProcInternalName": "PT_INFECTED",
+      "InternalName": "DT_VIRAL",
+      "ColorBorder": "#8d1c4b"
     },
     "Cold": {
       "Negatives": [
@@ -2365,35 +2530,26 @@
       ],
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Viral": {
-      "Negatives": [
-        "Infested Deimos",
-        "Tenno Shield",
-        "The Murmur"
+    "True": {
+      "GlyphImage": "EssentialTrueGlyph.png",
+      "Link": "Damage/True Damage",
+      "Color": "#664d00",
+      "Name": "True",
+      "InternalName": "DT_HEALTH_DRAIN",
+      "DarkModeColor": "#dda700",
+      "CSSBackgroundColorClass": "var(--dt-true-background-color)",
+      "Icon": "DmgTrueSmall64.png",
+      "BypassNotes": [
+        5
       ],
-      "GlyphImage": "EssentialViralGlyph.png",
-      "Color": "#b71658",
-      "DarkModeColor": "#f093b9",
-      "CSSTextColorClass": "var(--dt-viral-text-color)",
-      "Status": [
-        "Increased Health Damage"
+      "CSSTextColorClass": "var(--dt-true-text-color)",
+      "ColorBackground": "#ddd6c7",
+      "CSSBorderColorClass": "var(--dt-true-border-color)",
+      "Bypass": [
+        "Armor",
+        "Shield"
       ],
-      "Icon": "DmgViralSmall64.png",
-      "Types": [
-        "Cold",
-        "Toxin"
-      ],
-      "Link": "Damage/Viral Damage",
-      "CSSBorderColorClass": "var(--dt-viral-border-color)",
-      "Positives": [
-        "Orokin"
-      ],
-      "CSSBackgroundColorClass": "var(--dt-viral-background-color)",
-      "Name": "Viral",
-      "ColorBackground": "#dfc3cf",
-      "ProcInternalName": "PT_INFECTED",
-      "InternalName": "DT_VIRAL",
-      "ColorBorder": "#8d1c4b"
+      "ColorBorder": "#d8a12b"
     },
     "Slash": {
       "Negatives": [
@@ -2420,26 +2576,35 @@
       "Icon": "DmgSlashSmall64.png",
       "ColorBorder": "#614849"
     },
-    "True": {
-      "GlyphImage": "EssentialTrueGlyph.png",
-      "Link": "Damage/True Damage",
-      "Color": "#664d00",
-      "Name": "True",
-      "InternalName": "DT_HEALTH_DRAIN",
-      "DarkModeColor": "#dda700",
-      "CSSBackgroundColorClass": "var(--dt-true-background-color)",
-      "Icon": "DmgTrueSmall64.png",
+    "Toxin": {
+      "Negatives": [
+        "Tenno Shield"
+      ],
+      "GlyphImage": "ToxinModBundleIcon.png",
+      "Color": "#061",
+      "DarkModeColor": "#0c2",
+      "CSSTextColorClass": "var(--dt-toxin-text-color)",
+      "Status": [
+        "Poison DoT"
+      ],
+      "Bypass": [
+        "Tenno Shield"
+      ],
+      "Link": "Damage/Toxin Damage",
+      "CSSBorderColorClass": "var(--dt-toxin-border-color)",
+      "Positives": [
+        "Narmer"
+      ],
+      "CSSBackgroundColorClass": "var(--dt-toxin-background-color)",
+      "ProcInternalName": "PT_POISONED",
       "BypassNotes": [
         5
       ],
-      "CSSTextColorClass": "var(--dt-true-text-color)",
-      "ColorBackground": "#ddd6c7",
-      "CSSBorderColorClass": "var(--dt-true-border-color)",
-      "Bypass": [
-        "Armor",
-        "Shield"
-      ],
-      "ColorBorder": "#d8a12b"
+      "Name": "Toxin",
+      "ColorBackground": "#c3dfc8",
+      "InternalName": "DT_POISON",
+      "Icon": "DmgToxinSmall64.png",
+      "ColorBorder": "#1c8d30"
     },
     "Magnetic": {
       "Negatives": [
@@ -2534,36 +2699,6 @@
       "InternalName": "DT_EXPLOSION",
       "ColorBorder": "#8d361c"
     },
-    "Toxin": {
-      "Negatives": [
-        "Tenno Shield"
-      ],
-      "GlyphImage": "ToxinModBundleIcon.png",
-      "Color": "#061",
-      "DarkModeColor": "#0c2",
-      "CSSTextColorClass": "var(--dt-toxin-text-color)",
-      "Status": [
-        "Poison DoT"
-      ],
-      "Bypass": [
-        "Tenno Shield"
-      ],
-      "Link": "Damage/Toxin Damage",
-      "CSSBorderColorClass": "var(--dt-toxin-border-color)",
-      "Positives": [
-        "Narmer"
-      ],
-      "CSSBackgroundColorClass": "var(--dt-toxin-background-color)",
-      "ProcInternalName": "PT_POISONED",
-      "BypassNotes": [
-        5
-      ],
-      "Name": "Toxin",
-      "ColorBackground": "#c3dfc8",
-      "InternalName": "DT_POISON",
-      "Icon": "DmgToxinSmall64.png",
-      "ColorBorder": "#1c8d30"
-    },
     "Tau": {
       "Negatives": [
         "Tenno Shield"
@@ -2573,6 +2708,9 @@
       "Color": "#b30000",
       "Status": [
         "Status Vulnerability"
+      ],
+      "Positives": [
+        "Sump Dazannah"
       ],
       "DarkModeColor": "#f06666",
       "CSSBackgroundColorClass": "var(--dt-tau-background-color)",
@@ -2596,6 +2734,40 @@
       "InternalName": "DT_SHIELD_DRAIN",
       "Icon": "IconShield.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
+    },
+    "Radiation": {
+      "Negatives": [
+        "Orokin",
+        "Tenno Shield",
+        "Anarchs"
+      ],
+      "GlyphImage": "EssentialRadiationGlyph.png",
+      "Color": "#806000",
+      "DarkModeColor": "#ceac49",
+      "CSSTextColorClass": "var(--dt-radiation-text-color)",
+      "Status": [
+        "Friendly Fire"
+      ],
+      "StatusNotes": [
+        1
+      ],
+      "Icon": "DmgRadiationSmall64.png",
+      "Types": [
+        "Heat",
+        "Electricity"
+      ],
+      "Link": "Damage/Radiation Damage",
+      "CSSBorderColorClass": "var(--dt-radiation-border-color)",
+      "Positives": [
+        "Sentient",
+        "The Murmur"
+      ],
+      "CSSBackgroundColorClass": "var(--dt-radiation-background-color)",
+      "Name": "Radiation",
+      "ColorBackground": "#dfd8c3",
+      "ProcInternalName": "PT_RAD_TOX",
+      "InternalName": "DT_RADIATION",
+      "ColorBorder": "#8d701c"
     },
     "Void": {
       "Negatives": [
@@ -2664,35 +2836,25 @@
       "Icon": "DisrupterAncientDE.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Gas": {
-      "Negatives": [
-        "Tenno Shield",
-        "Scaldra"
-      ],
-      "GlyphImage": "EssentialGasGlyph.png",
-      "Color": "#063",
-      "DarkModeColor": "#0c6",
-      "CSSTextColorClass": "var(--dt-gas-text-color)",
+    "Marrow": {
+      "GlyphImage": "MarrowGlyph.png",
+      "Link": "Damage/Marrow Damage",
+      "Color": "#5d5d5d",
+      "CSSBorderColorClass": "var(--dt-default-border-color)",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "Name": "Marrow",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "ProcInternalName": "PT_",
       "Status": [
-        "Gas Cloud DoT"
+        "Damage dealt to the player is redirected to the afflicted enemy"
       ],
-      "Icon": "DmgGasSmall64.png",
+      "InternalName": "DT_",
+      "Icon": "IconMarrow(xWhite).png",
       "Types": [
-        "Heat",
-        "Toxin"
-      ],
-      "Link": "Damage/Gas Damage",
-      "CSSBorderColorClass": "var(--dt-gas-border-color)",
-      "Positives": [
-        "Infested Deimos",
-        "Techrot"
-      ],
-      "CSSBackgroundColorClass": "var(--dt-gas-background-color)",
-      "Name": "Gas",
-      "ColorBackground": "#c3dfd2",
-      "ProcInternalName": "PT_ASPHYXIATION",
-      "InternalName": "DT_GAS",
-      "ColorBorder": "#1c8d5a"
+        "Puncture",
+        "Tau"
+      ]
     }
   }
 }

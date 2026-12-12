@@ -144,6 +144,20 @@
       "Icon": "ArcaneGrace64x.png",
       "CodexSecret": true
     },
+    "Secondary Dauntless": {
+      "Type": "Secondary",
+      "Description": "Consume 18 Overguard per hit to increase weapon's base damage by 200% of consumed Overguard.",
+      "Link": "Secondary Dauntless",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "Image": "SecondaryDauntless.png",
+      "Name": "Secondary Dauntless",
+      "Introduced": "45",
+      "Dissolution": 24,
+      "IsRefreshable": false,
+      "Icon": "SecondaryDauntless64x.png",
+      "CodexSecret": false
+    },
     "Arcane Camisado": {
       "Type": "Warframe",
       "Description": "Attacks from summoned minions increase Ability Strength by 6% up to 60% on the next Ability Cast. Summons gain 20% Movement Speed.",
@@ -518,6 +532,20 @@
       "Icon": "ExodiaMight64x.png",
       "CodexSecret": true
     },
+    "Shotgun Chipflip": {
+      "Type": "Primary",
+      "Description": "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s.\r\nNon-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s.",
+      "Link": "Shotgun Chipflip",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "Image": "ShotgunChipflip.png",
+      "Name": "Shotgun Chipflip",
+      "Introduced": "45",
+      "Dissolution": 24,
+      "IsRefreshable": true,
+      "Icon": "ShotgunChipflip64x.png",
+      "CodexSecret": false
+    },
     "Arcane Impetus": {
       "Type": "Warframe",
       "Description": "Unique Status Effects from Abilities grant +6% Ability Strength and +3% Ability Efficiency for 20s.",
@@ -819,6 +847,20 @@
       "Icon": "MagusRevert64x.png",
       "CodexSecret": true
     },
+    "Arcane Investment": {
+      "Type": "Warframe",
+      "Description": "On Energy Pickup: increases max Energy by 12, max 600.",
+      "Link": "Arcane Investment",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "Image": "ArcaneInvestment.png",
+      "Name": "Arcane Investment",
+      "Introduced": "45",
+      "Dissolution": 24,
+      "IsRefreshable": true,
+      "Icon": "ArcaneInvestment64x.png",
+      "CodexSecret": false
+    },
     "Melee Afflictions": {
       "Type": "Melee",
       "Description": "Enemies affected by Status Effects gain 6 additional stacks when they're knocked down or flung by melee attacks.",
@@ -990,19 +1032,18 @@
       "Icon": "ArcaneWarmth64x.png",
       "CodexSecret": true
     },
-    "Primary Blight": {
-      "Type": "Primary",
-      "Description": "On <DT_POISON_COLOR>Toxin Status Effect:\r\n+3.6% Critical Damage and +1.8% Multishot for 12s. Stacks up to 40x.",
-      "Link": "Primary Blight",
+    "Arcane Transposition": {
+      "Type": "Warframe",
+      "Description": "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.",
+      "Link": "Arcane Transposition",
       "MaxRank": 5,
       "Rarity": "Rare",
-      "IsRefreshable": true,
-      "Image": "PrimaryBlight.png",
-      "Name": "Primary Blight",
-      "Introduced": "33.5",
+      "Image": "ArcaneTransposition.png",
+      "Name": "Arcane Transposition",
+      "Introduced": "45",
       "Dissolution": 24,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryHeadshotCritMultOnHeadshot",
-      "Icon": "PrimaryBlight64x.png",
+      "IsRefreshable": true,
+      "Icon": "ArcaneTransposition64x.png",
       "CodexSecret": false
     },
     "Primary Dexterity": {
@@ -1668,6 +1709,36 @@
       "Icon": "ArcaneIce64x.png",
       "CodexSecret": true
     },
+    "Zid-An Uskos": {
+      "Type": "Tektolyst Artifacts",
+      "Description": "On Operator and Tauron Strike Kill: 2.4% <DT_FIRE_COLOR>Heat Damage for Secondary Weapon for duration of mission, max 250%",
+      "Link": "Zid-An Uskos",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "IsRefreshable": true,
+      "Image": "Zid-AnUskos.png",
+      "Name": "Zid-An Uskos",
+      "Introduced": "41",
+      "Dissolution": 24,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Antiques/HeatStatusProcOnUltimateKill",
+      "Icon": "Zid-AnUskos64x.png",
+      "CodexSecret": true
+    },
+    "Zid-An Haras": {
+      "Type": "Tektolyst Artifacts",
+      "Description": "48% Warframe Ammo Efficiency for 30s after executing Tauron Strike\r\n+18% Amp Ammo Efficiency",
+      "Link": "Zid-An Haras",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "IsRefreshable": true,
+      "Image": "Zid-AnHaras.png",
+      "Name": "Zid-An Haras",
+      "Introduced": "41",
+      "Dissolution": 24,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Antiques/AmmoEfficencyDuringUltimate",
+      "Icon": "Zid-AnHaras64x.png",
+      "CodexSecret": true
+    },
     "Magus Vigor": {
       "Type": "Operator",
       "Description": "On Transference Out:\r\n+600 Health",
@@ -1704,130 +1775,6 @@
       "Icon": "PrimaryExhilarate64x.png",
       "CodexSecret": false
     },
-    "Magus Cadence": {
-      "Type": "Operator",
-      "Description": "On Void Sling:\r\n+90% Sprint Speed for 12s",
-      "Link": "Magus Cadence",
-      "UpgradeTypes": [
-        "AVATAR_SPRINT_SPEED"
-      ],
-      "MaxRank": 5,
-      "Rarity": "Uncommon",
-      "IsRefreshable": true,
-      "Image": "MagusCadence.png",
-      "Name": "Magus Cadence",
-      "Introduced": "22",
-      "Dissolution": 18,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/SpeedOnVoidDash",
-      "Icon": "MagusCadence64x.png",
-      "CodexSecret": true
-    },
-    "Arcane Pulse": {
-      "Type": "Warframe",
-      "Description": "On Health Pickup:\r\n60% chance to restore 500 Health to allies within 25m\r\n15s cooldown",
-      "Link": "Arcane Pulse",
-      "Rarity": "Rare",
-      "UpgradeTypes": [
-        "GAMEPLAY_FREE_REVIVE_COUNT"
-      ],
-      "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialHealOnHealthPickup",
-      "IsRefreshable": false,
-      "Image": "ArcanePulse.png",
-      "Name": "Arcane Pulse",
-      "Introduced": "16",
-      "Dissolution": 28,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT"
-      ],
-      "Icon": "ArcanePulse64x.png",
-      "CodexSecret": true
-    },
-    "Exodia Epidemic": {
-      "Type": "Zaw",
-      "Description": "After a Bullet Jump or Double Jump:\r\nSlam emits a shockwave forwards that suspends enemies in the air for a short period",
-      "Link": "Exodia Epidemic",
-      "Rarity": "Legendary",
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneShockwaveOnJump",
-      "IsRefreshable": true,
-      "Image": "ExodiaEpidemic.png",
-      "Name": "Exodia Epidemic",
-      "Introduced": "22.3",
-      "Dissolution": false,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT",
-        "POWER_WEAPON"
-      ],
-      "Icon": "ExodiaEpidemic64x.png",
-      "CodexSecret": true
-    },
-    "Magus Accelerant": {
-      "Type": "Operator",
-      "Description": "On Void Sling:\r\nReduce Enemy Resistance to <DT_FIRE_COLOR>Heat Damage by 65%.",
-      "Link": "Magus Accelerant",
-      "MaxRank": 5,
-      "Rarity": "Common",
-      "IsRefreshable": true,
-      "Image": "MagusAccelerant.png",
-      "Name": "Magus Accelerant",
-      "Introduced": "24.2",
-      "Dissolution": 12,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatResistOnBlast",
-      "Icon": "MagusAccelerant64x.png",
-      "CodexSecret": true
-    },
-    "Zid-An Uskos": {
-      "Type": "Tektolyst Artifacts",
-      "Description": "On Operator and Tauron Strike Kill: 2.4% <DT_FIRE_COLOR>Heat Damage for Secondary Weapon for duration of mission, max 250%",
-      "Link": "Zid-An Uskos",
-      "MaxRank": 5,
-      "Rarity": "Rare",
-      "IsRefreshable": true,
-      "Image": "Zid-AnUskos.png",
-      "Name": "Zid-An Uskos",
-      "Introduced": "41",
-      "Dissolution": 24,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Antiques/HeatStatusProcOnUltimateKill",
-      "Icon": "Zid-AnUskos64x.png",
-      "CodexSecret": true
-    },
-    "Secondary Kinship": {
-      "Type": "Secondary",
-      "Description": "While Buffing Ally Warframes: +20% Critical Chance per buff",
-      "Link": "Secondary Kinship",
-      "Rarity": "Rare",
-      "UpgradeTypes": [
-        "WEAPON_CRIT_CHANCE"
-      ],
-      "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryCritChancePerBuff",
-      "IsRefreshable": true,
-      "Image": "SecondaryKinship.png",
-      "Name": "Secondary Kinship",
-      "Introduced": "32.3",
-      "Dissolution": 24,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT"
-      ],
-      "Icon": "SecondaryKinship64x.png",
-      "CodexSecret": false
-    },
-    "Zid-An Haras": {
-      "Type": "Tektolyst Artifacts",
-      "Description": "48% Warframe Ammo Efficiency for 30s after executing Tauron Strike\r\n+18% Amp Ammo Efficiency",
-      "Link": "Zid-An Haras",
-      "MaxRank": 5,
-      "Rarity": "Rare",
-      "IsRefreshable": true,
-      "Image": "Zid-AnHaras.png",
-      "Name": "Zid-An Haras",
-      "Introduced": "41",
-      "Dissolution": 24,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Antiques/AmmoEfficencyDuringUltimate",
-      "Icon": "Zid-AnHaras64x.png",
-      "CodexSecret": true
-    },
     "Virtuos Trojan": {
       "Type": "Amp",
       "Description": "On Hit:\r\nConverts 98% <DT_RADIANT_COLOR>Void Damage to <DT_VIRAL_COLOR>Viral Damage.",
@@ -1849,35 +1796,20 @@
       "Icon": "VirtuosTrojan64x.png",
       "CodexSecret": true
     },
-    "Melee Retaliation": {
-      "Type": "Melee",
-      "Description": "Gain 30% Melee Damage for every 200 current Shields, up to 420%. Bonus halved for Overshields.",
-      "Link": "Melee Retaliation",
+    "Magus Replenish": {
+      "Type": "Operator",
+      "Description": "On Void Sling:\r\nHeal 30% Health",
+      "Link": "Magus Replenish",
       "MaxRank": 5,
       "Rarity": "Uncommon",
       "IsRefreshable": true,
-      "Image": "MeleeRetaliation.png",
-      "Name": "Melee Retaliation",
-      "Introduced": "35",
+      "Image": "MagusReplenish.png",
+      "Name": "Magus Replenish",
+      "Introduced": "22",
       "Dissolution": 18,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageForActiveShields",
-      "Icon": "MeleeRetaliation64x.png",
-      "CodexSecret": false
-    },
-    "Melee Fortification": {
-      "Type": "Melee",
-      "Description": "On Melee Kill: +210 Armor for 10s",
-      "Link": "Melee Fortification",
-      "MaxRank": 5,
-      "Rarity": "Uncommon",
-      "IsRefreshable": true,
-      "Image": "MeleeFortification.png",
-      "Name": "Melee Fortification",
-      "Introduced": "35",
-      "Dissolution": 18,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnMeleeKill",
-      "Icon": "MeleeFortification64x.png",
-      "CodexSecret": false
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidDash",
+      "Icon": "MagusReplenish64x.png",
+      "CodexSecret": true
     },
     "Virtuos Surge": {
       "Type": "Amp",
@@ -1898,6 +1830,24 @@
         "OPERATOR_SUIT"
       ],
       "Icon": "VirtuosSurge64x.png",
+      "CodexSecret": true
+    },
+    "Magus Cadence": {
+      "Type": "Operator",
+      "Description": "On Void Sling:\r\n+90% Sprint Speed for 12s",
+      "Link": "Magus Cadence",
+      "UpgradeTypes": [
+        "AVATAR_SPRINT_SPEED"
+      ],
+      "MaxRank": 5,
+      "Rarity": "Uncommon",
+      "IsRefreshable": true,
+      "Image": "MagusCadence.png",
+      "Name": "Magus Cadence",
+      "Introduced": "22",
+      "Dissolution": 18,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/SpeedOnVoidDash",
+      "Icon": "MagusCadence64x.png",
       "CodexSecret": true
     },
     "Arcane Crepuscular": {
@@ -1936,6 +1886,27 @@
       "Icon": "VirtuosSpike64x.png",
       "CodexSecret": true
     },
+    "Arcane Pulse": {
+      "Type": "Warframe",
+      "Description": "On Health Pickup:\r\n60% chance to restore 500 Health to allies within 25m\r\n15s cooldown",
+      "Link": "Arcane Pulse",
+      "Rarity": "Rare",
+      "UpgradeTypes": [
+        "GAMEPLAY_FREE_REVIVE_COUNT"
+      ],
+      "MaxRank": 5,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialHealOnHealthPickup",
+      "IsRefreshable": false,
+      "Image": "ArcanePulse.png",
+      "Name": "Arcane Pulse",
+      "Introduced": "16",
+      "Dissolution": 28,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT"
+      ],
+      "Icon": "ArcanePulse64x.png",
+      "CodexSecret": true
+    },
     "Virtuos Null": {
       "Type": "Amp",
       "Description": "On Kill:\r\n+20% Amp Energy Regeneration for 4s",
@@ -1956,6 +1927,20 @@
       ],
       "Icon": "VirtuosNull64x.png",
       "CodexSecret": true
+    },
+    "Arcane Barricade": {
+      "Type": "Warframe",
+      "Description": "While Exalted Weapon is equipped: Set Damage Reduction to 70%. Ignores other sources of Damage Reduction.",
+      "Link": "Arcane Barricade",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "Image": "ArcaneBarricade.png",
+      "Name": "Arcane Barricade",
+      "Introduced": "45",
+      "Dissolution": 24,
+      "IsRefreshable": true,
+      "Icon": "ArcaneBarricade64x.png",
+      "CodexSecret": false
     },
     "Virtuos Ghost": {
       "Type": "Amp",
@@ -1978,6 +1963,236 @@
       "Icon": "VirtuosGhost64x.png",
       "CodexSecret": true
     },
+    "Exodia Epidemic": {
+      "Type": "Zaw",
+      "Description": "After a Bullet Jump or Double Jump:\r\nSlam emits a shockwave forwards that suspends enemies in the air for a short period",
+      "Link": "Exodia Epidemic",
+      "Rarity": "Legendary",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneShockwaveOnJump",
+      "IsRefreshable": true,
+      "Image": "ExodiaEpidemic.png",
+      "Name": "Exodia Epidemic",
+      "Introduced": "22.3",
+      "Dissolution": false,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT",
+        "POWER_WEAPON"
+      ],
+      "Icon": "ExodiaEpidemic64x.png",
+      "CodexSecret": true
+    },
+    "Magus Accelerant": {
+      "Type": "Operator",
+      "Description": "On Void Sling:\r\nReduce Enemy Resistance to <DT_FIRE_COLOR>Heat Damage by 65%.",
+      "Link": "Magus Accelerant",
+      "MaxRank": 5,
+      "Rarity": "Common",
+      "IsRefreshable": true,
+      "Image": "MagusAccelerant.png",
+      "Name": "Magus Accelerant",
+      "Introduced": "24.2",
+      "Dissolution": 12,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatResistOnBlast",
+      "Icon": "MagusAccelerant64x.png",
+      "CodexSecret": true
+    },
+    "Arcane Rise": {
+      "Type": "Warframe",
+      "Description": "On Reload:\r\n60% chance for +150% Damage to Primary Weapons for 24s",
+      "Link": "Arcane Rise",
+      "Rarity": "Rare",
+      "UpgradeTypes": [
+        "WEAPON_DAMAGE_AMOUNT",
+        "GAMEPLAY_FREE_REVIVE_COUNT"
+      ],
+      "MaxRank": 5,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/LongGunDamageOnReload",
+      "IsRefreshable": true,
+      "Image": "ArcaneRise.png",
+      "Name": "Arcane Rise",
+      "Introduced": "32.2",
+      "Dissolution": 22,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT"
+      ],
+      "Icon": "ArcaneRise64x.png",
+      "CodexSecret": false
+    },
+    "Secondary Kinship": {
+      "Type": "Secondary",
+      "Description": "While Buffing Ally Warframes: +20% Critical Chance per buff",
+      "Link": "Secondary Kinship",
+      "Rarity": "Rare",
+      "UpgradeTypes": [
+        "WEAPON_CRIT_CHANCE"
+      ],
+      "MaxRank": 5,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryCritChancePerBuff",
+      "IsRefreshable": true,
+      "Image": "SecondaryKinship.png",
+      "Name": "Secondary Kinship",
+      "Introduced": "32.3",
+      "Dissolution": 24,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT"
+      ],
+      "Icon": "SecondaryKinship64x.png",
+      "CodexSecret": false
+    },
+    "Virtuos Forge": {
+      "Type": "Amp",
+      "Description": "On Hit:\r\nConverts 98% <DT_RADIANT_COLOR>Void Damage to <DT_FIRE_COLOR>Heat Damage.",
+      "Link": "Virtuos Forge",
+      "Rarity": "Uncommon",
+      "UpgradeTypes": [
+        "WEAPON_DAMAGE_CONVERSION"
+      ],
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToHeatDamage",
+      "IsRefreshable": true,
+      "Image": "VirtuosForge.png",
+      "Name": "Virtuos Forge",
+      "Introduced": "24.2",
+      "Dissolution": 18,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT"
+      ],
+      "Icon": "VirtuosForge64x.png",
+      "CodexSecret": true
+    },
+    "Theorem Infection": {
+      "Type": "Warframe",
+      "Description": "Standing in a zone created by a Residual Arcane increases damage of companions and summoned allies within 90m by 24%/s stacking up to 15x. Effect persists for 20s upon leaving the zone.",
+      "Link": "Theorem Infection",
+      "Rarity": "Rare",
+      "UpgradeTypes": [
+        "GAMEPLAY_FREE_REVIVE_COUNT"
+      ],
+      "MaxRank": 5,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CompanionDamageOnResidualContact",
+      "IsRefreshable": true,
+      "Image": "TheoremInfection.png",
+      "Name": "Theorem Infection",
+      "Introduced": "29.5",
+      "Dissolution": 24,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT",
+        "TNJETTURBINEPISTOL"
+      ],
+      "Icon": "TheoremInfection64x.png",
+      "CodexSecret": true
+    },
+    "Magus Anomaly": {
+      "Type": "Operator",
+      "Description": "On Transference In:\r\nEnemies within 30m are pulled towards Warframe. ",
+      "Link": "Magus Anomaly",
+      "MaxRank": 5,
+      "Rarity": "Common",
+      "IsRefreshable": true,
+      "Image": "MagusAnomaly.png",
+      "Name": "Magus Anomaly",
+      "Introduced": "24.2",
+      "Dissolution": 12,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/PullOnTransferenceIn",
+      "Icon": "MagusAnomaly64x.png",
+      "CodexSecret": true
+    },
+    "Melee Fortification": {
+      "Type": "Melee",
+      "Description": "On Melee Kill: +210 Armor for 10s",
+      "Link": "Melee Fortification",
+      "MaxRank": 5,
+      "Rarity": "Uncommon",
+      "IsRefreshable": true,
+      "Image": "MeleeFortification.png",
+      "Name": "Melee Fortification",
+      "Introduced": "35",
+      "Dissolution": 18,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnMeleeKill",
+      "Icon": "MeleeFortification64x.png",
+      "CodexSecret": false
+    },
+    "Shotgun Vendetta": {
+      "Type": "Shotgun",
+      "Description": "On shotgun kill within 5m of target:\r\n+180% Multishot and +75% Reload Speed for 15s.",
+      "Link": "Shotgun Vendetta",
+      "UpgradeTypes": [
+        "WEAPON_FIRE_ITERATIONS",
+        "WEAPON_RELOAD_SPEED"
+      ],
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "IsRefreshable": true,
+      "Image": "ShotgunVendetta.png",
+      "Name": "Shotgun Vendetta",
+      "Introduced": "33",
+      "Dissolution": 24,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunMultishotAndReloadSpeedOnCloseKill",
+      "Icon": "ShotgunVendetta64x.png",
+      "CodexSecret": false
+    },
+    "Secondary Targe": {
+      "Type": "Secondary",
+      "Description": "On Shield Break: For 3s, Weak Point kills restore +48% of max Shields.",
+      "Link": "Secondary Targe",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "Image": "SecondaryTarge.png",
+      "Name": "Secondary Targe",
+      "Introduced": "45",
+      "Dissolution": 24,
+      "IsRefreshable": true,
+      "Icon": "SecondaryTarge64x.png",
+      "CodexSecret": false
+    },
+    "Secondary Surge": {
+      "Type": "Secondary",
+      "Description": "On Ability Cast: Next shot gains a Damage Multiplier for every 200 current Energy, up to x8.",
+      "Link": "Secondary Surge",
+      "Rarity": "Rare",
+      "MaxRank": 5,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/BonusDamageNextShotForCurEnergy",
+      "IsRefreshable": true,
+      "Image": "SecondarySurge.png",
+      "Name": "Secondary Surge",
+      "Introduced": "36",
+      "Dissolution": 24,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT"
+      ],
+      "Icon": "SecondarySurge64x.png",
+      "CodexSecret": true
+    },
+    "Secondary Irradiate": {
+      "Type": "Secondary",
+      "Description": "On hitting enemies afflicted by 10 stacks of <DT_RADIATION_COLOR>Radiation: Deal 180% of the hit damage to enemies within 7m.",
+      "Link": "Secondary Irradiate",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "IsRefreshable": true,
+      "Image": "SecondaryIrradiate.png",
+      "Name": "Secondary Irradiate",
+      "Introduced": "41",
+      "Dissolution": 24,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/RadialDamageOnMaxRadiationStackHit",
+      "Icon": "SecondaryIrradiate64x.png",
+      "CodexSecret": true
+    },
+    "Arcane Excision": {
+      "Type": "Warframe",
+      "Description": "On Ability <DT_SLASH_COLOR>Slash Damage: Gain +12% Health Regeneration/s for 6s.",
+      "Link": "Arcane Excision",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "Image": "ArcaneExcision.png",
+      "Name": "Arcane Excision",
+      "Introduced": "45",
+      "Dissolution": 24,
+      "IsRefreshable": true,
+      "Icon": "ArcaneExcision64x.png",
+      "CodexSecret": false
+    },
     "Arcane Truculence": {
       "Type": "Warframe",
       "Description": "When gaining 3,000 or more Overguard threshold, release a 30m Radial Attack that applies max <DT_VIRAL_COLOR>Viral Status stacks.",
@@ -1993,22 +2208,25 @@
       "Icon": "ArcaneTruculence64x.png",
       "CodexSecret": true
     },
-    "Fractalized Reset": {
-      "Type": "Primary",
-      "Description": "On Ability Cast:\r\n+240% Reload Speed for 5s",
-      "Link": "Fractalized Reset",
+    "Secondary Encumber": {
+      "Type": "Secondary",
+      "Description": "On Status Effect: +24% chance to trigger a second random Status Effect.",
+      "Link": "Secondary Encumber",
+      "Rarity": "Rare",
       "UpgradeTypes": [
-        "WEAPON_RELOAD_SPEED"
+        "WEAPON_PROC_ON_PROC_CHANCE"
       ],
       "MaxRank": 5,
-      "Rarity": "Rare",
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/ExtraProcOnProc",
       "IsRefreshable": false,
-      "Image": "FractalizedReset.png",
-      "Name": "Fractalized Reset",
-      "Introduced": "31.5",
-      "Dissolution": 22,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/PrimaryOnAbilityReloadSpeed",
-      "Icon": "FractalizedReset64x.png",
+      "Image": "SecondaryEncumber.png",
+      "Name": "Secondary Encumber",
+      "Introduced": "32.3",
+      "Dissolution": 24,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT"
+      ],
+      "Icon": "SecondaryEncumber64x.png",
       "CodexSecret": false
     },
     "Arcane Ultimatum": {
@@ -2085,25 +2303,23 @@
       "Icon": "MeleeExposure64x.png",
       "CodexSecret": false
     },
-    "Virtuos Forge": {
-      "Type": "Amp",
-      "Description": "On Hit:\r\nConverts 98% <DT_RADIANT_COLOR>Void Damage to <DT_FIRE_COLOR>Heat Damage.",
-      "Link": "Virtuos Forge",
-      "Rarity": "Uncommon",
+    "Secondary Dexterity": {
+      "Type": "Secondary",
+      "Description": "On Melee Kill:\r\n+60% Damage for 20s. Stacks up to 6x.\r\n+7.5s Combo Duration\r\n",
+      "Link": "Secondary Dexterity",
       "UpgradeTypes": [
-        "WEAPON_DAMAGE_CONVERSION"
+        "WEAPON_DAMAGE_AMOUNT",
+        "WEAPON_MELEE_COMBO_DURATION_BONUS"
       ],
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToHeatDamage",
+      "MaxRank": 5,
+      "Rarity": "Rare",
       "IsRefreshable": true,
-      "Image": "VirtuosForge.png",
-      "Name": "Virtuos Forge",
-      "Introduced": "24.2",
-      "Dissolution": 18,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT"
-      ],
-      "Icon": "VirtuosForge64x.png",
+      "Image": "SecondaryDexterity.png",
+      "Name": "Secondary Dexterity",
+      "Introduced": "30.5",
+      "Dissolution": 20,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnMeleeKill",
+      "Icon": "SecondaryDexterity64x.png",
       "CodexSecret": true
     },
     "Arcane Barrier": {
@@ -2127,26 +2343,22 @@
       "Icon": "ArcaneBarrier64x.png",
       "CodexSecret": true
     },
-    "Theorem Infection": {
-      "Type": "Warframe",
-      "Description": "Standing in a zone created by a Residual Arcane increases damage of companions and summoned allies within 90m by 24%/s stacking up to 15x. Effect persists for 20s upon leaving the zone.",
-      "Link": "Theorem Infection",
+    "Secondary Cryogenic": {
+      "Type": "Secondary",
+      "Description": "On <DT_PUNCTURE_COLOR>Puncture: Apply 3 <DT_FREEZE_COLOR>Cold stacks on targets within 15m.",
+      "Link": "Secondary Cryogenic",
       "Rarity": "Rare",
-      "UpgradeTypes": [
-        "GAMEPLAY_FREE_REVIVE_COUNT"
-      ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CompanionDamageOnResidualContact",
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryColdOnPuncture",
       "IsRefreshable": true,
-      "Image": "TheoremInfection.png",
-      "Name": "Theorem Infection",
-      "Introduced": "29.5",
-      "Dissolution": 24,
+      "Image": "SecondaryCryogenic.png",
+      "Name": "Secondary Cryogenic",
+      "Introduced": "43.0",
+      "Dissolution": 20,
       "IncompatibilityTags": [
-        "OPERATOR_SUIT",
-        "TNJETTURBINEPISTOL"
+        "OPERATOR_SUIT"
       ],
-      "Icon": "TheoremInfection64x.png",
+      "Icon": "SecondaryCryogenic64x.png",
       "CodexSecret": true
     },
     "Residual Boils": {
@@ -2170,38 +2382,33 @@
       "Icon": "ResidualBoils64x.png",
       "CodexSecret": true
     },
-    "Magus Anomaly": {
-      "Type": "Operator",
-      "Description": "On Transference In:\r\nEnemies within 30m are pulled towards Warframe. ",
-      "Link": "Magus Anomaly",
-      "MaxRank": 5,
-      "Rarity": "Common",
-      "IsRefreshable": true,
-      "Image": "MagusAnomaly.png",
-      "Name": "Magus Anomaly",
-      "Introduced": "24.2",
-      "Dissolution": 12,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/PullOnTransferenceIn",
-      "Icon": "MagusAnomaly64x.png",
-      "CodexSecret": true
-    },
-    "Shotgun Vendetta": {
-      "Type": "Shotgun",
-      "Description": "On shotgun kill within 5m of target:\r\n+180% Multishot and +75% Reload Speed for 15s.",
-      "Link": "Shotgun Vendetta",
-      "UpgradeTypes": [
-        "WEAPON_FIRE_ITERATIONS",
-        "WEAPON_RELOAD_SPEED"
-      ],
+    "Melee Assimilation": {
+      "Type": "Melee",
+      "Description": "On Shield Break: +150% Melee Damage on Heavy Attack and Heavy Attack kills restore +30% of max Shields for 20s.",
+      "Link": "Melee Assimilation",
       "MaxRank": 5,
       "Rarity": "Rare",
       "IsRefreshable": true,
-      "Image": "ShotgunVendetta.png",
-      "Name": "Shotgun Vendetta",
-      "Introduced": "33",
+      "Image": "MeleeAssimilation.png",
+      "Name": "Melee Assimilation",
+      "Introduced": "43.0",
       "Dissolution": 24,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunMultishotAndReloadSpeedOnCloseKill",
-      "Icon": "ShotgunVendetta64x.png",
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HeavyAttackDamageAndShieldOnShieldBreak",
+      "Icon": "MeleeAssimilation64x.png",
+      "CodexSecret": true
+    },
+    "Arcane Glacier": {
+      "Type": "Warframe",
+      "Description": "On Ability <DT_FREEZE_COLOR>Cold Status: +60% Ability Damage on targets affected by <DT_FREEZE_COLOR>Cold Status for 7s.",
+      "Link": "Arcane Glacier",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "Image": "ArcaneGlacier.png",
+      "Name": "Arcane Glacier",
+      "Introduced": "45",
+      "Dissolution": 24,
+      "IsRefreshable": true,
+      "Icon": "ArcaneGlacier64x.png",
       "CodexSecret": false
     },
     "Arcane Sculptor": {
@@ -2240,22 +2447,19 @@
       "Icon": "MeleeVortex64x.png",
       "CodexSecret": false
     },
-    "Secondary Surge": {
-      "Type": "Secondary",
-      "Description": "On Ability Cast: Next shot gains a Damage Multiplier for every 200 current Energy, up to x8.",
-      "Link": "Secondary Surge",
-      "Rarity": "Rare",
+    "Primary Overcharge": {
+      "Type": "Primary",
+      "Description": "While at or above 90% Energy: Gain 35% of Max Energy as Multishot, capped at 350%.",
+      "Link": "Primary Overcharge",
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/BonusDamageNextShotForCurEnergy",
+      "Rarity": "Rare",
       "IsRefreshable": true,
-      "Image": "SecondarySurge.png",
-      "Name": "Secondary Surge",
-      "Introduced": "36",
+      "Image": "PrimaryOvercharge.png",
+      "Name": "Primary Overcharge",
+      "Introduced": "41",
       "Dissolution": 24,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT"
-      ],
-      "Icon": "SecondarySurge64x.png",
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MultishotForMaxEnergy",
+      "Icon": "PrimaryOvercharge64x.png",
       "CodexSecret": true
     },
     "Magus Cloud": {
@@ -2276,19 +2480,23 @@
       "Icon": "MagusCloud64x.png",
       "CodexSecret": true
     },
-    "Secondary Irradiate": {
-      "Type": "Secondary",
-      "Description": "On hitting enemies afflicted by 10 stacks of <DT_RADIATION_COLOR>Radiation: Deal 180% of the hit damage to enemies within 7m.",
-      "Link": "Secondary Irradiate",
+    "Primary Merciless": {
+      "Type": "Primary",
+      "Description": "On Kill:\r\n+30% Damage for 4s. Stacks up to 12x.\r\n+30% Reload Speed",
+      "Link": "Primary Merciless",
+      "UpgradeTypes": [
+        "WEAPON_DAMAGE_AMOUNT",
+        "WEAPON_RELOAD_SPEED"
+      ],
       "MaxRank": 5,
       "Rarity": "Rare",
       "IsRefreshable": true,
-      "Image": "SecondaryIrradiate.png",
-      "Name": "Secondary Irradiate",
-      "Introduced": "41",
-      "Dissolution": 24,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/RadialDamageOnMaxRadiationStackHit",
-      "Icon": "SecondaryIrradiate64x.png",
+      "Image": "PrimaryMerciless.png",
+      "Name": "Primary Merciless",
+      "Introduced": "30.5",
+      "Dissolution": 20,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnKill",
+      "Icon": "PrimaryMerciless64x.png",
       "CodexSecret": true
     },
     "Primary Deadhead": {
@@ -2329,25 +2537,22 @@
       "Icon": "EternalOnslaught64x.png",
       "CodexSecret": false
     },
-    "Secondary Encumber": {
-      "Type": "Secondary",
-      "Description": "On Status Effect: +24% chance to trigger a second random Status Effect.",
-      "Link": "Secondary Encumber",
-      "Rarity": "Rare",
+    "Fractalized Reset": {
+      "Type": "Primary",
+      "Description": "On Ability Cast:\r\n+240% Reload Speed for 5s",
+      "Link": "Fractalized Reset",
       "UpgradeTypes": [
-        "WEAPON_PROC_ON_PROC_CHANCE"
+        "WEAPON_RELOAD_SPEED"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/ExtraProcOnProc",
+      "Rarity": "Rare",
       "IsRefreshable": false,
-      "Image": "SecondaryEncumber.png",
-      "Name": "Secondary Encumber",
-      "Introduced": "32.3",
-      "Dissolution": 24,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT"
-      ],
-      "Icon": "SecondaryEncumber64x.png",
+      "Image": "FractalizedReset.png",
+      "Name": "Fractalized Reset",
+      "Introduced": "31.5",
+      "Dissolution": 22,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/PrimaryOnAbilityReloadSpeed",
+      "Icon": "FractalizedReset64x.png",
       "CodexSecret": false
     },
     "Arcane Tempo": {
@@ -2372,140 +2577,18 @@
       "Icon": "ArcaneTempo64x.png",
       "CodexSecret": true
     },
-    "Secondary Dexterity": {
-      "Type": "Secondary",
-      "Description": "On Melee Kill:\r\n+60% Damage for 20s. Stacks up to 6x.\r\n+7.5s Combo Duration\r\n",
-      "Link": "Secondary Dexterity",
-      "UpgradeTypes": [
-        "WEAPON_DAMAGE_AMOUNT",
-        "WEAPON_MELEE_COMBO_DURATION_BONUS"
-      ],
-      "MaxRank": 5,
-      "Rarity": "Rare",
-      "IsRefreshable": true,
-      "Image": "SecondaryDexterity.png",
-      "Name": "Secondary Dexterity",
-      "Introduced": "30.5",
-      "Dissolution": 20,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnMeleeKill",
-      "Icon": "SecondaryDexterity64x.png",
-      "CodexSecret": true
-    },
-    "Secondary Cryogenic": {
-      "Type": "Secondary",
-      "Description": "On <DT_PUNCTURE_COLOR>Puncture: Apply 3 <DT_FREEZE_COLOR>Cold stacks on targets within 15m.",
-      "Link": "Secondary Cryogenic",
-      "Rarity": "Rare",
-      "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryColdOnPuncture",
-      "IsRefreshable": true,
-      "Image": "SecondaryCryogenic.png",
-      "Name": "Secondary Cryogenic",
-      "Introduced": "43.0",
-      "Dissolution": 20,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT"
-      ],
-      "Icon": "SecondaryCryogenic64x.png",
-      "CodexSecret": true
-    },
-    "Primary Overcharge": {
+    "Primary Darkshot": {
       "Type": "Primary",
-      "Description": "While at or above 90% Energy: Gain 35% of Max Energy as Multishot, capped at 350%.",
-      "Link": "Primary Overcharge",
+      "Description": "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds.",
+      "Link": "Primary Darkshot",
       "MaxRank": 5,
       "Rarity": "Rare",
-      "IsRefreshable": true,
-      "Image": "PrimaryOvercharge.png",
-      "Name": "Primary Overcharge",
-      "Introduced": "41",
+      "Image": "PrimaryDarkshot.png",
+      "Name": "Primary Darkshot",
+      "Introduced": "45",
       "Dissolution": 24,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MultishotForMaxEnergy",
-      "Icon": "PrimaryOvercharge64x.png",
-      "CodexSecret": true
-    },
-    "Arcane Resistance": {
-      "Type": "Warframe",
-      "Description": "+102% chance to resist a <DT_POISON_COLOR>Toxin Status effect.",
-      "Link": "Arcane Resistance",
-      "Rarity": "Uncommon",
-      "UpgradeTypes": [
-        "AVATAR_INJURY_BLOCK_CHANCE",
-        "GAMEPLAY_FREE_REVIVE_COUNT"
-      ],
-      "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ElectricityProcResist",
       "IsRefreshable": true,
-      "Image": "ArcaneResistance.png",
-      "Name": "Arcane Resistance",
-      "Introduced": "16",
-      "Dissolution": 21,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT"
-      ],
-      "Icon": "ArcaneResistance64x.png",
-      "CodexSecret": true
-    },
-    "Residual Shock": {
-      "Type": "Kitgun",
-      "Description": "On Kitgun Kill:\r\n20% chance to spawn an electrified spike for 12s, dealing 200 <DT_ELECTRICITY_COLOR>Electricity Damage to enemies within 10m. Standing in the area applies <DT_ELECTRICITY_COLOR>Electricity Damage to Theorem Arcanes.",
-      "Link": "Residual Shock",
-      "Rarity": "Rare",
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/LightningStrikeOnKill",
-      "CompatibilityTags": [
-        "MODULAR_GUN"
-      ],
-      "MaxRank": 3,
-      "IsRefreshable": false,
-      "Image": "ResidualShock.png",
-      "Name": "Residual Shock",
-      "Introduced": "29.5",
-      "Dissolution": 24,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT"
-      ],
-      "Icon": "ResidualShock64x.png",
-      "CodexSecret": true
-    },
-    "Primary Merciless": {
-      "Type": "Primary",
-      "Description": "On Kill:\r\n+30% Damage for 4s. Stacks up to 12x.\r\n+30% Reload Speed",
-      "Link": "Primary Merciless",
-      "UpgradeTypes": [
-        "WEAPON_DAMAGE_AMOUNT",
-        "WEAPON_RELOAD_SPEED"
-      ],
-      "MaxRank": 5,
-      "Rarity": "Rare",
-      "IsRefreshable": true,
-      "Image": "PrimaryMerciless.png",
-      "Name": "Primary Merciless",
-      "Introduced": "30.5",
-      "Dissolution": 20,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnKill",
-      "Icon": "PrimaryMerciless64x.png",
-      "CodexSecret": true
-    },
-    "Arcane Rise": {
-      "Type": "Warframe",
-      "Description": "On Reload:\r\n60% chance for +150% Damage to Primary Weapons for 24s",
-      "Link": "Arcane Rise",
-      "Rarity": "Rare",
-      "UpgradeTypes": [
-        "WEAPON_DAMAGE_AMOUNT",
-        "GAMEPLAY_FREE_REVIVE_COUNT"
-      ],
-      "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/LongGunDamageOnReload",
-      "IsRefreshable": true,
-      "Image": "ArcaneRise.png",
-      "Name": "Arcane Rise",
-      "Introduced": "32.2",
-      "Dissolution": 22,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT"
-      ],
-      "Icon": "ArcaneRise64x.png",
+      "Icon": "PrimaryDarkshot64x.png",
       "CodexSecret": false
     },
     "Primary Bulwark": {
@@ -2522,6 +2605,21 @@
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DamageForBonusArmour",
       "Icon": "PrimaryBulwark64x.png",
       "CodexSecret": true
+    },
+    "Primary Blight": {
+      "Type": "Primary",
+      "Description": "On <DT_POISON_COLOR>Toxin Status Effect:\r\n+3.6% Critical Damage and +1.8% Multishot for 12s. Stacks up to 40x.",
+      "Link": "Primary Blight",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "IsRefreshable": true,
+      "Image": "PrimaryBlight.png",
+      "Name": "Primary Blight",
+      "Introduced": "33.5",
+      "Dissolution": 24,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryHeadshotCritMultOnHeadshot",
+      "Icon": "PrimaryBlight64x.png",
+      "CodexSecret": false
     },
     "Pax Soar": {
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/EyeInTheSky",
@@ -2549,48 +2647,25 @@
       "Icon": "PaxSoar64x.png",
       "CodexSecret": true
     },
-    "Molt Efficiency": {
-      "Type": "Warframe",
-      "Description": "While Shields are Active: Gain 6% Ability Duration per second, up to a maximum of 36%   ",
-      "Link": "Molt Efficiency",
+    "Residual Shock": {
+      "Type": "Kitgun",
+      "Description": "On Kitgun Kill:\r\n20% chance to spawn an electrified spike for 12s, dealing 200 <DT_ELECTRICITY_COLOR>Electricity Damage to enemies within 10m. Standing in the area applies <DT_ELECTRICITY_COLOR>Electricity Damage to Theorem Arcanes.",
+      "Link": "Residual Shock",
       "Rarity": "Rare",
-      "UpgradeTypes": [
-        "AVATAR_ABILITY_DURATION",
-        "GAMEPLAY_FREE_REVIVE_COUNT"
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/LightningStrikeOnKill",
+      "CompatibilityTags": [
+        "MODULAR_GUN"
       ],
-      "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/WarframeOnShieldUptimePowerDuration",
-      "IsRefreshable": true,
-      "Image": "MoltEfficiency.png",
-      "Name": "Molt Efficiency",
-      "Introduced": "31.5",
-      "Dissolution": 22,
+      "MaxRank": 3,
+      "IsRefreshable": false,
+      "Image": "ResidualShock.png",
+      "Name": "Residual Shock",
+      "Introduced": "29.5",
+      "Dissolution": 24,
       "IncompatibilityTags": [
         "OPERATOR_SUIT"
       ],
-      "Icon": "MoltEfficiency64x.png",
-      "CodexSecret": false
-    },
-    "Arcane Rage": {
-      "Type": "Warframe",
-      "Description": "On Headshot:\r\n15% chance for +180% Damage to Primary Weapons for 24s",
-      "Link": "Arcane Rage",
-      "Rarity": "Rare",
-      "UpgradeTypes": [
-        "WEAPON_DAMAGE_AMOUNT",
-        "GAMEPLAY_FREE_REVIVE_COUNT"
-      ],
-      "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunDamageOnHeadshot",
-      "IsRefreshable": true,
-      "Image": "ArcaneRage.png",
-      "Name": "Arcane Rage",
-      "Introduced": "16",
-      "Dissolution": 28,
-      "IncompatibilityTags": [
-        "OPERATOR_SUIT"
-      ],
-      "Icon": "ArcaneRage64x.png",
+      "Icon": "ResidualShock64x.png",
       "CodexSecret": true
     },
     "Pax Charge": {
@@ -2615,21 +2690,6 @@
         "OPERATOR_SUIT"
       ],
       "Icon": "PaxCharge64x.png",
-      "CodexSecret": true
-    },
-    "Magus Elevate": {
-      "Type": "Operator",
-      "Description": "On Transference In:\r\n95% chance to restore 300 Health to Warframe",
-      "Link": "Magus Elevate",
-      "MaxRank": 5,
-      "Rarity": "Rare",
-      "IsRefreshable": false,
-      "Image": "MagusElevate.png",
-      "Name": "Magus Elevate",
-      "Introduced": "22",
-      "Dissolution": 24,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceIn",
-      "Icon": "MagusElevate64x.png",
       "CodexSecret": true
     },
     "Molt Vigor": {
@@ -2673,6 +2733,124 @@
       ],
       "Icon": "MoltReconstruct64x.png",
       "CodexSecret": false
+    },
+    "Molt Efficiency": {
+      "Type": "Warframe",
+      "Description": "While Shields are Active: Gain 6% Ability Duration per second, up to a maximum of 36%   ",
+      "Link": "Molt Efficiency",
+      "Rarity": "Rare",
+      "UpgradeTypes": [
+        "AVATAR_ABILITY_DURATION",
+        "GAMEPLAY_FREE_REVIVE_COUNT"
+      ],
+      "MaxRank": 5,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/WarframeOnShieldUptimePowerDuration",
+      "IsRefreshable": true,
+      "Image": "MoltEfficiency.png",
+      "Name": "Molt Efficiency",
+      "Introduced": "31.5",
+      "Dissolution": 22,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT"
+      ],
+      "Icon": "MoltEfficiency64x.png",
+      "CodexSecret": false
+    },
+    "Melee Scourge": {
+      "Type": "Melee",
+      "Description": "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x.",
+      "Link": "Melee Scourge",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "Image": "MeleeScourge.png",
+      "Name": "Melee Scourge",
+      "Introduced": "45",
+      "Dissolution": 24,
+      "IsRefreshable": false,
+      "Icon": "MeleeScourge64x.png",
+      "CodexSecret": false
+    },
+    "Arcane Rage": {
+      "Type": "Warframe",
+      "Description": "On Headshot:\r\n15% chance for +180% Damage to Primary Weapons for 24s",
+      "Link": "Arcane Rage",
+      "Rarity": "Rare",
+      "UpgradeTypes": [
+        "WEAPON_DAMAGE_AMOUNT",
+        "GAMEPLAY_FREE_REVIVE_COUNT"
+      ],
+      "MaxRank": 5,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunDamageOnHeadshot",
+      "IsRefreshable": true,
+      "Image": "ArcaneRage.png",
+      "Name": "Arcane Rage",
+      "Introduced": "16",
+      "Dissolution": 28,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT"
+      ],
+      "Icon": "ArcaneRage64x.png",
+      "CodexSecret": true
+    },
+    "Melee Retaliation": {
+      "Type": "Melee",
+      "Description": "Gain 30% Melee Damage for every 200 current Shields, up to 420%. Bonus halved for Overshields.",
+      "Link": "Melee Retaliation",
+      "MaxRank": 5,
+      "Rarity": "Uncommon",
+      "IsRefreshable": true,
+      "Image": "MeleeRetaliation.png",
+      "Name": "Melee Retaliation",
+      "Introduced": "35",
+      "Dissolution": 18,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageForActiveShields",
+      "Icon": "MeleeRetaliation64x.png",
+      "CodexSecret": false
+    },
+    "Magus Elevate": {
+      "Type": "Operator",
+      "Description": "On Transference In:\r\n95% chance to restore 300 Health to Warframe",
+      "Link": "Magus Elevate",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "IsRefreshable": false,
+      "Image": "MagusElevate.png",
+      "Name": "Magus Elevate",
+      "Introduced": "22",
+      "Dissolution": 24,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceIn",
+      "Icon": "MagusElevate64x.png",
+      "CodexSecret": true
+    },
+    "Melee Influence": {
+      "Type": "Melee",
+      "Description": "On Melee <DT_ELECTRICITY_COLOR>Electricity Status: 20% chance for elemental Melee Status Effects to apply to enemies within 20m for 18s. Cannot refresh while active.",
+      "Link": "Melee Influence",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "IsRefreshable": false,
+      "Image": "MeleeInfluence.png",
+      "Name": "Melee Influence",
+      "Introduced": "35",
+      "Dissolution": 24,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeProcsSpread",
+      "Icon": "MeleeInfluence64x.png",
+      "CodexSecret": false
+    },
+    "Melee Doughty": {
+      "Type": "Melee",
+      "Description": "Gain 1.0x Critical Damage for every 10% <DT_PUNCTURE_COLOR>Puncture Status chance on your Melee Weapon.",
+      "Link": "Melee Doughty",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "IsRefreshable": true,
+      "Image": "MeleeDoughty.png",
+      "Name": "Melee Doughty",
+      "Introduced": "38",
+      "Dissolution": 24,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritDamageForPunctureStatus",
+      "Icon": "MeleeDoughty64x.png",
+      "CodexSecret": true
     },
     "Arcane Deflection": {
       "Type": "Warframe",
@@ -2738,64 +2916,22 @@
       "Icon": "VirtuosTempo64x.png",
       "CodexSecret": true
     },
-    "Melee Influence": {
-      "Type": "Melee",
-      "Description": "On Melee <DT_ELECTRICITY_COLOR>Electricity Status: 20% chance for elemental Melee Status Effects to apply to enemies within 20m for 18s. Cannot refresh while active.",
-      "Link": "Melee Influence",
-      "MaxRank": 5,
-      "Rarity": "Rare",
-      "IsRefreshable": false,
-      "Image": "MeleeInfluence.png",
-      "Name": "Melee Influence",
-      "Introduced": "35",
-      "Dissolution": 24,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeProcsSpread",
-      "Icon": "MeleeInfluence64x.png",
-      "CodexSecret": false
-    },
-    "Melee Doughty": {
-      "Type": "Melee",
-      "Description": "Gain 1.0x Critical Damage for every 10% <DT_PUNCTURE_COLOR>Puncture Status chance on your Melee Weapon.",
-      "Link": "Melee Doughty",
-      "MaxRank": 5,
-      "Rarity": "Rare",
-      "IsRefreshable": true,
-      "Image": "MeleeDoughty.png",
-      "Name": "Melee Doughty",
-      "Introduced": "38",
-      "Dissolution": 24,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritDamageForPunctureStatus",
-      "Icon": "MeleeDoughty64x.png",
-      "CodexSecret": true
-    },
-    "Melee Assimilation": {
-      "Type": "Melee",
-      "Description": "On Shield Break: +150% Melee Damage on Heavy Attack and Heavy Attack kills restore +30% of max Shields for 20s.",
-      "Link": "Melee Assimilation",
-      "MaxRank": 5,
-      "Rarity": "Rare",
-      "IsRefreshable": true,
-      "Image": "MeleeAssimilation.png",
-      "Name": "Melee Assimilation",
-      "Introduced": "43.0",
-      "Dissolution": 24,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HeavyAttackDamageAndShieldOnShieldBreak",
-      "Icon": "MeleeAssimilation64x.png",
-      "CodexSecret": true
-    },
-    "Magus Replenish": {
+    "Magus Glitch": {
       "Type": "Operator",
-      "Description": "On Void Sling:\r\nHeal 30% Health",
-      "Link": "Magus Replenish",
+      "Description": "On Transference Static:\r\n102% chance to negate Transference Static.",
+      "Link": "Magus Glitch",
+      "UpgradeTypes": [
+        "AVATAR_NO_DEATH_PENALTY"
+      ],
       "MaxRank": 5,
       "Rarity": "Uncommon",
       "IsRefreshable": true,
-      "Image": "MagusReplenish.png",
-      "Name": "Magus Replenish",
-      "Introduced": "22",
+      "Image": "MagusGlitch.png",
+      "Name": "Magus Glitch",
+      "Introduced": "24.2",
       "Dissolution": 18,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidDash",
-      "Icon": "MagusReplenish64x.png",
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/NoPenaltyOnDeath",
+      "Icon": "MagusGlitch64x.png",
       "CodexSecret": true
     },
     "Magus Overload": {
@@ -2811,6 +2947,56 @@
       "Dissolution": 12,
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/RobotStunOnBlast",
       "Icon": "MagusOverload64x.png",
+      "CodexSecret": true
+    },
+    "Magus Phase": {
+      "Type": "Operator",
+      "Description": "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
+      "Link": "Magus Phase",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "Image": "MagusPhase.png",
+      "Name": "Magus Phase",
+      "Introduced": "45",
+      "Dissolution": 24,
+      "IsRefreshable": false,
+      "Icon": "MagusPhase64x.png",
+      "CodexSecret": false
+    },
+    "Arcane Thermodynamic": {
+      "Type": "Warframe",
+      "Description": "On Energy Pickup:\r\n+24% <DT_FREEZE_COLOR>Weapon Cold Damage. Stacks up to 10x. for 20s\r\nOn Health Pickup:\r\n+24% <DT_FIRE_COLOR>Weapon Heat Damage. Stacks up to 10x. for 20s",
+      "Link": "Arcane Thermodynamic",
+      "MaxRank": 5,
+      "Rarity": "Rare",
+      "Image": "ArcaneThermodynamic.png",
+      "Name": "Arcane Thermodynamic",
+      "Introduced": "45",
+      "Dissolution": 24,
+      "IsRefreshable": true,
+      "Icon": "ArcaneThermodynamic64x.png",
+      "CodexSecret": false
+    },
+    "Arcane Victory": {
+      "Type": "Warframe",
+      "Description": "On Headshot Kill:\r\n75% chance for +3% Health Regeneration/s for 9s",
+      "Link": "Arcane Victory",
+      "Rarity": "Uncommon",
+      "UpgradeTypes": [
+        "AVATAR_HEAL_PERCENT_MAX_HEALTH",
+        "GAMEPLAY_FREE_REVIVE_COUNT"
+      ],
+      "MaxRank": 5,
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnHeadshot",
+      "IsRefreshable": true,
+      "Image": "ArcaneVictory.png",
+      "Name": "Arcane Victory",
+      "Introduced": "16",
+      "Dissolution": 21,
+      "IncompatibilityTags": [
+        "OPERATOR_SUIT"
+      ],
+      "Icon": "ArcaneVictory64x.png",
       "CodexSecret": true
     },
     "Cascadia Overcharge": {
@@ -2849,23 +3035,19 @@
       "Icon": "ArcaneHotShot64x.png",
       "CodexSecret": true
     },
-    "Magus Glitch": {
-      "Type": "Operator",
-      "Description": "On Transference Static:\r\n102% chance to negate Transference Static.",
-      "Link": "Magus Glitch",
-      "UpgradeTypes": [
-        "AVATAR_NO_DEATH_PENALTY"
-      ],
+    "Arcane Rapport": {
+      "Type": "Warframe",
+      "Description": "On Ability Blast Damage: Companion Weapon Damage increased by 300% for 5s.",
+      "Link": "Arcane Rapport",
       "MaxRank": 5,
-      "Rarity": "Uncommon",
+      "Rarity": "Rare",
+      "Image": "ArcaneRapport.png",
+      "Name": "Arcane Rapport",
+      "Introduced": "45",
+      "Dissolution": 24,
       "IsRefreshable": true,
-      "Image": "MagusGlitch.png",
-      "Name": "Magus Glitch",
-      "Introduced": "24.2",
-      "Dissolution": 18,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/NoPenaltyOnDeath",
-      "Icon": "MagusGlitch64x.png",
-      "CodexSecret": true
+      "Icon": "ArcaneRapport64x.png",
+      "CodexSecret": false
     },
     "Theorem Demulcent": {
       "Type": "Warframe",
@@ -3008,26 +3190,26 @@
       "Icon": "VirtuosFury64x.png",
       "CodexSecret": true
     },
-    "Arcane Victory": {
+    "Arcane Resistance": {
       "Type": "Warframe",
-      "Description": "On Headshot Kill:\r\n75% chance for +3% Health Regeneration/s for 9s",
-      "Link": "Arcane Victory",
+      "Description": "+102% chance to resist a <DT_POISON_COLOR>Toxin Status effect.",
+      "Link": "Arcane Resistance",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
-        "AVATAR_HEAL_PERCENT_MAX_HEALTH",
+        "AVATAR_INJURY_BLOCK_CHANCE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnHeadshot",
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ElectricityProcResist",
       "IsRefreshable": true,
-      "Image": "ArcaneVictory.png",
-      "Name": "Arcane Victory",
+      "Image": "ArcaneResistance.png",
+      "Name": "Arcane Resistance",
       "Introduced": "16",
       "Dissolution": 21,
       "IncompatibilityTags": [
         "OPERATOR_SUIT"
       ],
-      "Icon": "ArcaneVictory64x.png",
+      "Icon": "ArcaneResistance64x.png",
       "CodexSecret": true
     },
     "Magus Destruct": {

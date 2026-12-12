@@ -169,6 +169,34 @@
     "InternalName": "/Lotus/Syndicates/Solaris/SolarisSyndicate",
     "Link": "Solaris United"
   },
+  "Fornax Drowners": {
+    "Image": "FornaxDrownersIcon.png",
+    "Description": "The Hunra's cartel, a motley mishmash of knucklebusters and lackeys with nothing to lose. These aren't the Sentients you're used to back home, so don't get cocky when confronting them. Especially when the black rain begins to fall.",
+    "Introduced": "45",
+    "Name": "Fornax Drowners",
+    "Link": "Fornax Drowners"
+  },
+  "Sump Dazannah": {
+    "Image": "SumpIcon.png",
+    "Description": "Determined to lay claim to all of Perita, the brutal clans of Sump Dazannah are known for maintaining the most draconian traditions of their Dax ancestors. They hoard the moon's supply of Lashali \u2014 the precursor to Bloom \u2014 allowing them to trade with Fornax and feed its addiction.",
+    "Introduced": "45",
+    "Name": "Sump Dazannah",
+    "Link": "Sump Dazannah"
+  },
+  "Fornax Alliance": {
+    "Image": "FornaxAllianceSyndicate(xWhite).png",
+    "Description": "Despite their many differences, the Haulers, the Dazzlers, and the Kadilla have formed a city-wide alliance in the face of the Hunra's tyrannical greed.",
+    "Introduced": "45",
+    "Name": "Fornax Alliance",
+    "Link": "Fornax Alliance"
+  },
+  "Cleaving Glaive": {
+    "Image": "CleavingGlaiveSyndicate(xWhite).png",
+    "Description": "The last clan of Dazannah to follow the Old Ways. They protect the last surviving World-Seeder and its Oasis from the greed of Fornax and the brutality of the Sump.",
+    "Introduced": "45",
+    "Name": "Cleaving Glaive",
+    "Link": "Cleaving Glaive"
+  },
   "Conclave": {
     "Image": "ConclaveSigil.png",
     "Description": "A warrior only grows if they face the ultimate enemy. Themselves.",

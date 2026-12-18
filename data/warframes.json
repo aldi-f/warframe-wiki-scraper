@@ -6050,16 +6050,19 @@
       "Name": "Baruuk Prime"
     },
     "Brysko": {
-      "EnergyRank30": 0,
+      "Sprint": 1.1,
+      "Type": "Warframe",
+      "Description": "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
+      "Conclave": false,
+      "Helmet": "BryskoHelmet.png",
+      "Name": "Brysko",
       "MaxRank": 30,
       "Themes": "Chimera Sentient, Detective Noir, Gambler, Houndmaster",
       "Tactical": "Takedown",
-      "Passive": "CORE RETRIEVER: Upon receiving fatal damage, take control of Laika to collect the sentient cores needed to revive Brysko.",
+      "Image": "Brysko_Thumb.png",
+      "AugmentShop": {},
       "Introduced": "45.0",
-      "Polarities": [
-        "Aura",
-        "Vazarin"
-      ],
+      "Armor": 600,
       "FullImages": [
         {
           "TabName": "Full Body",
@@ -6067,24 +6070,17 @@
         }
       ],
       "InternalName": "/Lotus/Powersuits/Brysko/Brysko",
-      "Type": "Warframe",
-      "Link": "Brysko",
-      "Health": 675,
-      "Playstyle": [
-        "Damage",
-        "Crowd Control"
-      ],
-      "CodexSecret": false,
-      "Sprint": 1.1,
-      "Description": "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
-      "Conclave": false,
-      "Helmet": "BryskoHelmet.png",
-      "Image": "Brysko_Thumb.png",
-      "AugmentShop": {},
-      "Armor": 600,
+      "Shield": 200,
       "Progenitor": "Electricity",
       "SquadPortrait": "BryskoLargePortrait.png",
-      "Shield": 200,
+      "Passive": "CORE RETRIEVER: Upon receiving fatal damage, take control of Laika to collect the sentient cores needed to revive Brysko.",
+      "Link": "Brysko",
+      "SellPrice": 25000,
+      "Portrait": "Brysko_Thumb.png",
+      "Polarities": [
+        "Aura",
+        "Vazarin"
+      ],
       "InitialEnergy": 100,
       "Subsumed": "Deadman's Hand",
       "AuraPolarity": "Vazarin",
@@ -6095,10 +6091,13 @@
         "Corecracker"
       ],
       "Sex": "Male",
-      "SellPrice": 25000,
-      "Portrait": "Brysko_Thumb.png",
+      "Playstyle": [
+        "Damage",
+        "Crowd Control"
+      ],
+      "Health": 675,
       "Energy": 175,
-      "Name": "Brysko"
+      "CodexSecret": false
     },
     "Mirage": {
       "Sprint": 1.2,

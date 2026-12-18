@@ -298,9 +298,25 @@
       "Introduced": "11"
     },
     "Fornax Drowners": {
+      "Negatives": [
+        [
+          "Toxin",
+          50
+        ]
+      ],
       "Type": "Health",
       "Link": "Damage/Fornax Drowners",
       "Color": "#856146",
+      "Positives": [
+        [
+          "Cold",
+          50
+        ],
+        [
+          "Electricity",
+          50
+        ]
+      ],
       "DarkModeColor": "#d58e58",
       "ColorBorder": "#A77A57",
       "CSSTextColorClass": "var(--faction-sentient-text-color)",
@@ -959,10 +975,20 @@
       "Introduced": "36"
     },
     "Sump Dazannah": {
+      "Negatives": [
+        [
+          "Radiation",
+          50
+        ]
+      ],
       "Type": "Health",
       "Link": "Damage/Sump Dazannah",
       "Color": "#5B7067",
       "Positives": [
+        [
+          "Impact",
+          50
+        ],
         [
           "Tau",
           50
@@ -1922,7 +1948,8 @@
     "Cold": {
       "Sentient": 50,
       "Techrot": -50,
-      "Tenno Shield": -50
+      "Tenno Shield": -50,
+      "Fornax Drowners": 50
     },
     "Puncture": {
       "Orokin": 50,
@@ -1949,12 +1976,10 @@
       "Narmer": -50,
       "Corpus": 50
     },
-    "Impact": {
-      "Kuva Grineer": 50,
-      "Tenno Shield": -50,
-      "Anarchs": 50,
-      "Scaldra": 50,
-      "Grineer": 50
+    "Fornax Drowners": {
+      "Toxin": -50,
+      "Electricity": 50,
+      "Cold": 50
     },
     "Blast": {
       "Corpus Amalgam": -50,
@@ -1984,38 +2009,46 @@
     "Cinematic": {
       "Armor": 0
     },
+    "Electricity": {
+      "Corpus Amalgam": 50,
+      "Tenno Shield": -50,
+      "Anarchs": 50,
+      "The Murmur": 50,
+      "Fornax Drowners": 50
+    },
     "Armor": {
       "True": 0,
       "Finisher": 0,
       "Cinematic": 0
     },
-    "Electricity": {
-      "Corpus Amalgam": 50,
-      "The Murmur": 50,
-      "Tenno Shield": -50,
-      "Anarchs": 50
+    "Zariman": {
+      "Void": 50
     },
     "Scaldra": {
       "Gas": -50,
       "Corrosive": 50,
       "Impact": 50
     },
-    "Zariman": {
-      "Void": 50
+    "Radiation": {
+      "Tenno Shield": -50,
+      "Anarchs": -50,
+      "Sump Dazannah": -50,
+      "Orokin": -50,
+      "The Murmur": 50,
+      "Sentient": 50
     },
     "True": {
       "Armor": 0,
       "Shield": 0
     },
-    "Radiation": {
+    "Tau": {
       "Tenno Shield": -50,
-      "Anarchs": -50,
-      "Sentient": 50,
-      "Orokin": -50,
-      "The Murmur": 50
+      "Sump Dazannah": 50
     },
     "Sump Dazannah": {
-      "Tau": 50
+      "Tau": 50,
+      "Radiation": -50,
+      "Impact": 50
     },
     "Infested Deimos": {
       "Blast": 50,
@@ -2031,10 +2064,6 @@
       "Puncture": 50,
       "Viral": 50,
       "Radiation": -50
-    },
-    "Tau": {
-      "Tenno Shield": -50,
-      "Sump Dazannah": 50
     },
     "Viral": {
       "The Murmur": -50,
@@ -2058,14 +2087,22 @@
       "Toxin": 0,
       "Cold": -50
     },
-    "Infested": {
-      "Slash": 50,
-      "Heat": 50
-    },
     "Corrosive": {
       "Kuva Grineer": 50,
       "Tenno Shield": -50,
       "Sentient": -50,
+      "Scaldra": 50,
+      "Grineer": 50
+    },
+    "Infested": {
+      "Slash": 50,
+      "Heat": 50
+    },
+    "Impact": {
+      "Kuva Grineer": 50,
+      "Tenno Shield": -50,
+      "Anarchs": 50,
+      "Sump Dazannah": 50,
       "Scaldra": 50,
       "Grineer": 50
     },
@@ -2074,10 +2111,10 @@
       "Electricity": 50,
       "Magnetic": 50
     },
-    "Narmer": {
-      "Toxin": 50,
-      "Magnetic": -50,
-      "Slash": 50
+    "Toxin": {
+      "Narmer": 50,
+      "Tenno Shield": 0,
+      "Fornax Drowners": -50
     },
     "Gas": {
       "Tenno Shield": -50,
@@ -2085,9 +2122,10 @@
       "Scaldra": -50,
       "Infested Deimos": 50
     },
-    "Toxin": {
-      "Tenno Shield": 0,
-      "Narmer": 50
+    "Narmer": {
+      "Toxin": 50,
+      "Magnetic": -50,
+      "Slash": 50
     },
     "Grineer": {
       "Impact": 50,
@@ -2315,7 +2353,7 @@
       "ColorBorder": "#8d501c"
     },
     "Rend": {
-      "GlyphImage": "RendGlyph.png",
+      "GlyphImage": "EssentialRendGlyph.png",
       "Link": "Damage/Rend Damage",
       "Color": "#5d5d5d",
       "CSSBorderColorClass": "var(--dt-default-border-color)",
@@ -2328,7 +2366,7 @@
         "Increased odds of health orb and energy orb pickups"
       ],
       "InternalName": "DT_",
-      "Icon": "IconRend(xWhite).png",
+      "Icon": "DmgRendSmall64.png",
       "Types": [
         "Slash",
         "Tau"
@@ -2351,7 +2389,7 @@
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Bind": {
-      "GlyphImage": "BindGlyph.png",
+      "GlyphImage": "EssentialBindGlyph.png",
       "Link": "Damage/Bind Damage",
       "Color": "#5d5d5d",
       "CSSBorderColorClass": "var(--dt-default-border-color)",
@@ -2364,7 +2402,7 @@
         "Killed enemies pull in other enemies within 5 meters"
       ],
       "InternalName": "DT_",
-      "Icon": "IconBind(xWhite).png",
+      "Icon": "DmgBindSmall64.png",
       "Types": [
         "Impact",
         "Tau"
@@ -2444,7 +2482,8 @@
       "Color": "#17658c",
       "ProcInternalName": "PT_CHILLED",
       "Positives": [
-        "Sentient"
+        "Sentient",
+        "Fornax Drowners"
       ],
       "DarkModeColor": "#5bbcec",
       "CSSBackgroundColorClass": "var(--dt-cold-background-color)",
@@ -2578,7 +2617,8 @@
     },
     "Toxin": {
       "Negatives": [
-        "Tenno Shield"
+        "Tenno Shield",
+        "Fornax Drowners"
       ],
       "GlyphImage": "ToxinModBundleIcon.png",
       "Color": "#061",
@@ -2661,7 +2701,8 @@
         "Grineer",
         "Kuva Grineer",
         "Scaldra",
-        "Anarchs"
+        "Anarchs",
+        "Sump Dazannah"
       ],
       "CSSBackgroundColorClass": "var(--dt-impact-background-color)",
       "Name": "Impact",
@@ -2739,7 +2780,8 @@
       "Negatives": [
         "Orokin",
         "Tenno Shield",
-        "Anarchs"
+        "Anarchs",
+        "Sump Dazannah"
       ],
       "GlyphImage": "EssentialRadiationGlyph.png",
       "Color": "#806000",
@@ -2816,7 +2858,8 @@
       "Positives": [
         "Corpus Amalgam",
         "The Murmur",
-        "Anarchs"
+        "Anarchs",
+        "Fornax Drowners"
       ],
       "CSSBackgroundColorClass": "var(--dt-electricity-background-color)",
       "Name": "Electricity",
@@ -2837,7 +2880,7 @@
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Marrow": {
-      "GlyphImage": "MarrowGlyph.png",
+      "GlyphImage": "EssentialMarrowGlyph.png",
       "Link": "Damage/Marrow Damage",
       "Color": "#5d5d5d",
       "CSSBorderColorClass": "var(--dt-default-border-color)",
@@ -2850,7 +2893,7 @@
         "Damage dealt to the player is redirected to the afflicted enemy"
       ],
       "InternalName": "DT_",
-      "Icon": "IconMarrow(xWhite).png",
+      "Icon": "DmgMarrowSmall64.png",
       "Types": [
         "Puncture",
         "Tau"

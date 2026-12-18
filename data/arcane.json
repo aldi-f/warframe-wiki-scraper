@@ -534,14 +534,14 @@
     },
     "Shotgun Chipflip": {
       "Type": "Primary",
-      "Description": "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s.\r\nNon-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s.",
+      "Description": "Weak Point hits with 3 pellets: +150% Critical Hit Chance for 5s.\r\nNon-Weak Point hits with 3 pellets: +150% Critical Hit Damage for 5s.",
       "Link": "Shotgun Chipflip",
       "MaxRank": 5,
       "Rarity": "Rare",
       "Image": "ShotgunChipflip.png",
       "Name": "Shotgun Chipflip",
       "Introduced": "45",
-      "Dissolution": 24,
+      "Dissolution": 12,
       "IsRefreshable": true,
       "Icon": "ShotgunChipflip64x.png",
       "CodexSecret": false

@@ -2150,21 +2150,21 @@
           "DucatValue": 15,
           "Drops": {
             "Axi V8": "Common",
+            "Meso O3": "Common",
             "Neo N3": "Common",
             "Axi V1": "Common",
-            "Meso O3": "Common",
+            "Meso C16": "Common",
             "Lith F2": "Common"
           }
         },
         "Blueprint": {
-          "DucatValue": 25,
+          "DucatValue": 45,
           "Drops": {
-            "Axi V8": "Uncommon",
             "Meso S1": "Uncommon",
             "Lith F1": "Uncommon",
             "Axi L4": "Uncommon",
+            "Axi V8": "Uncommon",
             "Neo L9": "Uncommon",
-            "Meso C16": "Common",
             "Meso C2": "Uncommon"
           }
         },
@@ -2664,7 +2664,7 @@
       "IsVaulted": false,
       "Parts": {
         "Blueprint": {
-          "DucatValue": 25,
+          "DucatValue": 100,
           "Drops": {
             "Meso V18": "Rare",
             "Meso V12": "Rare",
@@ -3769,7 +3769,7 @@
           }
         },
         "Blueprint": {
-          "DucatValue": 15,
+          "DucatValue": 25,
           "Drops": {
             "Meso Z1": "Common",
             "Lith V2": "Common",
@@ -4219,10 +4219,11 @@
         "Chassis Blueprint": {
           "DucatValue": 15,
           "Drops": {
+            "Meso B10": "Common",
             "Neo F1": "Common",
             "Vanguard C1": "Common",
-            "Meso F2": "Common",
-            "Meso B10": "Common"
+            "Meso C16": "Common",
+            "Meso F2": "Common"
           }
         },
         "Systems Blueprint": {
@@ -4233,16 +4234,6 @@
             "Neo R7": "Uncommon",
             "Axi R4": "Uncommon",
             "Vanguard P1": "Uncommon"
-          }
-        },
-        "Neuroptics Blueprint": {
-          "DucatValue": 25,
-          "Drops": {
-            "Axi A27": "Common",
-            "Vanguard M1": "Common",
-            "Neo S5": "Common",
-            "Meso S14": "Uncommon",
-            "Meso F3": "Common"
           }
         },
         "Blueprint": {
@@ -4256,10 +4247,14 @@
             "Neo E1": "Rare"
           }
         },
-        "Chassis": {
-          "DucatValue": 15,
+        "Neuroptics Blueprint": {
+          "DucatValue": 25,
           "Drops": {
-            "Meso C16": "Common"
+            "Axi A27": "Common",
+            "Vanguard M1": "Common",
+            "Neo S5": "Common",
+            "Meso S14": "Uncommon",
+            "Meso F3": "Common"
           }
         }
       }
@@ -23372,8 +23367,7 @@
       "Introduced": "35.5.9"
     },
     "Meso V20": {
-      "Tier": "Meso",
-      "Introduced": "45.0",
+      "Vaulted": "45.0.2",
       "Name": "Meso V20",
       "Drops": [
         {
@@ -23407,7 +23401,9 @@
           "Item": "Vitrica Prime",
           "Rarity": "Rare"
         }
-      ]
+      ],
+      "Tier": "Meso",
+      "Introduced": "45.0"
     },
     "Neo S11": {
       "Vaulted": "25.3",
@@ -34940,12 +34936,12 @@
       "Name": "Meso C16",
       "Drops": [
         {
-          "Part": "Blueprint",
+          "Part": "Systems Blueprint",
           "Item": "Odonata Prime",
           "Rarity": "Common"
         },
         {
-          "Part": "Chassis",
+          "Part": "Chassis Blueprint",
           "Item": "Ember Prime",
           "Rarity": "Common"
         },

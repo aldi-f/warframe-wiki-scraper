@@ -682,6 +682,9 @@
     "Glory on High": {
       "Description": "Soar with destructive power. Use alternate-fire to detonate Judgments, causing an explosion of Jade Light. Enemies inside the Light's Judgment radius empower the explosion.",
       "Cost": 25,
+      "Augments": [
+        "Blazing Glory"
+      ],
       "Icon": "GloryOnHighIcon(xWhite).png",
       "Powersuit": "Jade",
       "Key": 4,
@@ -2532,10 +2535,10 @@
     },
     "Takedown": {
       "Description": "Command Brysko\u2019s trusty hound Laika to round up nearby enemies, slowly drawing them in. Damage to any ensnared foe is distributed to all those afflicted.",
-      "Cost": 0,
+      "Cost": 25,
       "Powersuit": "Brysko",
       "Key": 2,
-      "CardImage": "Takedownx256.png",
+      "CardImage": "TakedownIcon(xWhite).png",
       "Name": "Takedown",
       "Introduced": "45",
       "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundAbility",
@@ -3028,12 +3031,12 @@
     },
     "Corecracker": {
       "Description": "Brandish the Corecracker, Brysko\u2019s devastating Exalted revolver. Kill shots spawn an oversphere that targets nearby enemies with precision blasts of <DT_SENTIENT_COLOR>Tau Damage and Status Effect.",
-      "Cost": 0,
+      "Cost": 5,
       "Icon": "CorecrackerIcon(xWhite).png",
       "Powersuit": "Brysko",
       "Key": 4,
       "IsChanneled": true,
-      "CardImage": "Corecrackerx256.png",
+      "CardImage": "CorecrackerIcon(xWhite).png",
       "Name": "Corecracker",
       "Introduced": "45",
       "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoRevolverAbility",
@@ -3931,6 +3934,9 @@
     "Redline": {
       "Description": "Push Gauss' battery beyond the redline, supercharging his Abilities and setting Fire Rate, Attack Speed, Reload Speed, and Casting Speed into overdrive. When past the redline, bolts of arcing electricity dance periodically from Gauss, exploding en masse when the ability is deactivated.",
       "Cost": 100,
+      "Augments": [
+        "Redline Barrage"
+      ],
       "Powersuit": "Gauss",
       "Key": 4,
       "CardImage": "RedlineModx256.png",
@@ -4394,10 +4400,10 @@
     },
     "Blood Gambit": {
       "Description": "Finish the fight at any cost. With Blood Gambit active, upfront damage is reduced and the remainder is distributed as <DT_SLASH_COLOR>Slash Status Effect over time. Ability Attacks gain Life Steal and a large Multishot bonus. Kills have a chance to clear the <DT_SLASH_COLOR>Slash Status Effect.",
-      "Cost": 0,
+      "Cost": 50,
       "Powersuit": "Brysko",
       "Key": 3,
-      "CardImage": "BloodGambitx256.png",
+      "CardImage": "BloodGambitIcon(xWhite).png",
       "Name": "Blood Gambit",
       "Introduced": "45",
       "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoGritAbility",
@@ -4696,10 +4702,11 @@
     },
     "Deadman's Hand": {
       "Description": "Throw a volley of kinetic Portau cards, inflicting high <DT_ELECTRICITY_COLOR>Electricity Damage and Status Effect on nearby foes.",
-      "Cost": 0,
+      "Cost": 15,
+      "Subsumable": true,
       "Powersuit": "Brysko",
       "Key": 1,
-      "CardImage": "Deadman'sHandx256.png",
+      "CardImage": "Deadman'sHandIcon(xWhite).png",
       "Name": "Deadman's Hand",
       "Introduced": "45",
       "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoCardsAbility",
@@ -5642,6 +5649,9 @@
     "Rakhali's Cavalry": {
       "Description": "Phantom Kaithes charge forth, inflicting Viral Damage upon all in their path. Their attack strips the defenses of Doomed enemies.",
       "Cost": 100,
+      "Augments": [
+        "Rakhali's Charge"
+      ],
       "Powersuit": "Dagath",
       "Key": 4,
       "CardImage": "RakhalisCavalry.png",

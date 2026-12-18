@@ -810,6 +810,50 @@
       ],
       "CodexSecret": false
     },
+    "Venari Prime": {
+      "ProductCategory": "SpecialItems",
+      "Description": "Khora's will, Venari's fangs and claws.",
+      "Shield": 0,
+      "ExcludeFromCodex": true,
+      "Image": "VenariPrime.png",
+      "Category": "Pets",
+      "Armor": 450,
+      "Icon": "Venari130xWhite.png",
+      "SquadPortrait": "VenariPrimeLargePortrait.png",
+      "Type": "Kavat",
+      "Link": "Khora/Abilities#Passive",
+      "Tradable": false,
+      "Introduced": "31.7",
+      "CompatibilityTags": [
+        "KAVAT_MOD",
+        "VENARI_MOD"
+      ],
+      "SellPrice": 0,
+      "Attacks": [
+        {
+          "CritChance": 0.2,
+          "AttackName": "Venari Prime Claws",
+          "TotalDamage": 55,
+          "StatusChance": 0.2,
+          "Damage": {
+            "Slash": 55
+          },
+          "CritMultiplier": 2
+        }
+      ],
+      "Polarities": [
+        "Penjaga",
+        "Madurai",
+        "Vazarin",
+        "Naramon"
+      ],
+      "Health": 1050,
+      "Name": "Venari Prime",
+      "Stamina": 8,
+      "InternalName": "/Lotus/Powersuits/Khora/Kavat/KhoraPrimeKavatPowerSuit",
+      "Energy": 100,
+      "CodexSecret": false
+    },
     "Helios Prime": {
       "ProductCategory": "Sentinels",
       "Description": "This knowledge hungry protector defends its master with Deconstructor Prime.",
@@ -890,20 +934,20 @@
       ],
       "CodexSecret": false
     },
-    "Venari Prime": {
+    "Venari": {
       "ProductCategory": "SpecialItems",
-      "Description": "Khora's will, Venari's fangs and claws.",
+      "Description": "Khora's loyal Kavat. Her constant companion and protector.",
       "Shield": 0,
       "ExcludeFromCodex": true,
-      "Image": "VenariPrime.png",
+      "Image": "Venari.png",
       "Category": "Pets",
-      "Armor": 450,
+      "Armor": 350,
       "Icon": "Venari130xWhite.png",
-      "SquadPortrait": "VenariPrimeLargePortrait.png",
+      "SquadPortrait": "VenariLargePortrait.png",
       "Type": "Kavat",
       "Link": "Khora/Abilities#Passive",
       "Tradable": false,
-      "Introduced": "31.7",
+      "Introduced": "22.18",
       "CompatibilityTags": [
         "KAVAT_MOD",
         "VENARI_MOD"
@@ -912,11 +956,11 @@
       "Attacks": [
         {
           "CritChance": 0.2,
-          "AttackName": "Venari Prime Claws",
-          "TotalDamage": 55,
+          "AttackName": "Venari Claws",
+          "TotalDamage": 40,
           "StatusChance": 0.2,
           "Damage": {
-            "Slash": 55
+            "Slash": 40
           },
           "CritMultiplier": 2
         }
@@ -927,10 +971,10 @@
         "Vazarin",
         "Naramon"
       ],
-      "Health": 1050,
-      "Name": "Venari Prime",
+      "Health": 900,
+      "Name": "Venari",
       "Stamina": 8,
-      "InternalName": "/Lotus/Powersuits/Khora/Kavat/KhoraPrimeKavatPowerSuit",
+      "InternalName": "/Lotus/Powersuits/Khora/Kavat/KhoraKavatPowerSuit",
       "Energy": 100,
       "CodexSecret": false
     },
@@ -1015,50 +1059,6 @@
       ],
       "CodexSecret": false
     },
-    "Venari": {
-      "ProductCategory": "SpecialItems",
-      "Description": "Khora's loyal Kavat. Her constant companion and protector.",
-      "Shield": 0,
-      "ExcludeFromCodex": true,
-      "Image": "Venari.png",
-      "Category": "Pets",
-      "Armor": 350,
-      "Icon": "Venari130xWhite.png",
-      "SquadPortrait": "VenariLargePortrait.png",
-      "Type": "Kavat",
-      "Link": "Khora/Abilities#Passive",
-      "Tradable": false,
-      "Introduced": "22.18",
-      "CompatibilityTags": [
-        "KAVAT_MOD",
-        "VENARI_MOD"
-      ],
-      "SellPrice": 0,
-      "Attacks": [
-        {
-          "CritChance": 0.2,
-          "AttackName": "Venari Claws",
-          "TotalDamage": 40,
-          "StatusChance": 0.2,
-          "Damage": {
-            "Slash": 40
-          },
-          "CritMultiplier": 2
-        }
-      ],
-      "Polarities": [
-        "Penjaga",
-        "Madurai",
-        "Vazarin",
-        "Naramon"
-      ],
-      "Health": 900,
-      "Name": "Venari",
-      "Stamina": 8,
-      "InternalName": "/Lotus/Powersuits/Khora/Kavat/KhoraKavatPowerSuit",
-      "Energy": 100,
-      "CodexSecret": false
-    },
     "Vasca Kavat": {
       "ProductCategory": "KubrowPets",
       "Description": "A true child of the night, and a drinker of life.",
@@ -1097,6 +1097,82 @@
       "Stamina": 8,
       "InternalName": "/Lotus/Types/Game/CatbrowPet/VampireCatbrowPetPowerSuit",
       "Energy": 100,
+      "CodexSecret": false
+    },
+    "Taxon": {
+      "ProductCategory": "Sentinels",
+      "Description": "With 'Assault Mode' and 'Molecular Conversion' as default Precepts, Taxon protects its owner with shield restoration. Equipped with the Artax ice-beam.\r\n\r\nNote: This item requires two open slots.",
+      "ConsumeOnBuild": true,
+      "BuildQuantity": 1,
+      "BuildTime": 86400,
+      "Image": "Taxon.png",
+      "BuildPrice": 15000,
+      "Armor": 80,
+      "InternalName": "/Lotus/Types/Sentinels/SentinelPowersuits/TnSentinelCrossPowerSuit",
+      "Type": "Sentinel",
+      "Tradable": false,
+      "SquadPortrait": "TaxonLargePortrait.png",
+      "Energy": 100,
+      "Link": "Taxon",
+      "SkipBuildTimePrice": 30,
+      "Shield": 250,
+      "CompatibilityTags": [
+        "SENTINEL_MOD"
+      ],
+      "SellPrice": 5000,
+      "Polarities": [
+        "Penjaga",
+        "Penjaga",
+        "Penjaga",
+        "Penjaga"
+      ],
+      "Name": "Taxon",
+      "Health": 560,
+      "Introduced": "19.10",
+      "Stamina": 8,
+      "Category": "Sentinels",
+      "Components": [
+        {
+          "Image": "blueprint.png",
+          "Description": "With 'Assault Mode' and 'Molecular Conversion' as default Precepts, Taxon protects its owner with shield restoration. Equipped with the Artax ice-beam. Note: This item requires two open slots.",
+          "Tradable": false,
+          "Name": "Blueprint",
+          "InternalName": "/Lotus/Types/Recipes/SentinelRecipes/TnSentinelCrossBlueprint",
+          "ItemCount": 1
+        },
+        {
+          "Image": "ferrite.png",
+          "Description": "Alloy pellets used in Grineer manufacturing.Locations: Mercury, Earth, Lua, Neptune, and the Void.",
+          "Tradable": false,
+          "Name": "Ferrite",
+          "InternalName": "/Lotus/Types/Items/MiscItems/Ferrite",
+          "ItemCount": 500
+        },
+        {
+          "Image": "neurodes.png",
+          "Description": "Biotech sensor organ harvested from Infested entities.Locations: Earth, Lua, Eris, and Deimos.",
+          "Tradable": false,
+          "Name": "Neurodes",
+          "InternalName": "/Lotus/Types/Items/MiscItems/Neurode",
+          "ItemCount": 1
+        },
+        {
+          "Image": "polymer-bundle.png",
+          "Description": "A hard, thermoplastic casing. Manufactured by Corpus.Locations: Mercury, Venus, and Uranus.",
+          "Tradable": false,
+          "Name": "Polymer Bundle",
+          "InternalName": "/Lotus/Types/Items/MiscItems/PolymerBundle",
+          "ItemCount": 200
+        },
+        {
+          "Image": "rubedo.png",
+          "Description": "A jagged crystalline ore. Gives off radiant energy.Locations: Earth, Lua, Phobos, Europa, Pluto, Sedna, and the Void.",
+          "Tradable": false,
+          "Name": "Rubedo",
+          "InternalName": "/Lotus/Types/Items/MiscItems/Rubedo",
+          "ItemCount": 200
+        }
+      ],
       "CodexSecret": false
     },
     "Nautilus Prime": {
@@ -1179,80 +1255,45 @@
       ],
       "CodexSecret": false
     },
-    "Taxon": {
-      "ProductCategory": "Sentinels",
-      "Description": "With 'Assault Mode' and 'Molecular Conversion' as default Precepts, Taxon protects its owner with shield restoration. Equipped with the Artax ice-beam.\r\n\r\nNote: This item requires two open slots.",
-      "ConsumeOnBuild": true,
-      "BuildQuantity": 1,
-      "BuildTime": 86400,
-      "Image": "Taxon.png",
-      "BuildPrice": 15000,
-      "Armor": 80,
-      "InternalName": "/Lotus/Types/Sentinels/SentinelPowersuits/TnSentinelCrossPowerSuit",
-      "Type": "Sentinel",
+    "Sunika Kubrow": {
+      "ProductCategory": "KubrowPets",
+      "Description": "Once the value of Orokin guard-pets had been realized, Orokin scientists began experimenting with strains designed for combat. These were no longer household pets but superior war animals bred for ferocity and aggression.",
+      "Shield": 350,
+      "SellPrice": 0,
+      "Image": "SunikaKubrow.png",
+      "Category": "Pets",
+      "Armor": 300,
+      "Icon": "IconSunika.png",
+      "SquadPortrait": "SunikaKubrowLargePortrait.png",
+      "Link": "Sunika Kubrow",
+      "Type": "Kubrow",
       "Tradable": false,
-      "SquadPortrait": "TaxonLargePortrait.png",
-      "Energy": 100,
-      "Link": "Taxon",
-      "SkipBuildTimePrice": 30,
-      "Shield": 250,
       "CompatibilityTags": [
-        "SENTINEL_MOD"
+        "KUBROW_MOD"
       ],
-      "SellPrice": 5000,
-      "Polarities": [
-        "Penjaga",
-        "Penjaga",
-        "Penjaga",
-        "Penjaga"
-      ],
-      "Name": "Taxon",
-      "Health": 560,
-      "Introduced": "19.10",
-      "Stamina": 8,
-      "Category": "Sentinels",
-      "Components": [
+      "Introduced": "14",
+      "Attacks": [
         {
-          "Image": "blueprint.png",
-          "Description": "With 'Assault Mode' and 'Molecular Conversion' as default Precepts, Taxon protects its owner with shield restoration. Equipped with the Artax ice-beam. Note: This item requires two open slots.",
-          "Tradable": false,
-          "Name": "Blueprint",
-          "InternalName": "/Lotus/Types/Recipes/SentinelRecipes/TnSentinelCrossBlueprint",
-          "ItemCount": 1
-        },
-        {
-          "Image": "ferrite.png",
-          "Description": "Alloy pellets used in Grineer manufacturing.Locations: Mercury, Earth, Lua, Neptune, and the Void.",
-          "Tradable": false,
-          "Name": "Ferrite",
-          "InternalName": "/Lotus/Types/Items/MiscItems/Ferrite",
-          "ItemCount": 500
-        },
-        {
-          "Image": "neurodes.png",
-          "Description": "Biotech sensor organ harvested from Infested entities.Locations: Earth, Lua, Eris, and Deimos.",
-          "Tradable": false,
-          "Name": "Neurodes",
-          "InternalName": "/Lotus/Types/Items/MiscItems/Neurode",
-          "ItemCount": 1
-        },
-        {
-          "Image": "polymer-bundle.png",
-          "Description": "A hard, thermoplastic casing. Manufactured by Corpus.Locations: Mercury, Venus, and Uranus.",
-          "Tradable": false,
-          "Name": "Polymer Bundle",
-          "InternalName": "/Lotus/Types/Items/MiscItems/PolymerBundle",
-          "ItemCount": 200
-        },
-        {
-          "Image": "rubedo.png",
-          "Description": "A jagged crystalline ore. Gives off radiant energy.Locations: Earth, Lua, Phobos, Europa, Pluto, Sedna, and the Void.",
-          "Tradable": false,
-          "Name": "Rubedo",
-          "InternalName": "/Lotus/Types/Items/MiscItems/Rubedo",
-          "ItemCount": 200
+          "CritChance": 0.075,
+          "AttackName": "Sunika Claws",
+          "TotalDamage": 550,
+          "StatusChance": 0.075,
+          "Damage": {
+            "Slash": 550
+          },
+          "CritMultiplier": 3.5
         }
       ],
+      "Polarities": [
+        "Penjaga",
+        "Vazarin",
+        "Penjaga"
+      ],
+      "Health": 830,
+      "Name": "Sunika Kubrow",
+      "Stamina": 8,
+      "InternalName": "/Lotus/Types/Game/KubrowPet/HunterKubrowPetPowerSuit",
+      "Energy": 100,
       "CodexSecret": false
     },
     "Oloro Moa": {
@@ -1344,44 +1385,43 @@
       ],
       "Category": "Pets"
     },
-    "Sunika Kubrow": {
+    "Smeeta Kavat": {
       "ProductCategory": "KubrowPets",
-      "Description": "Once the value of Orokin guard-pets had been realized, Orokin scientists began experimenting with strains designed for combat. These were no longer household pets but superior war animals bred for ferocity and aggression.",
-      "Shield": 350,
+      "Description": "This sly feline is playful yet devious.",
+      "Shield": 230,
       "SellPrice": 0,
-      "Image": "SunikaKubrow.png",
+      "Image": "SmeetaKavat.png",
       "Category": "Pets",
       "Armor": 300,
-      "Icon": "IconSunika.png",
-      "SquadPortrait": "SunikaKubrowLargePortrait.png",
-      "Link": "Sunika Kubrow",
-      "Type": "Kubrow",
+      "Icon": "IconSmeeta.png",
+      "SquadPortrait": "SmeetaKavatLargePortrait.png",
+      "Link": "Smeeta Kavat",
+      "Type": "Kavat",
       "Tradable": false,
       "CompatibilityTags": [
-        "KUBROW_MOD"
+        "KAVAT_MOD"
       ],
-      "Introduced": "14",
+      "Introduced": "Specters of the Rail",
       "Attacks": [
         {
-          "CritChance": 0.075,
-          "AttackName": "Sunika Claws",
-          "TotalDamage": 550,
+          "CritChance": 0.2,
+          "AttackName": "Smeeta Claws",
+          "TotalDamage": 80,
           "StatusChance": 0.075,
           "Damage": {
-            "Slash": 550
+            "Slash": 80
           },
-          "CritMultiplier": 3.5
+          "CritMultiplier": 2
         }
       ],
       "Polarities": [
         "Penjaga",
-        "Vazarin",
         "Penjaga"
       ],
-      "Health": 830,
-      "Name": "Sunika Kubrow",
+      "Health": 390,
+      "Name": "Smeeta Kavat",
       "Stamina": 8,
-      "InternalName": "/Lotus/Types/Game/KubrowPet/HunterKubrowPetPowerSuit",
+      "InternalName": "/Lotus/Types/Game/CatbrowPet/CheshireCatbrowPetPowerSuit",
       "Energy": 100,
       "CodexSecret": false
     },
@@ -1717,46 +1757,6 @@
       ],
       "Category": "Pets"
     },
-    "Smeeta Kavat": {
-      "ProductCategory": "KubrowPets",
-      "Description": "This sly feline is playful yet devious.",
-      "Shield": 230,
-      "SellPrice": 0,
-      "Image": "SmeetaKavat.png",
-      "Category": "Pets",
-      "Armor": 300,
-      "Icon": "IconSmeeta.png",
-      "SquadPortrait": "SmeetaKavatLargePortrait.png",
-      "Link": "Smeeta Kavat",
-      "Type": "Kavat",
-      "Tradable": false,
-      "CompatibilityTags": [
-        "KAVAT_MOD"
-      ],
-      "Introduced": "Specters of the Rail",
-      "Attacks": [
-        {
-          "CritChance": 0.2,
-          "AttackName": "Smeeta Claws",
-          "TotalDamage": 80,
-          "StatusChance": 0.075,
-          "Damage": {
-            "Slash": 80
-          },
-          "CritMultiplier": 2
-        }
-      ],
-      "Polarities": [
-        "Penjaga",
-        "Penjaga"
-      ],
-      "Health": 390,
-      "Name": "Smeeta Kavat",
-      "Stamina": 8,
-      "InternalName": "/Lotus/Types/Game/CatbrowPet/CheshireCatbrowPetPowerSuit",
-      "Energy": 100,
-      "CodexSecret": false
-    },
     "Shade Prime": {
       "ProductCategory": "Sentinels",
       "Description": "Shade Prime specializes in stealth and comes locked and loaded with the Burst Laser Prime.\r\n\r\nTogether, you can dominate the shadows.",
@@ -1909,43 +1909,45 @@
       ],
       "Category": "Pets"
     },
-    "Medjay Predasite": {
-      "ProductCategory": "KubrowPets",
-      "Description": "These hard-charging, four-legged predators make formidable companions when in the field.",
-      "Shield": 350,
-      "SellPrice": 0,
-      "Image": "MedjayPredasite.png",
+    "Laika": {
+      "ProductCategory": "SpecialItems",
+      "Description": "Brysko rescued her from the trash heap where Entrati had consigned her; a fellow experiment, discarded and left for dead. Laika knows who saved her, and her Stena-Zix claws will tear through anything to protect him.",
+      "Shield": 275,
+      "ExcludeFromCodex": true,
+      "Image": "Laika.png",
       "Category": "Pets",
-      "Armor": 300,
-      "Icon": "IconMedjay.png",
-      "SquadPortrait": "MedjayPredasiteLargePortrait.png",
-      "Link": "Medjay Predasite",
-      "Type": "Predasite",
+      "Armor": 500,
+      "InternalName": "/Lotus/Powersuits/Brysko/Hound/BryskoHoundSuit",
+      "SquadPortrait": "LaikaLargePortrait.png",
+      "Link": "Laika",
+      "Type": "Hound",
       "Tradable": false,
-      "CompatibilityTags": [
-        "PREDASITE_MOD"
-      ],
-      "Introduced": "29",
+      "Stamina": 8,
+      "SellPrice": 0,
       "Attacks": [
         {
-          "CritChance": 0.1,
-          "AttackName": "Medjay Claws",
-          "TotalDamage": 350,
-          "StatusChance": 0.2,
+          "CritChance": 0.3,
+          "AttackName": "Stena-Zix",
+          "TotalDamage": 375,
+          "StatusChance": 0.25,
           "Damage": {
-            "Slash": 175,
-            "Viral": 175
+            "Puncture": 75,
+            "Slash": 225,
+            "Impact": 75
           },
           "CritMultiplier": 3
         }
       ],
       "Polarities": [
+        "Penjaga",
+        "Penjaga",
+        "Omni",
         "Penjaga"
       ],
-      "Health": 710,
-      "Name": "Medjay Predasite",
-      "Stamina": 8,
-      "InternalName": "/Lotus/Types/Friendly/Pets/CreaturePets/MedjayPredatorKubrowPetPowerSuit",
+      "Health": 750,
+      "Name": "Laika",
+      "Mastery": 0,
+      "Introduced": "45",
       "Energy": 100,
       "CodexSecret": false
     },
@@ -2022,6 +2024,85 @@
           "Name": "Scrap",
           "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/GenericFishScrapItem",
           "ItemCount": 40
+        }
+      ],
+      "CodexSecret": false
+    },
+    "Nautilus": {
+      "ProductCategory": "Sentinels",
+      "Description": "With 'Auto Omni' and 'Cordon' as default Precepts, this Sentinel is the ideal companion for long voyages aboard a Railjack.\r\n\r\nNote: This item requires two open slots.",
+      "ConsumeOnBuild": true,
+      "BuildQuantity": 1,
+      "BuildTime": 86400,
+      "Image": "Nautilus.png",
+      "BuildPrice": 15000,
+      "Armor": 80,
+      "InternalName": "/Lotus/Types/Sentinels/SentinelPowersuits/EmpyreanSentinelPowerSuit",
+      "Type": "Sentinel",
+      "Tradable": false,
+      "SquadPortrait": "NautilusLargePortrait.png",
+      "Energy": 100,
+      "Link": "Nautilus",
+      "SkipBuildTimePrice": 30,
+      "Shield": 250,
+      "CompatibilityTags": [
+        "SENTINEL_MOD"
+      ],
+      "SellPrice": 5000,
+      "Polarities": [
+        "Penjaga",
+        "Penjaga",
+        "Penjaga",
+        "Penjaga"
+      ],
+      "Name": "Nautilus",
+      "Health": 560,
+      "Introduced": "29.10",
+      "Stamina": 8,
+      "Category": "Sentinels",
+      "Components": [
+        {
+          "Image": "blueprint.png",
+          "Description": "With 'Auto Omni' and 'Cordon' as default Precepts, this Sentinel is the ideal companion for long voyages aboard a Railjack. Note: This item requires two open slots.",
+          "Tradable": true,
+          "Name": "Blueprint",
+          "InternalName": "/Lotus/Types/Recipes/SentinelRecipes/EmpyreanSentinelBlueprint",
+          "ItemCount": 1
+        },
+        {
+          "Image": "carapace.png",
+          "Description": "A sentinel-crafting component.",
+          "Tradable": true,
+          "Name": "Carapace",
+          "ItemCount": 1,
+          "ExcludeFromCodex": true,
+          "InternalName": "/Lotus/Types/Recipes/Weapons/WeaponParts/EmpyreanSentinelCarapace"
+        },
+        {
+          "Image": "cerebrum.png",
+          "Description": "A sentinel-crafting component.",
+          "Tradable": true,
+          "Name": "Cerebrum",
+          "ItemCount": 1,
+          "ExcludeFromCodex": true,
+          "InternalName": "/Lotus/Types/Recipes/Weapons/WeaponParts/EmpyreanSentinelCerebrum"
+        },
+        {
+          "Image": "nullstones.png",
+          "Description": "Nullstones do not conform to several laws of physics, making them highly prized for optimizing sensitive components.",
+          "Tradable": false,
+          "Name": "Nullstones",
+          "InternalName": "/Lotus/Types/Items/RailjackMiscItems/NullstonesRailjackItem",
+          "ItemCount": 5
+        },
+        {
+          "Image": "systems.png",
+          "Description": "A sentinel-crafting component.",
+          "Tradable": true,
+          "Name": "Systems",
+          "ItemCount": 1,
+          "ExcludeFromCodex": true,
+          "InternalName": "/Lotus/Types/Recipes/Weapons/WeaponParts/EmpyreanSentinelSystems"
         }
       ],
       "CodexSecret": false
@@ -2193,83 +2274,44 @@
       ],
       "Category": "Pets"
     },
-    "Nautilus": {
-      "ProductCategory": "Sentinels",
-      "Description": "With 'Auto Omni' and 'Cordon' as default Precepts, this Sentinel is the ideal companion for long voyages aboard a Railjack.\r\n\r\nNote: This item requires two open slots.",
-      "ConsumeOnBuild": true,
-      "BuildQuantity": 1,
-      "BuildTime": 86400,
-      "Image": "Nautilus.png",
-      "BuildPrice": 15000,
-      "Armor": 80,
-      "InternalName": "/Lotus/Types/Sentinels/SentinelPowersuits/EmpyreanSentinelPowerSuit",
-      "Type": "Sentinel",
+    "Medjay Predasite": {
+      "ProductCategory": "KubrowPets",
+      "Description": "These hard-charging, four-legged predators make formidable companions when in the field.",
+      "Shield": 350,
+      "SellPrice": 0,
+      "Image": "MedjayPredasite.png",
+      "Category": "Pets",
+      "Armor": 300,
+      "Icon": "IconMedjay.png",
+      "SquadPortrait": "MedjayPredasiteLargePortrait.png",
+      "Link": "Medjay Predasite",
+      "Type": "Predasite",
       "Tradable": false,
-      "SquadPortrait": "NautilusLargePortrait.png",
-      "Energy": 100,
-      "Link": "Nautilus",
-      "SkipBuildTimePrice": 30,
-      "Shield": 250,
       "CompatibilityTags": [
-        "SENTINEL_MOD"
+        "PREDASITE_MOD"
       ],
-      "SellPrice": 5000,
-      "Polarities": [
-        "Penjaga",
-        "Penjaga",
-        "Penjaga",
-        "Penjaga"
-      ],
-      "Name": "Nautilus",
-      "Health": 560,
-      "Introduced": "29.10",
-      "Stamina": 8,
-      "Category": "Sentinels",
-      "Components": [
+      "Introduced": "29",
+      "Attacks": [
         {
-          "Image": "blueprint.png",
-          "Description": "With 'Auto Omni' and 'Cordon' as default Precepts, this Sentinel is the ideal companion for long voyages aboard a Railjack. Note: This item requires two open slots.",
-          "Tradable": true,
-          "Name": "Blueprint",
-          "InternalName": "/Lotus/Types/Recipes/SentinelRecipes/EmpyreanSentinelBlueprint",
-          "ItemCount": 1
-        },
-        {
-          "Image": "carapace.png",
-          "Description": "A sentinel-crafting component.",
-          "Tradable": true,
-          "Name": "Carapace",
-          "ItemCount": 1,
-          "ExcludeFromCodex": true,
-          "InternalName": "/Lotus/Types/Recipes/Weapons/WeaponParts/EmpyreanSentinelCarapace"
-        },
-        {
-          "Image": "cerebrum.png",
-          "Description": "A sentinel-crafting component.",
-          "Tradable": true,
-          "Name": "Cerebrum",
-          "ItemCount": 1,
-          "ExcludeFromCodex": true,
-          "InternalName": "/Lotus/Types/Recipes/Weapons/WeaponParts/EmpyreanSentinelCerebrum"
-        },
-        {
-          "Image": "nullstones.png",
-          "Description": "Nullstones do not conform to several laws of physics, making them highly prized for optimizing sensitive components.",
-          "Tradable": false,
-          "Name": "Nullstones",
-          "InternalName": "/Lotus/Types/Items/RailjackMiscItems/NullstonesRailjackItem",
-          "ItemCount": 5
-        },
-        {
-          "Image": "systems.png",
-          "Description": "A sentinel-crafting component.",
-          "Tradable": true,
-          "Name": "Systems",
-          "ItemCount": 1,
-          "ExcludeFromCodex": true,
-          "InternalName": "/Lotus/Types/Recipes/Weapons/WeaponParts/EmpyreanSentinelSystems"
+          "CritChance": 0.1,
+          "AttackName": "Medjay Claws",
+          "TotalDamage": 350,
+          "StatusChance": 0.2,
+          "Damage": {
+            "Slash": 175,
+            "Viral": 175
+          },
+          "CritMultiplier": 3
         }
       ],
+      "Polarities": [
+        "Penjaga"
+      ],
+      "Health": 710,
+      "Name": "Medjay Predasite",
+      "Stamina": 8,
+      "InternalName": "/Lotus/Types/Friendly/Pets/CreaturePets/MedjayPredatorKubrowPetPowerSuit",
+      "Energy": 100,
       "CodexSecret": false
     },
     "Adarza Kavat": {

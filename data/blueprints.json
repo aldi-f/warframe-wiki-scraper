@@ -3487,6 +3487,111 @@
       "Result": "Glazio Mk III",
       "Credits": 10000
     },
+    "Vondar": {
+      "Name": "Vondar Blueprint",
+      "Time": 86400,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Name": "Barrel",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 540,
+                "Name": "Sentient Vitalizer"
+              },
+              {
+                "Type": "Resource",
+                "Count": 70,
+                "Name": "Lastbloom Signet"
+              },
+              {
+                "Type": "Resource",
+                "Count": 300,
+                "Name": "Hive-Drowned Core"
+              },
+              {
+                "Type": "Resource",
+                "Count": 40,
+                "Name": "Distilled Lashali"
+              }
+            ],
+            "Rush": 25,
+            "Time": 43200,
+            "Credits": 20000
+          }
+        },
+        {
+          "Name": "Receiver",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 120,
+                "Name": "Hydraulystic Fluid"
+              },
+              {
+                "Type": "Resource",
+                "Count": 70,
+                "Name": "Lastbloom Signet"
+              },
+              {
+                "Type": "Resource",
+                "Count": 15,
+                "Name": "Chimeric Distillate"
+              },
+              {
+                "Type": "Resource",
+                "Count": 150,
+                "Name": "Hive-Drowned Core"
+              }
+            ],
+            "Rush": 25,
+            "Time": 43200,
+            "Credits": 20000
+          }
+        },
+        {
+          "Name": "Stock",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 670,
+                "Name": "Sentient Vitalizer"
+              },
+              {
+                "Type": "Resource",
+                "Count": 75,
+                "Name": "Lastbloom Signet"
+              },
+              {
+                "Type": "Resource",
+                "Count": 70,
+                "Name": "Universal Amniotika"
+              },
+              {
+                "Type": "Resource",
+                "Count": 250,
+                "Name": "Hive-Drowned Core"
+              }
+            ],
+            "Rush": 25,
+            "Time": 43200,
+            "Credits": 20000
+          }
+        }
+      ],
+      "Result": "Vondar",
+      "Credits": 25000
+    },
     "Epitaph": {
       "Time": 43200,
       "MarketCost": 225,

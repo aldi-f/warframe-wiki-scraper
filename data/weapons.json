@@ -20689,75 +20689,114 @@
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
-  "Kuva Brakk": {
-    "Traits": [
-      "Grineer",
-      "Kuva Lich"
-    ],
-    "Link": "Kuva Brakk",
+  "Corecracker": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
-    "Class": "Shotgun Sidearm",
-    "MaxRank": 40,
-    "Tradable": 3,
-    "Slot": "Secondary",
+    "Class": "Exalted Weapon",
+    "MaxRank": 30,
     "GripType": "GUN_ONE_HAND",
-    "SellPrice": 5000,
-    "Introduced": "26",
+    "Users": [
+      "Brysko"
+    ],
+    "Introduced": "45",
     "Polarities": [
       "Naramon",
-      "Madurai"
+      "Omni"
     ],
-    "IsLichWeapon": true,
-    "InternalName": "/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Brakk/KuvaBrakk",
-    "AmmoType": "Secondary",
-    "Mastery": 13,
-    "Magazine": 11,
-    "_RetiredDisposition": 0.95,
-    "Accuracy": 7.7,
-    "Trigger": "Semi-Auto",
-    "ExilusPolarity": "Naramon",
+    "InternalName": "/Lotus/Powersuits/Brysko/BryskoRevolver",
+    "_IgnoreInMasteryCount": true,
+    "Slot": "Secondary",
+    "Traits": [
+      "Tenno"
+    ],
+    "Accuracy": 16,
+    "Trigger": "Semi-Auto / Mag Burst",
+    "Magazine": 8,
     "CompatibilityTags": [
-      "SECONDARYSHOTGUN"
+      "POWER_WEAPON",
+      "AOE"
     ],
-    "Reload": 1.1,
-    "AmmoPickup": 20,
-    "Image": "KuvaBrakk.png",
-    "Name": "Kuva Brakk",
+    "Reload": 2,
+    "AmmoPickup": 0,
+    "Link": "Corecracker (Weapon)",
+    "Name": "Corecracker",
+    "Image": "CorecrackerWeapon.png",
+    "Family": "Corecracker",
+    "AmmoMax": 0,
     "Attacks": [
       {
-        "StatusChance": 0.111,
-        "CritChance": 0.29,
-        "FireRate": 5,
-        "MinSpread": 9,
+        "ShotSpeed": 5000,
+        "CritChance": 0.4,
+        "StatusChance": 0.35,
+        "FireRate": 1.8333,
+        "Trigger": "Semi-Auto",
         "IsSilent": false,
-        "Falloff": {
-          "EndRange": 20,
-          "Reduction": 0.96,
-          "StartRange": 10
-        },
-        "Range": 300,
+        "MinSpread": 12,
         "AmmoCost": 1,
-        "Multishot": 10,
-        "MaxSpread": 17,
+        "Multishot": 1,
+        "MaxSpread": 0.5,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0.5,
-        "ShotType": "Hit-Scan",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
         "Damage": {
-          "Puncture": 3.75,
-          "Slash": 4.5,
-          "Impact": 6.75
+          "Puncture": 75,
+          "Slash": 75,
+          "Impact": 400
         },
-        "CritMultiplier": 2
+        "CritMultiplier": 3.5
+      },
+      {
+        "CritChance": 0.2,
+        "FireRate": 4.1667,
+        "BurstReloadDelay": 1,
+        "AttackIndex": 1,
+        "AttackName": "Alt-Fire",
+        "ShotType": "Projectile",
+        "CritMultiplier": 1.8,
+        "Trigger": "Mag Burst",
+        "BurstDelay": 0.1,
+        "AmmoCost": 1,
+        "MaxSpread": 0.5,
+        "ShotSpeed": 60,
+        "Multishot": 1,
+        "MinSpread": 12,
+        "PunchThrough": 0,
+        "StatusChance": 0.4,
+        "IsSilent": false,
+        "Damage": {
+          "Puncture": 25,
+          "Slash": 25,
+          "Impact": 25
+        }
+      },
+      {
+        "CritChance": 0.2,
+        "StatusChance": 0.4,
+        "IsSilent": false,
+        "MaxSpread": 0.5,
+        "Falloff": {
+          "EndRange": 4,
+          "StartRange": 4,
+          "Reduction": 0
+        },
+        "Range": 4,
+        "AmmoCost": 0,
+        "Multishot": 1,
+        "MinSpread": 12,
+        "AttackIndex": 1,
+        "AttackName": "Alt-Fire Radial Attack",
+        "PunchThrough": 0,
+        "ShotType": "AoE",
+        "Damage": {
+          "Puncture": 25,
+          "Slash": 25,
+          "Impact": 50
+        },
+        "CritMultiplier": 1.8
       }
     ],
-    "Family": "Brakk",
-    "AmmoMax": 210,
-    "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
-    ]
+    "AmmoType": "Secondary"
   },
   "Tenet Diplos": {
     "Magazine": 92,
@@ -25650,6 +25689,104 @@
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
+  "Zylok": {
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Pistol",
+    "IncarnonChargeGain": 1,
+    "MaxRank": 30,
+    "Traits": [
+      "Tenno"
+    ],
+    "GripType": "GUN_ONE_HAND",
+    "Tradable": 1,
+    "Introduced": "23.6",
+    "Slot": "Secondary",
+    "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/ConclaveLeverPistol/ConclaveLeverPistol",
+    "Magazine": 8,
+    "Image": "Zylok.png",
+    "IncarnonImage": "ZylokIncarnon.png",
+    "_RetiredDisposition": 1.25,
+    "Accuracy": 23.5,
+    "Trigger": "Duplex",
+    "ExilusPolarity": "Madurai",
+    "Mastery": 6,
+    "Reload": 1.2,
+    "AmmoPickup": 20,
+    "Link": "Zylok",
+    "Name": "Zylok",
+    "Attacks": [
+      {
+        "CritChance": 0.08,
+        "StatusChance": 0.26,
+        "FireRate": 1.8,
+        "MinSpread": 0.5,
+        "IsSilent": false,
+        "Range": 300,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 8,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 16.8,
+          "Slash": 78.4,
+          "Impact": 44.8
+        },
+        "CritMultiplier": 2
+      },
+      {
+        "CritChance": 0.2,
+        "FireRate": 1,
+        "Multishot": 1,
+        "AttackIndex": 2,
+        "AttackName": "Incarnon Form",
+        "ShotType": "Hitscan",
+        "CritMultiplier": 2,
+        "ChargeTime": 0.6,
+        "Accuracy": 100,
+        "Trigger": "Charge",
+        "AmmoCost": 1,
+        "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.4,
+        "IncarnonCharges": 12,
+        "Damage": {
+          "Puncture": 240,
+          "Impact": 160
+        }
+      },
+      {
+        "CritChance": 0.2,
+        "Falloff": {
+          "EndRange": 6,
+          "Reduction": 0.6,
+          "StartRange": 0
+        },
+        "Range": 6,
+        "FireRate": 1,
+        "Multishot": 1,
+        "StatusChance": 0.4,
+        "AttackIndex": 3,
+        "AttackName": "Incarnon Form Radial Attack",
+        "IsSilent": false,
+        "ShotType": "AoE",
+        "Damage": {
+          "Heat": 600
+        },
+        "CritMultiplier": 2
+      }
+    ],
+    "Family": "Zylok",
+    "AmmoMax": 210,
+    "Disposition": 1.2,
+    "AmmoType": "Secondary"
+  },
   "Sonicor": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -25881,104 +26018,6 @@
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
-  "Zylok": {
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Pistol",
-    "IncarnonChargeGain": 1,
-    "MaxRank": 30,
-    "Traits": [
-      "Tenno"
-    ],
-    "GripType": "GUN_ONE_HAND",
-    "Tradable": 1,
-    "Introduced": "23.6",
-    "Slot": "Secondary",
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/ConclaveLeverPistol/ConclaveLeverPistol",
-    "Magazine": 8,
-    "Image": "Zylok.png",
-    "IncarnonImage": "ZylokIncarnon.png",
-    "_RetiredDisposition": 1.25,
-    "Accuracy": 23.5,
-    "Trigger": "Duplex",
-    "ExilusPolarity": "Madurai",
-    "Mastery": 6,
-    "Reload": 1.2,
-    "AmmoPickup": 20,
-    "Link": "Zylok",
-    "Name": "Zylok",
-    "Attacks": [
-      {
-        "CritChance": 0.08,
-        "StatusChance": 0.26,
-        "FireRate": 1.8,
-        "MinSpread": 0.5,
-        "IsSilent": false,
-        "Range": 300,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "MaxSpread": 8,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Hit-Scan",
-        "Damage": {
-          "Puncture": 16.8,
-          "Slash": 78.4,
-          "Impact": 44.8
-        },
-        "CritMultiplier": 2
-      },
-      {
-        "CritChance": 0.2,
-        "FireRate": 1,
-        "Multishot": 1,
-        "AttackIndex": 2,
-        "AttackName": "Incarnon Form",
-        "ShotType": "Hitscan",
-        "CritMultiplier": 2,
-        "ChargeTime": 0.6,
-        "Accuracy": 100,
-        "Trigger": "Charge",
-        "AmmoCost": 1,
-        "IsSilent": false,
-        "MaxSpread": 0,
-        "MinSpread": 0,
-        "PunchThrough": 0,
-        "StatusChance": 0.4,
-        "IncarnonCharges": 12,
-        "Damage": {
-          "Puncture": 240,
-          "Impact": 160
-        }
-      },
-      {
-        "CritChance": 0.2,
-        "Falloff": {
-          "EndRange": 6,
-          "Reduction": 0.6,
-          "StartRange": 0
-        },
-        "Range": 6,
-        "FireRate": 1,
-        "Multishot": 1,
-        "StatusChance": 0.4,
-        "AttackIndex": 3,
-        "AttackName": "Incarnon Form Radial Attack",
-        "IsSilent": false,
-        "ShotType": "AoE",
-        "Damage": {
-          "Heat": 600
-        },
-        "CritMultiplier": 2
-      }
-    ],
-    "Family": "Zylok",
-    "AmmoMax": 210,
-    "Disposition": 1.2,
-    "AmmoType": "Secondary"
-  },
   "Zakti Prime": {
     "Conclave": false,
     "_TooltipAttackDisplay": 2,
@@ -26151,6 +26190,65 @@
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
+  "Viper": {
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Pistol",
+    "MaxRank": 30,
+    "Image": "Viper.png",
+    "GripType": "GUN_ONE_HAND",
+    "Users": [
+      "Shield Lancer",
+      "Seeker"
+    ],
+    "Introduced": "7.0",
+    "Polarities": [
+      "Naramon"
+    ],
+    "Traits": [
+      "Grineer"
+    ],
+    "InternalName": "/Lotus/Weapons/Grineer/GrineerPistol/GrineerLightPistol",
+    "Slot": "Secondary",
+    "SellPrice": 5000,
+    "Magazine": 14,
+    "_RetiredDisposition": 1.45,
+    "Accuracy": 15.4,
+    "Trigger": "Auto",
+    "ExilusPolarity": "Naramon",
+    "Mastery": 4,
+    "Reload": 0.7,
+    "AmmoPickup": 40,
+    "Link": "Viper",
+    "Name": "Viper",
+    "Attacks": [
+      {
+        "CritChance": 0.15,
+        "StatusChance": 0.11,
+        "FireRate": 14.38,
+        "MinSpread": 1.5,
+        "IsSilent": false,
+        "Range": 300,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 11.5,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 1.7,
+          "Slash": 5.1,
+          "Impact": 10.2
+        },
+        "CritMultiplier": 1.5
+      }
+    ],
+    "Family": "Viper",
+    "AmmoMax": 420,
+    "Disposition": 1.2,
+    "AmmoType": "Secondary"
+  },
   "Hystrix": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -26284,65 +26382,6 @@
       "/Lotus/Weapons/Tenno/Pistols/QuillDartgun/QuillDartgunInnateUpgrade"
     ]
   },
-  "Viper": {
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Pistol",
-    "MaxRank": 30,
-    "Image": "Viper.png",
-    "GripType": "GUN_ONE_HAND",
-    "Users": [
-      "Shield Lancer",
-      "Seeker"
-    ],
-    "Introduced": "7.0",
-    "Polarities": [
-      "Naramon"
-    ],
-    "Traits": [
-      "Grineer"
-    ],
-    "InternalName": "/Lotus/Weapons/Grineer/GrineerPistol/GrineerLightPistol",
-    "Slot": "Secondary",
-    "SellPrice": 5000,
-    "Magazine": 14,
-    "_RetiredDisposition": 1.45,
-    "Accuracy": 15.4,
-    "Trigger": "Auto",
-    "ExilusPolarity": "Naramon",
-    "Mastery": 4,
-    "Reload": 0.7,
-    "AmmoPickup": 40,
-    "Link": "Viper",
-    "Name": "Viper",
-    "Attacks": [
-      {
-        "CritChance": 0.15,
-        "StatusChance": 0.11,
-        "FireRate": 14.38,
-        "MinSpread": 1.5,
-        "IsSilent": false,
-        "Range": 300,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "MaxSpread": 11.5,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Hit-Scan",
-        "Damage": {
-          "Puncture": 1.7,
-          "Slash": 5.1,
-          "Impact": 10.2
-        },
-        "CritMultiplier": 1.5
-      }
-    ],
-    "Family": "Viper",
-    "AmmoMax": 420,
-    "Disposition": 1.2,
-    "AmmoType": "Secondary"
-  },
   "Vesper 77": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -26463,6 +26502,78 @@
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
+  "Tysis": {
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Pistol",
+    "MaxRank": 30,
+    "GripType": "GUN_ONE_HAND",
+    "Mastery": 9,
+    "Introduced": "11.7",
+    "Traits": [
+      "Infested"
+    ],
+    "Slot": "Secondary",
+    "InternalName": "/Lotus/Weapons/Infested/Pistols/InfestedDartPistol/InfestedDartPistol",
+    "SellPrice": 5000,
+    "Magazine": 11,
+    "Image": "Tysis.png",
+    "_RetiredDisposition": 1.45,
+    "Accuracy": 100,
+    "Trigger": "Semi-Auto",
+    "ExilusPolarity": "Madurai",
+    "CompatibilityTags": [
+      "PROJECTILE"
+    ],
+    "Reload": 1.2,
+    "AmmoPickup": 40,
+    "Link": "Tysis",
+    "Name": "Tysis",
+    "Attacks": [
+      {
+        "CritChance": 0.03,
+        "StatusChance": 0.5,
+        "FireRate": 2.5,
+        "ShotSpeed": 75,
+        "IsSilent": false,
+        "MinSpread": 0,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 0,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
+        "Damage": {
+          "Puncture": 23,
+          "Slash": 17,
+          "Impact": 9
+        },
+        "CritMultiplier": 1.5
+      },
+      {
+        "CritChance": 0.03,
+        "StatusChance": 0.5,
+        "AttackParentIndex": 1,
+        "FireRate": 0,
+        "EffectDuration": 2,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 2,
+        "AttackName": "Corrosive DoT",
+        "PunchThrough": 0,
+        "ShotType": "DoT",
+        "Damage": {
+          "Corrosive": 27
+        },
+        "CritMultiplier": 1.5
+      }
+    ],
+    "Family": "Tysis",
+    "AmmoMax": 210,
+    "Disposition": 1.2,
+    "AmmoType": "Secondary"
+  },
   "Fusilai": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -26545,77 +26656,64 @@
       "/Lotus/Weapons/Tenno/ThrowingWeapons/GlassKunai/GlassKunaiInnateUpgrade"
     ]
   },
-  "Tysis": {
+  "Twin Vipers Wraith": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
-    "Class": "Pistol",
+    "Class": "Dual Pistols",
     "MaxRank": 30,
-    "GripType": "GUN_ONE_HAND",
-    "Mastery": 9,
-    "Introduced": "11.7",
+    "Mastery": 7,
     "Traits": [
-      "Infested"
+      "Wraith",
+      "Invasion Reward",
+      "Grineer"
+    ],
+    "GripType": "DUAL_GUN_GUN",
+    "Tradable": 2,
+    "Introduced": "11.5",
+    "Polarities": [
+      "Naramon"
     ],
     "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Infested/Pistols/InfestedDartPistol/InfestedDartPistol",
+    "InternalName": "/Lotus/Weapons/Grineer/Pistols/WraithTwinVipers/WraithTwinVipers",
     "SellPrice": 5000,
-    "Magazine": 11,
-    "Image": "Tysis.png",
-    "_RetiredDisposition": 1.45,
-    "Accuracy": 100,
-    "Trigger": "Semi-Auto",
+    "Link": "Twin Vipers Wraith",
+    "AmmoType": "Secondary",
+    "_RetiredDisposition": 1.41,
+    "Accuracy": 11.1,
+    "Trigger": "Auto",
     "ExilusPolarity": "Madurai",
-    "CompatibilityTags": [
-      "PROJECTILE"
-    ],
-    "Reload": 1.2,
+    "Magazine": 40,
+    "Reload": 2,
     "AmmoPickup": 40,
-    "Link": "Tysis",
-    "Name": "Tysis",
+    "Image": "TwinVipersWraith.png",
+    "Name": "Twin Vipers Wraith",
     "Attacks": [
       {
-        "CritChance": 0.03,
-        "StatusChance": 0.5,
-        "FireRate": 2.5,
-        "ShotSpeed": 75,
+        "CritChance": 0.19,
+        "StatusChance": 0.09,
+        "FireRate": 25,
+        "MinSpread": 5,
         "IsSilent": false,
-        "MinSpread": 0,
+        "Range": 300,
         "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 0,
+        "MaxSpread": 13,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "PunchThrough": 0,
-        "ShotType": "Projectile",
+        "ShotType": "Hit-Scan",
         "Damage": {
-          "Puncture": 23,
-          "Slash": 17,
-          "Impact": 9
+          "Puncture": 1.8,
+          "Slash": 1.8,
+          "Impact": 14.4
         },
-        "CritMultiplier": 1.5
-      },
-      {
-        "CritChance": 0.03,
-        "StatusChance": 0.5,
-        "AttackParentIndex": 1,
-        "FireRate": 0,
-        "EffectDuration": 2,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 2,
-        "AttackName": "Corrosive DoT",
-        "PunchThrough": 0,
-        "ShotType": "DoT",
-        "Damage": {
-          "Corrosive": 27
-        },
-        "CritMultiplier": 1.5
+        "CritMultiplier": 2
       }
     ],
-    "Family": "Tysis",
-    "AmmoMax": 210,
+    "Family": "Twin Vipers",
+    "AmmoMax": 440,
     "Disposition": 1.2,
-    "AmmoType": "Secondary"
+    "CodexSecret": true
   },
   "Dual Toxocyst": {
     "Mastery": 11,
@@ -26877,64 +26975,72 @@
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
-  "Twin Vipers Wraith": {
+  "Twin Rogga": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
-    "Class": "Dual Pistols",
+    "Class": "Dual Shotguns",
     "MaxRank": 30,
-    "Mastery": 7,
     "Traits": [
-      "Wraith",
-      "Invasion Reward",
       "Grineer"
     ],
-    "GripType": "DUAL_GUN_GUN",
-    "Tradable": 2,
-    "Introduced": "11.5",
+    "Mastery": 9,
+    "GripType": "GUN_ONE_HAND",
+    "Users": [
+      "Kuva Guardian"
+    ],
+    "Introduced": "19.0",
     "Polarities": [
-      "Naramon"
+      "Naramon",
+      "Madurai"
     ],
     "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Grineer/Pistols/WraithTwinVipers/WraithTwinVipers",
+    "InternalName": "/Lotus/Weapons/Grineer/Pistols/GrnQueenGuardDualPistol/GrnQueenGuardDualPistols",
     "SellPrice": 5000,
-    "Link": "Twin Vipers Wraith",
-    "AmmoType": "Secondary",
-    "_RetiredDisposition": 1.41,
-    "Accuracy": 11.1,
-    "Trigger": "Auto",
+    "Magazine": 2,
+    "Image": "TwinRogga.png",
+    "_RetiredDisposition": 1.3,
+    "Accuracy": 8,
+    "Trigger": "Semi-Auto",
     "ExilusPolarity": "Madurai",
-    "Magazine": 40,
-    "Reload": 2,
-    "AmmoPickup": 40,
-    "Image": "TwinVipersWraith.png",
-    "Name": "Twin Vipers Wraith",
+    "CompatibilityTags": [
+      "SINGLESHOT"
+    ],
+    "Reload": 1.5,
+    "AmmoPickup": 20,
+    "Link": "Twin Rogga",
+    "Name": "Twin Rogga",
     "Attacks": [
       {
-        "CritChance": 0.19,
-        "StatusChance": 0.09,
-        "FireRate": 25,
-        "MinSpread": 5,
+        "StatusChance": 0.066,
+        "CritChance": 0.1,
+        "FireRate": 2.5,
+        "MinSpread": 10,
         "IsSilent": false,
+        "Falloff": {
+          "EndRange": 20,
+          "Reduction": 0.7872,
+          "StartRange": 10
+        },
         "Range": 300,
         "AmmoCost": 1,
-        "Multishot": 1,
-        "MaxSpread": 13,
+        "Multishot": 15,
+        "MaxSpread": 15,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "PunchThrough": 0,
         "ShotType": "Hit-Scan",
         "Damage": {
-          "Puncture": 1.8,
-          "Slash": 1.8,
-          "Impact": 14.4
+          "Puncture": 23.5,
+          "Slash": 4.7,
+          "Impact": 18.8
         },
         "CritMultiplier": 2
       }
     ],
-    "Family": "Twin Vipers",
-    "AmmoMax": 440,
+    "Family": "Twin Rogga",
+    "AmmoMax": 120,
     "Disposition": 1.2,
-    "CodexSecret": true
+    "AmmoType": "Secondary"
   },
   "Lato": {
     "Conclave": true,
@@ -27189,73 +27295,6 @@
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
-  "Twin Rogga": {
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Dual Shotguns",
-    "MaxRank": 30,
-    "Traits": [
-      "Grineer"
-    ],
-    "Mastery": 9,
-    "GripType": "GUN_ONE_HAND",
-    "Users": [
-      "Kuva Guardian"
-    ],
-    "Introduced": "19.0",
-    "Polarities": [
-      "Naramon",
-      "Madurai"
-    ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Grineer/Pistols/GrnQueenGuardDualPistol/GrnQueenGuardDualPistols",
-    "SellPrice": 5000,
-    "Magazine": 2,
-    "Image": "TwinRogga.png",
-    "_RetiredDisposition": 1.3,
-    "Accuracy": 8,
-    "Trigger": "Semi-Auto",
-    "ExilusPolarity": "Madurai",
-    "CompatibilityTags": [
-      "SINGLESHOT"
-    ],
-    "Reload": 1.5,
-    "AmmoPickup": 20,
-    "Link": "Twin Rogga",
-    "Name": "Twin Rogga",
-    "Attacks": [
-      {
-        "StatusChance": 0.066,
-        "CritChance": 0.1,
-        "FireRate": 2.5,
-        "MinSpread": 10,
-        "IsSilent": false,
-        "Falloff": {
-          "EndRange": 20,
-          "Reduction": 0.7872,
-          "StartRange": 10
-        },
-        "Range": 300,
-        "AmmoCost": 1,
-        "Multishot": 15,
-        "MaxSpread": 15,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Hit-Scan",
-        "Damage": {
-          "Puncture": 23.5,
-          "Slash": 4.7,
-          "Impact": 18.8
-        },
-        "CritMultiplier": 2
-      }
-    ],
-    "Family": "Twin Rogga",
-    "AmmoMax": 120,
-    "Disposition": 1.2,
-    "AmmoType": "Secondary"
-  },
   "Twin Gremlins": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -27314,60 +27353,85 @@
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
-  "Spectra Vandal": {
-    "Conclave": false,
+  "Lato Vandal": {
+    "MaxRank": 30,
+    "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
-    "MaxRank": 30,
-    "Mastery": 10,
+    "IncarnonChargeGain": 4,
     "Traits": [
-      "Corpus",
+      "Tenno",
       "Vandal"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
-    "Introduced": "25.0",
-    "Polarities": {},
+    "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Corpus/Pistols/CorpusModularPistol/Vandal/CrpLaserPistolVandal",
-    "SellPrice": 5000,
-    "Magazine": 80,
-    "Image": "SpectraVandal.png",
-    "_RetiredDisposition": 1.45,
-    "Accuracy": 100,
-    "Trigger": "Held",
-    "ExilusPolarity": "Madurai",
-    "CompatibilityTags": [
-      "BEAM"
+    "Introduced": "7.0",
+    "Polarities": [
+      "Madurai"
     ],
-    "Reload": 1.2,
+    "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistol/LatoVandal",
+    "Magazine": 15,
+    "Image": "LatoVandal.png",
+    "IncarnonImage": "LatoVandalIncarnon.png",
+    "_RetiredDisposition": 1.35,
+    "Accuracy": 23,
+    "Trigger": "Semi-Auto",
+    "ExilusPolarity": "Madurai",
+    "Mastery": 7,
+    "Reload": 1,
     "AmmoPickup": 40,
-    "Link": "Spectra Vandal",
-    "Name": "Spectra Vandal",
+    "Link": "Lato Vandal",
+    "Name": "Lato Vandal",
     "Attacks": [
       {
-        "CritChance": 0.2,
-        "StatusChance": 0.28,
-        "FireRate": 12,
-        "MinSpread": 0,
+        "CritChance": 0.26,
+        "StatusChance": 0.1,
+        "FireRate": 5,
+        "MinSpread": 0.2,
         "IsSilent": false,
-        "Range": 22,
-        "AmmoCost": 0.5,
+        "Range": 300,
+        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 0,
+        "MaxSpread": 8.5,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0.5,
+        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
         "Damage": {
-          "Puncture": 9.24,
-          "Slash": 12.76
+          "Puncture": 11.5,
+          "Slash": 27.6,
+          "Impact": 6.9
         },
-        "CritMultiplier": 2
+        "CritMultiplier": 2.4
+      },
+      {
+        "CritChance": 0.34,
+        "Range": 300,
+        "FireRate": 4,
+        "Multishot": 2,
+        "AttackIndex": 2,
+        "AttackName": "Incarnon Form",
+        "ShotType": "Hit-Scan",
+        "CritMultiplier": 3,
+        "Accuracy": 100,
+        "AmmoCost": 1,
+        "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0.8,
+        "StatusChance": 0.1,
+        "IncarnonCharges": 24,
+        "Damage": {
+          "Puncture": 19,
+          "Slash": 38,
+          "Impact": 19
+        }
       }
     ],
-    "Family": "Spectra",
-    "AmmoMax": 400,
+    "Family": "Lato",
+    "AmmoMax": 210,
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
@@ -27583,6 +27647,73 @@
     "DefaultUpgrades": [
       "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
     ]
+  },
+  "Tenet Cycron": {
+    "MaxRank": 40,
+    "GripType": "GUN_ONE_HAND",
+    "Introduced": "30.5",
+    "Polarities": [
+      "Naramon",
+      "Naramon"
+    ],
+    "InternalName": "/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBECycron/CrpBECycron",
+    "_RetiredDisposition": 0.7,
+    "Accuracy": 100,
+    "ExilusPolarity": "Naramon",
+    "Family": "Cycron",
+    "AmmoMax": 0,
+    "Disposition": 1.2,
+    "DefaultUpgrades": [
+      "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
+    ],
+    "ReloadRate": 40,
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Pistol",
+    "Image": "TenetCycron.png",
+    "ReloadStyle": "Regenerate",
+    "SellPrice": 5000,
+    "Slot": "Secondary",
+    "Tradable": 3,
+    "Traits": [
+      "Corpus",
+      "Tenet"
+    ],
+    "Trigger": "Held",
+    "ReloadDelay": 0.5,
+    "CompatibilityTags": [
+      "BEAM",
+      "BATTERY"
+    ],
+    "Reload": 1.5,
+    "AmmoPickup": 0,
+    "Link": "Tenet Cycron",
+    "Name": "Tenet Cycron",
+    "Magazine": 40,
+    "Mastery": 14,
+    "IsLichWeapon": true,
+    "Attacks": [
+      {
+        "CritChance": 0.2,
+        "StatusChance": 0.4,
+        "FireRate": 12,
+        "MinSpread": 0,
+        "IsSilent": false,
+        "Range": 28,
+        "AmmoCost": 0.5,
+        "Multishot": 1,
+        "MaxSpread": 0,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 1,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Heat": 22
+        },
+        "CritMultiplier": 1.8
+      }
+    ],
+    "AmmoType": "None"
   },
   "Balefire Charger Prime": {
     "Conclave": false,
@@ -27908,72 +28039,100 @@
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
-  "Tenet Cycron": {
-    "MaxRank": 40,
-    "GripType": "GUN_ONE_HAND",
-    "Introduced": "30.5",
-    "Polarities": [
-      "Naramon",
-      "Naramon"
-    ],
-    "InternalName": "/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBECycron/CrpBECycron",
-    "_RetiredDisposition": 0.7,
-    "Accuracy": 100,
-    "ExilusPolarity": "Naramon",
-    "Family": "Cycron",
-    "AmmoMax": 0,
-    "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
-    ],
-    "ReloadRate": 40,
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Pistol",
-    "Image": "TenetCycron.png",
-    "ReloadStyle": "Regenerate",
-    "SellPrice": 5000,
-    "Slot": "Secondary",
-    "Tradable": 3,
+  "Talons": {
+    "Conclave": true,
+    "_TooltipAttackDisplay": 2,
+    "Class": "Thrown",
+    "MaxRank": 30,
+    "Mastery": 8,
+    "GripType": "DUAL_GUN_GUN",
     "Traits": [
-      "Corpus",
-      "Tenet"
+      "Tenno"
     ],
-    "Trigger": "Held",
-    "ReloadDelay": 0.5,
+    "Introduced": "18.0",
+    "Polarities": [
+      "Madurai",
+      "Madurai"
+    ],
+    "Slot": "Secondary",
+    "InternalName": "/Lotus/Weapons/Tenno/ThrowingWeapons/U18ThrowingKnives/U18throwingknives",
+    "SellPrice": 5000,
+    "Magazine": 4,
+    "Image": "Talons.png",
+    "_RetiredDisposition": 1.44,
+    "Accuracy": 100,
+    "Trigger": "Active",
+    "ExilusPolarity": "Madurai",
     "CompatibilityTags": [
-      "BEAM",
-      "BATTERY"
+      "PROJECTILE",
+      "DEPLOYABLE",
+      "AOE",
+      "SINGLESHOT"
     ],
-    "Reload": 1.5,
-    "AmmoPickup": 0,
-    "Link": "Tenet Cycron",
-    "Name": "Tenet Cycron",
-    "Magazine": 40,
-    "Mastery": 14,
-    "IsLichWeapon": true,
+    "Reload": 1,
+    "AmmoPickup": 4,
+    "Link": "Talons",
+    "Name": "Talons",
     "Attacks": [
       {
-        "CritChance": 0.2,
-        "StatusChance": 0.4,
-        "FireRate": 12,
-        "MinSpread": 0,
-        "IsSilent": false,
-        "Range": 28,
-        "AmmoCost": 0.5,
-        "Multishot": 1,
-        "MaxSpread": 0,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 1,
-        "ShotType": "Hit-Scan",
-        "Damage": {
-          "Heat": 22
+        "CritChance": 0.22,
+        "Falloff": {
+          "EndRange": 4,
+          "Reduction": 0.5,
+          "StartRange": 0
         },
-        "CritMultiplier": 1.8
+        "Range": 4,
+        "FireRate": 3.33,
+        "Multishot": 1,
+        "AttackIndex": 1,
+        "AttackName": "Mid-Flight Detonation",
+        "ShotType": "AoE",
+        "CritMultiplier": 2,
+        "AmmoCost": 1,
+        "MaxSpread": 0,
+        "ShotSpeed": 60,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.26,
+        "IsSilent": false,
+        "Damage": {
+          "Blast": 120
+        }
+      },
+      {
+        "CritChance": 0.22,
+        "Falloff": {
+          "EndRange": 4,
+          "Reduction": 0.5,
+          "StartRange": 0
+        },
+        "Range": 4,
+        "FireRate": 3.33,
+        "Multishot": 1,
+        "AttackIndex": 2,
+        "AttackName": "Embedded Detonation",
+        "ShotType": "AoE",
+        "CritMultiplier": 2,
+        "AmmoCost": 1,
+        "IsSilent": false,
+        "ShotSpeed": 60,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.1,
+        "ForcedProcs": [
+          "Puncture",
+          "Ragdoll"
+        ],
+        "Damage": {
+          "Blast": 250
+        }
       }
     ],
-    "AmmoType": "None"
+    "Family": "Talons",
+    "AmmoMax": 12,
+    "Disposition": 1.2,
+    "AmmoType": "Secondary"
   },
   "Riot-848": {
     "Conclave": false,
@@ -28134,101 +28293,6 @@
       "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
     ]
   },
-  "Talons": {
-    "Conclave": true,
-    "_TooltipAttackDisplay": 2,
-    "Class": "Thrown",
-    "MaxRank": 30,
-    "Mastery": 8,
-    "GripType": "DUAL_GUN_GUN",
-    "Traits": [
-      "Tenno"
-    ],
-    "Introduced": "18.0",
-    "Polarities": [
-      "Madurai",
-      "Madurai"
-    ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/ThrowingWeapons/U18ThrowingKnives/U18throwingknives",
-    "SellPrice": 5000,
-    "Magazine": 4,
-    "Image": "Talons.png",
-    "_RetiredDisposition": 1.44,
-    "Accuracy": 100,
-    "Trigger": "Active",
-    "ExilusPolarity": "Madurai",
-    "CompatibilityTags": [
-      "PROJECTILE",
-      "DEPLOYABLE",
-      "AOE",
-      "SINGLESHOT"
-    ],
-    "Reload": 1,
-    "AmmoPickup": 4,
-    "Link": "Talons",
-    "Name": "Talons",
-    "Attacks": [
-      {
-        "CritChance": 0.22,
-        "Falloff": {
-          "EndRange": 4,
-          "Reduction": 0.5,
-          "StartRange": 0
-        },
-        "Range": 4,
-        "FireRate": 3.33,
-        "Multishot": 1,
-        "AttackIndex": 1,
-        "AttackName": "Mid-Flight Detonation",
-        "ShotType": "AoE",
-        "CritMultiplier": 2,
-        "AmmoCost": 1,
-        "MaxSpread": 0,
-        "ShotSpeed": 60,
-        "MinSpread": 0,
-        "PunchThrough": 0,
-        "StatusChance": 0.26,
-        "IsSilent": false,
-        "Damage": {
-          "Blast": 120
-        }
-      },
-      {
-        "CritChance": 0.22,
-        "Falloff": {
-          "EndRange": 4,
-          "Reduction": 0.5,
-          "StartRange": 0
-        },
-        "Range": 4,
-        "FireRate": 3.33,
-        "Multishot": 1,
-        "AttackIndex": 2,
-        "AttackName": "Embedded Detonation",
-        "ShotType": "AoE",
-        "CritMultiplier": 2,
-        "AmmoCost": 1,
-        "IsSilent": false,
-        "ShotSpeed": 60,
-        "MaxSpread": 0,
-        "MinSpread": 0,
-        "PunchThrough": 0,
-        "StatusChance": 0.1,
-        "ForcedProcs": [
-          "Puncture",
-          "Ragdoll"
-        ],
-        "Damage": {
-          "Blast": 250
-        }
-      }
-    ],
-    "Family": "Talons",
-    "AmmoMax": 12,
-    "Disposition": 1.2,
-    "AmmoType": "Secondary"
-  },
   "Stug": {
     "Slot": "Secondary",
     "Conclave": true,
@@ -28386,6 +28450,58 @@
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
+  "Stubba": {
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Pistol",
+    "MaxRank": 30,
+    "GripType": "GUN_ONE_HAND",
+    "Introduced": "22",
+    "Image": "Stubba.png",
+    "Traits": [
+      "Grineer"
+    ],
+    "InternalName": "/Lotus/Weapons/Grineer/Pistols/GrnUzi/GrnUziWeapon",
+    "Slot": "Secondary",
+    "SellPrice": 5000,
+    "Magazine": 57,
+    "_RetiredDisposition": 1.35,
+    "Accuracy": 16,
+    "Trigger": "Auto",
+    "ExilusPolarity": "Madurai",
+    "Mastery": 7,
+    "Reload": 1.3,
+    "AmmoPickup": 40,
+    "Link": "Stubba",
+    "Name": "Stubba",
+    "Attacks": [
+      {
+        "CritChance": 0.23,
+        "StatusChance": 0.13,
+        "FireRate": 6.33,
+        "MinSpread": 0.5,
+        "IsSilent": false,
+        "Range": 300,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 12,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 3.3,
+          "Slash": 15.51,
+          "Impact": 14.19
+        },
+        "CritMultiplier": 1.9
+      }
+    ],
+    "Family": "Stubba",
+    "AmmoMax": 399,
+    "Disposition": 1.2,
+    "AmmoType": "Secondary"
+  },
   "Akmagnus": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -28499,55 +28615,60 @@
       "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
     ]
   },
-  "Stubba": {
-    "Conclave": true,
+  "Spectra Vandal": {
+    "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "GripType": "GUN_ONE_HAND",
-    "Introduced": "22",
-    "Image": "Stubba.png",
+    "Mastery": 10,
     "Traits": [
-      "Grineer"
+      "Corpus",
+      "Vandal"
     ],
-    "InternalName": "/Lotus/Weapons/Grineer/Pistols/GrnUzi/GrnUziWeapon",
+    "GripType": "GUN_ONE_HAND",
+    "Tradable": 2,
+    "Introduced": "25.0",
+    "Polarities": {},
     "Slot": "Secondary",
+    "InternalName": "/Lotus/Weapons/Corpus/Pistols/CorpusModularPistol/Vandal/CrpLaserPistolVandal",
     "SellPrice": 5000,
-    "Magazine": 57,
-    "_RetiredDisposition": 1.35,
-    "Accuracy": 16,
-    "Trigger": "Auto",
+    "Magazine": 80,
+    "Image": "SpectraVandal.png",
+    "_RetiredDisposition": 1.45,
+    "Accuracy": 100,
+    "Trigger": "Held",
     "ExilusPolarity": "Madurai",
-    "Mastery": 7,
-    "Reload": 1.3,
+    "CompatibilityTags": [
+      "BEAM"
+    ],
+    "Reload": 1.2,
     "AmmoPickup": 40,
-    "Link": "Stubba",
-    "Name": "Stubba",
+    "Link": "Spectra Vandal",
+    "Name": "Spectra Vandal",
     "Attacks": [
       {
-        "CritChance": 0.23,
-        "StatusChance": 0.13,
-        "FireRate": 6.33,
-        "MinSpread": 0.5,
+        "CritChance": 0.2,
+        "StatusChance": 0.28,
+        "FireRate": 12,
+        "MinSpread": 0,
         "IsSilent": false,
-        "Range": 300,
-        "AmmoCost": 1,
+        "Range": 22,
+        "AmmoCost": 0.5,
         "Multishot": 1,
-        "MaxSpread": 12,
+        "MaxSpread": 0,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
+        "PunchThrough": 0.5,
         "ShotType": "Hit-Scan",
         "Damage": {
-          "Puncture": 3.3,
-          "Slash": 15.51,
-          "Impact": 14.19
+          "Puncture": 9.24,
+          "Slash": 12.76
         },
-        "CritMultiplier": 1.9
+        "CritMultiplier": 2
       }
     ],
-    "Family": "Stubba",
-    "AmmoMax": 399,
+    "Family": "Spectra",
+    "AmmoMax": 400,
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
@@ -28643,170 +28764,84 @@
       "/Lotus/Weapons/Corpus/Pistols/CrpIgniterPistol/CrpIgniterPistolInnateMod"
     ]
   },
-  "Pox": {
-    "Conclave": true,
+  "Noctua": {
+    "Conclave": false,
     "_TooltipAttackDisplay": 1,
-    "Class": "Thrown",
+    "Class": "Exalted Weapon",
     "MaxRank": 30,
-    "Mastery": 9,
-    "GripType": "DUAL_GUN_GUN",
-    "Traits": [
-      "Infested"
+    "GripType": "BOOK",
+    "Users": [
+      "Dante"
     ],
-    "Introduced": "Update: The Silver Grove",
+    "Introduced": "35.5",
     "Polarities": [
-      "Madurai",
+      "Naramon",
       "Madurai"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Infested/Pistols/InfProximityStars/InfProximityStars",
-    "SellPrice": 5000,
-    "Magazine": 4,
-    "Image": "Pox.png",
-    "_RetiredDisposition": 1.2,
+    "InternalName": "/Lotus/Powersuits/Pagemaster/ExaltedBook",
+    "_IgnoreInMasteryCount": true,
     "Accuracy": 100,
     "Trigger": "Auto",
-    "ExilusPolarity": "Naramon",
+    "Magazine": 0,
     "CompatibilityTags": [
-      "PROJECTILE",
-      "AOE",
-      "SINGLESHOT"
+      "POWER_WEAPON",
+      "AOE"
     ],
-    "Reload": 1,
-    "AmmoPickup": 4,
-    "Link": "Pox",
-    "Name": "Pox",
-    "Attacks": [
-      {
-        "CritChance": 0.01,
-        "StatusChance": 0.35,
-        "FireRate": 2.08,
-        "ShotSpeed": 30,
-        "IsSilent": true,
-        "MinSpread": 0,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "MaxSpread": 0,
-        "AttackIndex": 1,
-        "AttackName": "Spore Impact",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
-        "Damage": {
-          "Toxin": 50
-        },
-        "CritMultiplier": 2
-      },
-      {
-        "CritChance": 0.01,
-        "StatusChance": 0.35,
-        "Falloff": {
-          "EndRange": 2.5,
-          "Reduction": 0,
-          "StartRange": 0
-        },
-        "FireRate": 1,
-        "AttackParentIndex": 1,
-        "Range": 2.5,
-        "EffectDuration": 5,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 2,
-        "AttackName": "Poison Cloud",
-        "PunchThrough": 0,
-        "ShotType": "AoE",
-        "Damage": {
-          "Toxin": 20
-        },
-        "CritMultiplier": 2
-      }
-    ],
-    "Family": "Pox",
-    "AmmoMax": 20,
-    "Disposition": 1.2,
-    "AmmoType": "Secondary"
-  },
-  "Lex": {
-    "Slot": "Secondary",
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Pistol",
-    "IncarnonChargeGain": 2,
-    "MaxRank": 30,
+    "Reload": 0,
+    "AmmoPickup": 10,
     "Traits": [
       "Tenno"
     ],
-    "GripType": "GUN_ONE_HAND",
-    "Users": [
-      "Maroo"
-    ],
-    "Introduced": "Vanilla",
-    "Polarities": [
-      "Madurai"
-    ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Pistol/HeavyPistol",
-    "Magazine": 6,
-    "Image": "Lex.png",
-    "IncarnonImage": "LexIncarnon.png",
-    "_RetiredDisposition": 1.25,
-    "Accuracy": 16,
-    "Trigger": "Semi-Auto",
-    "ExilusPolarity": "Naramon",
-    "Mastery": 3,
-    "Reload": 2.35,
-    "AmmoPickup": 40,
-    "Link": "Lex",
-    "Name": "Lex",
+    "Name": "Noctua",
+    "Slot": "Secondary",
+    "Link": "Noctua (Weapon)",
+    "AmmoMax": 0,
+    "Image": "Noctua.png",
     "Attacks": [
       {
-        "CritChance": 0.2,
-        "StatusChance": 0.1,
-        "FireRate": 1.08,
-        "MinSpread": 0.5,
+        "CritChance": 0.3,
+        "StatusChance": 0.25,
+        "Trigger": "Auto",
         "IsSilent": false,
-        "Range": 300,
-        "AmmoCost": 1,
+        "ShotSpeed": 80,
+        "FireRate": 1.5,
         "Multishot": 1,
-        "MaxSpread": 12,
+        "MinSpread": 0,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Hit-Scan",
+        "MaxSpread": 0,
+        "ShotType": "Projectile",
         "Damage": {
-          "Puncture": 104,
-          "Slash": 13,
-          "Impact": 13
+          "Slash": 250
         },
         "CritMultiplier": 2
       },
       {
-        "CritChance": 0.3,
-        "FireRate": 0.67,
-        "Multishot": 1,
-        "AttackIndex": 2,
-        "AttackName": "Incarnon Form",
-        "ShotType": "Projectile",
-        "CritMultiplier": 3,
-        "Accuracy": 16,
-        "Trigger": "Semi-Auto",
-        "AmmoCost": 1,
+        "ShotSpeed": 35,
+        "CritChance": 0.45,
+        "StatusChance": 0.45,
         "IsSilent": false,
-        "ShotSpeed": 120,
-        "MaxSpread": 12,
-        "MinSpread": 0.5,
+        "Trigger": "Semi-Auto",
+        "Falloff": {
+          "EndRange": 20,
+          "Reduction": 0.8618,
+          "StartRange": 10
+        },
+        "MaxSpread": 0,
+        "FireRate": 1,
+        "Multishot": 1,
+        "MinSpread": 0,
+        "AttackIndex": 2,
+        "AttackName": "Active Attack",
         "PunchThrough": 1.4,
-        "StatusChance": 0.22,
-        "IncarnonCharges": 20,
+        "ShotType": "Projectile",
         "Damage": {
-          "Radiation": 700,
-          "Impact": 300
-        }
+          "Radiation": 1650,
+          "Impact": 1100
+        },
+        "CritMultiplier": 3
       }
-    ],
-    "Family": "Lex",
-    "AmmoMax": 210,
-    "Disposition": 1.2,
-    "AmmoType": "Secondary"
+    ]
   },
   "Regulators Prime": {
     "Conclave": true,
@@ -28970,6 +29005,88 @@
     ],
     "Family": "Cyanex",
     "AmmoMax": 210,
+    "Disposition": 1.2,
+    "AmmoType": "Secondary"
+  },
+  "Pox": {
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Thrown",
+    "MaxRank": 30,
+    "Mastery": 9,
+    "GripType": "DUAL_GUN_GUN",
+    "Traits": [
+      "Infested"
+    ],
+    "Introduced": "Update: The Silver Grove",
+    "Polarities": [
+      "Madurai",
+      "Madurai"
+    ],
+    "Slot": "Secondary",
+    "InternalName": "/Lotus/Weapons/Infested/Pistols/InfProximityStars/InfProximityStars",
+    "SellPrice": 5000,
+    "Magazine": 4,
+    "Image": "Pox.png",
+    "_RetiredDisposition": 1.2,
+    "Accuracy": 100,
+    "Trigger": "Auto",
+    "ExilusPolarity": "Naramon",
+    "CompatibilityTags": [
+      "PROJECTILE",
+      "AOE",
+      "SINGLESHOT"
+    ],
+    "Reload": 1,
+    "AmmoPickup": 4,
+    "Link": "Pox",
+    "Name": "Pox",
+    "Attacks": [
+      {
+        "CritChance": 0.01,
+        "StatusChance": 0.35,
+        "FireRate": 2.08,
+        "ShotSpeed": 30,
+        "IsSilent": true,
+        "MinSpread": 0,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 0,
+        "AttackIndex": 1,
+        "AttackName": "Spore Impact",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
+        "Damage": {
+          "Toxin": 50
+        },
+        "CritMultiplier": 2
+      },
+      {
+        "CritChance": 0.01,
+        "StatusChance": 0.35,
+        "Falloff": {
+          "EndRange": 2.5,
+          "Reduction": 0,
+          "StartRange": 0
+        },
+        "FireRate": 1,
+        "AttackParentIndex": 1,
+        "Range": 2.5,
+        "EffectDuration": 5,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 2,
+        "AttackName": "Poison Cloud",
+        "PunchThrough": 0,
+        "ShotType": "AoE",
+        "Damage": {
+          "Toxin": 20
+        },
+        "CritMultiplier": 2
+      }
+    ],
+    "Family": "Pox",
+    "AmmoMax": 20,
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
@@ -29387,85 +29504,6 @@
       "/Lotus/Weapons/Infested/Pistols/InfBeamPistol/InfBeamPistolReloadFromEmptyMod"
     ]
   },
-  "Noctua": {
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Exalted Weapon",
-    "MaxRank": 30,
-    "GripType": "BOOK",
-    "Users": [
-      "Dante"
-    ],
-    "Introduced": "35.5",
-    "Polarities": [
-      "Naramon",
-      "Madurai"
-    ],
-    "InternalName": "/Lotus/Powersuits/Pagemaster/ExaltedBook",
-    "_IgnoreInMasteryCount": true,
-    "Accuracy": 100,
-    "Trigger": "Auto",
-    "Magazine": 0,
-    "CompatibilityTags": [
-      "POWER_WEAPON",
-      "AOE"
-    ],
-    "Reload": 0,
-    "AmmoPickup": 10,
-    "Traits": [
-      "Tenno"
-    ],
-    "Name": "Noctua",
-    "Slot": "Secondary",
-    "Link": "Noctua (Weapon)",
-    "AmmoMax": 0,
-    "Image": "Noctua.png",
-    "Attacks": [
-      {
-        "CritChance": 0.3,
-        "StatusChance": 0.25,
-        "Trigger": "Auto",
-        "IsSilent": false,
-        "ShotSpeed": 80,
-        "FireRate": 1.5,
-        "Multishot": 1,
-        "MinSpread": 0,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "MaxSpread": 0,
-        "ShotType": "Projectile",
-        "Damage": {
-          "Slash": 250
-        },
-        "CritMultiplier": 2
-      },
-      {
-        "ShotSpeed": 35,
-        "CritChance": 0.45,
-        "StatusChance": 0.45,
-        "IsSilent": false,
-        "Trigger": "Semi-Auto",
-        "Falloff": {
-          "EndRange": 20,
-          "Reduction": 0.8618,
-          "StartRange": 10
-        },
-        "MaxSpread": 0,
-        "FireRate": 1,
-        "Multishot": 1,
-        "MinSpread": 0,
-        "AttackIndex": 2,
-        "AttackName": "Active Attack",
-        "PunchThrough": 1.4,
-        "ShotType": "Projectile",
-        "Damage": {
-          "Radiation": 1650,
-          "Impact": 1100
-        },
-        "CritMultiplier": 3
-      }
-    ]
-  },
   "Marelok": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -29522,62 +29560,6 @@
     ],
     "Family": "Marelok",
     "AmmoMax": 210,
-    "Disposition": 1.2,
-    "AmmoType": "Secondary"
-  },
-  "Aksomati": {
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Dual Pistols",
-    "MaxRank": 30,
-    "Image": "Aksomati.png",
-    "GripType": "DUAL_GUN_GUN",
-    "Traits": [
-      "Tenno"
-    ],
-    "Introduced": "16.3",
-    "Polarities": [
-      "Naramon"
-    ],
-    "Spool": 6,
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/SomaSidearm/AkimboSomaPistols",
-    "Slot": "Secondary",
-    "SellPrice": 5000,
-    "Magazine": 70,
-    "_RetiredDisposition": 1.25,
-    "Accuracy": 15.4,
-    "Trigger": "Auto-Spool",
-    "ExilusPolarity": "Naramon",
-    "Mastery": 9,
-    "Reload": 1.4,
-    "AmmoPickup": 40,
-    "Link": "Aksomati",
-    "Name": "Aksomati",
-    "Attacks": [
-      {
-        "CritChance": 0.24,
-        "StatusChance": 0.08,
-        "FireRate": 12.5,
-        "MinSpread": 5,
-        "IsSilent": false,
-        "Range": 300,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "MaxSpread": 8,
-        "AttackIndex": 1,
-        "AttackName": "Fully Spooled",
-        "PunchThrough": 0,
-        "ShotType": "Hit-Scan",
-        "Damage": {
-          "Puncture": 7.2,
-          "Slash": 9,
-          "Impact": 1.8
-        },
-        "CritMultiplier": 3
-      }
-    ],
-    "Family": "Aksomati",
-    "AmmoMax": 420,
     "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
@@ -29642,6 +29624,62 @@
     "AmmoMax": 210,
     "Disposition": 1.2,
     "CodexSecret": true
+  },
+  "Aksomati": {
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Dual Pistols",
+    "MaxRank": 30,
+    "Image": "Aksomati.png",
+    "GripType": "DUAL_GUN_GUN",
+    "Traits": [
+      "Tenno"
+    ],
+    "Introduced": "16.3",
+    "Polarities": [
+      "Naramon"
+    ],
+    "Spool": 6,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/SomaSidearm/AkimboSomaPistols",
+    "Slot": "Secondary",
+    "SellPrice": 5000,
+    "Magazine": 70,
+    "_RetiredDisposition": 1.25,
+    "Accuracy": 15.4,
+    "Trigger": "Auto-Spool",
+    "ExilusPolarity": "Naramon",
+    "Mastery": 9,
+    "Reload": 1.4,
+    "AmmoPickup": 40,
+    "Link": "Aksomati",
+    "Name": "Aksomati",
+    "Attacks": [
+      {
+        "CritChance": 0.24,
+        "StatusChance": 0.08,
+        "FireRate": 12.5,
+        "MinSpread": 5,
+        "IsSilent": false,
+        "Range": 300,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 8,
+        "AttackIndex": 1,
+        "AttackName": "Fully Spooled",
+        "PunchThrough": 0,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 7.2,
+          "Slash": 9,
+          "Impact": 1.8
+        },
+        "CritMultiplier": 3
+      }
+    ],
+    "Family": "Aksomati",
+    "AmmoMax": 420,
+    "Disposition": 1.2,
+    "AmmoType": "Secondary"
   },
   "Magnus Prime": {
     "Conclave": false,
@@ -29785,6 +29823,89 @@
         "Damage": {
           "Radiation": 800,
           "Impact": 400
+        }
+      }
+    ],
+    "Family": "Lex",
+    "AmmoMax": 210,
+    "Disposition": 1.2,
+    "AmmoType": "Secondary"
+  },
+  "Lex": {
+    "Slot": "Secondary",
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Pistol",
+    "IncarnonChargeGain": 2,
+    "MaxRank": 30,
+    "Traits": [
+      "Tenno"
+    ],
+    "GripType": "GUN_ONE_HAND",
+    "Users": [
+      "Maroo"
+    ],
+    "Introduced": "Vanilla",
+    "Polarities": [
+      "Madurai"
+    ],
+    "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistol/HeavyPistol",
+    "Magazine": 6,
+    "Image": "Lex.png",
+    "IncarnonImage": "LexIncarnon.png",
+    "_RetiredDisposition": 1.25,
+    "Accuracy": 16,
+    "Trigger": "Semi-Auto",
+    "ExilusPolarity": "Naramon",
+    "Mastery": 3,
+    "Reload": 2.35,
+    "AmmoPickup": 40,
+    "Link": "Lex",
+    "Name": "Lex",
+    "Attacks": [
+      {
+        "CritChance": 0.2,
+        "StatusChance": 0.1,
+        "FireRate": 1.08,
+        "MinSpread": 0.5,
+        "IsSilent": false,
+        "Range": 300,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 12,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 104,
+          "Slash": 13,
+          "Impact": 13
+        },
+        "CritMultiplier": 2
+      },
+      {
+        "CritChance": 0.3,
+        "FireRate": 0.67,
+        "Multishot": 1,
+        "AttackIndex": 2,
+        "AttackName": "Incarnon Form",
+        "ShotType": "Projectile",
+        "CritMultiplier": 3,
+        "Accuracy": 16,
+        "Trigger": "Semi-Auto",
+        "AmmoCost": 1,
+        "IsSilent": false,
+        "ShotSpeed": 120,
+        "MaxSpread": 12,
+        "MinSpread": 0.5,
+        "PunchThrough": 1.4,
+        "StatusChance": 0.22,
+        "IncarnonCharges": 20,
+        "Damage": {
+          "Radiation": 700,
+          "Impact": 300
         }
       }
     ],
@@ -29998,88 +30119,6 @@
     "Disposition": 1.2,
     "AmmoType": "None"
   },
-  "Lato Vandal": {
-    "MaxRank": 30,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Pistol",
-    "IncarnonChargeGain": 4,
-    "Traits": [
-      "Tenno",
-      "Vandal"
-    ],
-    "Tradable": 2,
-    "GripType": "GUN_ONE_HAND",
-    "Slot": "Secondary",
-    "Introduced": "7.0",
-    "Polarities": [
-      "Madurai"
-    ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Pistol/LatoVandal",
-    "Magazine": 15,
-    "Image": "LatoVandal.png",
-    "IncarnonImage": "LatoVandalIncarnon.png",
-    "_RetiredDisposition": 1.35,
-    "Accuracy": 23,
-    "Trigger": "Semi-Auto",
-    "ExilusPolarity": "Madurai",
-    "Mastery": 7,
-    "Reload": 1,
-    "AmmoPickup": 40,
-    "Link": "Lato Vandal",
-    "Name": "Lato Vandal",
-    "Attacks": [
-      {
-        "CritChance": 0.26,
-        "StatusChance": 0.1,
-        "FireRate": 5,
-        "MinSpread": 0.2,
-        "IsSilent": false,
-        "Range": 300,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "MaxSpread": 8.5,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Hit-Scan",
-        "Damage": {
-          "Puncture": 11.5,
-          "Slash": 27.6,
-          "Impact": 6.9
-        },
-        "CritMultiplier": 2.4
-      },
-      {
-        "CritChance": 0.34,
-        "Range": 300,
-        "FireRate": 4,
-        "Multishot": 2,
-        "AttackIndex": 2,
-        "AttackName": "Incarnon Form",
-        "ShotType": "Hit-Scan",
-        "CritMultiplier": 3,
-        "Accuracy": 100,
-        "AmmoCost": 1,
-        "IsSilent": false,
-        "MaxSpread": 0,
-        "MinSpread": 0,
-        "PunchThrough": 0.8,
-        "StatusChance": 0.1,
-        "IncarnonCharges": 24,
-        "Damage": {
-          "Puncture": 19,
-          "Slash": 38,
-          "Impact": 19
-        }
-      }
-    ],
-    "Family": "Lato",
-    "AmmoMax": 210,
-    "Disposition": 1.2,
-    "AmmoType": "Secondary"
-  },
   "Athodai Prime": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -30164,6 +30203,76 @@
     "Disposition": 1.2,
     "DefaultUpgrades": [
       "/Lotus/Weapons/Tenno/Pistols/PrimeAthodai/PrimeAthodaiInnateMod"
+    ]
+  },
+  "Kuva Brakk": {
+    "Traits": [
+      "Grineer",
+      "Kuva Lich"
+    ],
+    "Link": "Kuva Brakk",
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Shotgun Sidearm",
+    "MaxRank": 40,
+    "Tradable": 3,
+    "Slot": "Secondary",
+    "GripType": "GUN_ONE_HAND",
+    "SellPrice": 5000,
+    "Introduced": "26",
+    "Polarities": [
+      "Naramon",
+      "Madurai"
+    ],
+    "IsLichWeapon": true,
+    "InternalName": "/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Brakk/KuvaBrakk",
+    "AmmoType": "Secondary",
+    "Mastery": 13,
+    "Magazine": 11,
+    "_RetiredDisposition": 0.95,
+    "Accuracy": 7.7,
+    "Trigger": "Semi-Auto",
+    "ExilusPolarity": "Naramon",
+    "CompatibilityTags": [
+      "SECONDARYSHOTGUN"
+    ],
+    "Reload": 1.1,
+    "AmmoPickup": 20,
+    "Image": "KuvaBrakk.png",
+    "Name": "Kuva Brakk",
+    "Attacks": [
+      {
+        "StatusChance": 0.111,
+        "CritChance": 0.29,
+        "FireRate": 5,
+        "MinSpread": 9,
+        "IsSilent": false,
+        "Falloff": {
+          "EndRange": 20,
+          "Reduction": 0.96,
+          "StartRange": 10
+        },
+        "Range": 300,
+        "AmmoCost": 1,
+        "Multishot": 10,
+        "MaxSpread": 17,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0.5,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 3.75,
+          "Slash": 4.5,
+          "Impact": 6.75
+        },
+        "CritMultiplier": 2
+      }
+    ],
+    "Family": "Brakk",
+    "AmmoMax": 210,
+    "Disposition": 1.2,
+    "DefaultUpgrades": [
+      "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
     ]
   },
   "Despair": {
@@ -31628,12 +31737,16 @@
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "45",
-    "SlideAttack": 675,
+    "Polarities": [
+      "Madurai"
+    ],
     "InternalName": "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer",
-    "WindUp": 0.6,
-    "Link": "Rain & Shine",
     "Tradable": 0,
+    "WindUp": 0.6,
+    "StancePolarity": "Vazarin",
+    "Link": "Rain & Shine",
     "Slot": "Melee",
+    "SlideAttack": 675,
     "CompatibilityTags": [
       "FIST_STANCE"
     ],
@@ -63252,7 +63365,7 @@
     "Mastery": 0,
     "BlockAngle": 90
   },
-  "Pharaoh Claws": {
+  "Panzer Claws": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Claws (Beast)",
@@ -63260,14 +63373,56 @@
     "Image": "BeastClaws.png",
     "_IgnoreInMasteryCount": true,
     "Introduced": "37",
-    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/PharaohPredasitePetWeapon",
-    "Link": "Pharaoh Predasite",
+    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/PanzerVulpaphylaPetWeapon",
+    "Link": "Panzer Vulpaphyla",
+    "CompatibilityTags": [
+      "BEAST_WEAPON",
+      "KAVAT_WEAPON"
+    ],
+    "Users": [
+      "Panzer Vulpaphyla"
+    ],
+    "Attacks": [
+      {
+        "CritChance": 0.25,
+        "FireRate": 1,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "StatusChance": 0.125,
+        "Damage": {
+          "Slash": 45,
+          "Toxin": 45
+        },
+        "CritMultiplier": 2
+      }
+    ],
+    "Tradable": 5,
+    "Name": "Panzer Claws",
+    "Slot": "Beast",
+    "Family": "Panzer Claws",
+    "SellPrice": 0,
+    "Mastery": 0,
+    "BlockAngle": 90
+  },
+  "Raksa Claws": {
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Claws (Beast)",
+    "MaxRank": 30,
+    "Image": "BeastClaws.png",
+    "_IgnoreInMasteryCount": true,
+    "Introduced": "37",
+    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/RaksaPetWeapon",
+    "Link": "Raksa Kubrow",
     "CompatibilityTags": [
       "BEAST_WEAPON",
       "KUBROW_WEAPON"
     ],
     "Users": [
-      "Pharaoh Predasite"
+      "Raksa Kubrow"
     ],
     "Attacks": [
       {
@@ -63278,59 +63433,17 @@
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "PunchThrough": 0,
-        "StatusChance": 0.25,
+        "StatusChance": 0.2,
         "Damage": {
-          "Puncture": 162,
-          "Gas": 162
+          "Puncture": 250
         },
         "CritMultiplier": 2.5
       }
     ],
     "Tradable": 5,
-    "Name": "Pharaoh Claws",
+    "Name": "Raksa Claws",
     "Slot": "Beast",
-    "Family": "Pharaoh Claws",
-    "SellPrice": 0,
-    "Mastery": 0,
-    "BlockAngle": 90
-  },
-  "Sahasa Claws": {
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Claws (Beast)",
-    "MaxRank": 30,
-    "Image": "BeastClaws.png",
-    "_IgnoreInMasteryCount": true,
-    "Introduced": "37",
-    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/SahasaPetWeapon",
-    "Link": "Sahasa Kubrow",
-    "CompatibilityTags": [
-      "BEAST_WEAPON",
-      "KUBROW_WEAPON"
-    ],
-    "Users": [
-      "Sahasa Kubrow"
-    ],
-    "Attacks": [
-      {
-        "CritChance": 0.1,
-        "FireRate": 1,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "StatusChance": 0.05,
-        "Damage": {
-          "Impact": 300
-        },
-        "CritMultiplier": 3
-      }
-    ],
-    "Tradable": 5,
-    "Name": "Sahasa Claws",
-    "Slot": "Beast",
-    "Family": "Sahasa Claws",
+    "Family": "Raksa Claws",
     "SellPrice": 0,
     "Mastery": 0,
     "BlockAngle": 90
@@ -63402,6 +63515,47 @@
     "AmmoMax": "inf",
     "Disposition": 1.2,
     "AmmoType": "None"
+  },
+  "Sahasa Claws": {
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Claws (Beast)",
+    "MaxRank": 30,
+    "Image": "BeastClaws.png",
+    "_IgnoreInMasteryCount": true,
+    "Introduced": "37",
+    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/SahasaPetWeapon",
+    "Link": "Sahasa Kubrow",
+    "CompatibilityTags": [
+      "BEAST_WEAPON",
+      "KUBROW_WEAPON"
+    ],
+    "Users": [
+      "Sahasa Kubrow"
+    ],
+    "Attacks": [
+      {
+        "CritChance": 0.1,
+        "FireRate": 1,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "StatusChance": 0.05,
+        "Damage": {
+          "Impact": 300
+        },
+        "CritMultiplier": 3
+      }
+    ],
+    "Tradable": 5,
+    "Name": "Sahasa Claws",
+    "Slot": "Beast",
+    "Family": "Sahasa Claws",
+    "SellPrice": 0,
+    "Mastery": 0,
+    "BlockAngle": 90
   },
   "Venari Claws": {
     "Conclave": false,
@@ -63604,7 +63758,7 @@
     "Disposition": 1.2,
     "AmmoType": "None"
   },
-  "Raksa Claws": {
+  "Pharaoh Claws": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Claws (Beast)",
@@ -63612,14 +63766,14 @@
     "Image": "BeastClaws.png",
     "_IgnoreInMasteryCount": true,
     "Introduced": "37",
-    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/RaksaPetWeapon",
-    "Link": "Raksa Kubrow",
+    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/PharaohPredasitePetWeapon",
+    "Link": "Pharaoh Predasite",
     "CompatibilityTags": [
       "BEAST_WEAPON",
       "KUBROW_WEAPON"
     ],
     "Users": [
-      "Raksa Kubrow"
+      "Pharaoh Predasite"
     ],
     "Attacks": [
       {
@@ -63630,17 +63784,18 @@
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "PunchThrough": 0,
-        "StatusChance": 0.2,
+        "StatusChance": 0.25,
         "Damage": {
-          "Puncture": 250
+          "Puncture": 162,
+          "Gas": 162
         },
         "CritMultiplier": 2.5
       }
     ],
     "Tradable": 5,
-    "Name": "Raksa Claws",
+    "Name": "Pharaoh Claws",
     "Slot": "Beast",
-    "Family": "Raksa Claws",
+    "Family": "Pharaoh Claws",
     "SellPrice": 0,
     "Mastery": 0,
     "BlockAngle": 90
@@ -63950,44 +64105,49 @@
     "Mastery": 0,
     "BlockAngle": 90
   },
-  "Panzer Claws": {
+  "Stena-Zix": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
-    "Class": "Claws (Beast)",
+    "Class": "Melee",
     "MaxRank": 30,
-    "Image": "BeastClaws.png",
+    "Image": "Stena-Zix.png",
     "_IgnoreInMasteryCount": true,
-    "Introduced": "37",
-    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/PanzerVulpaphylaPetWeapon",
-    "Link": "Panzer Vulpaphyla",
+    "Introduced": "45",
+    "Polarities": [
+      "Naramon",
+      "Omni"
+    ],
+    "InternalName": "/Lotus/Powersuits/Brysko/Hound/BryskoHoundWeapon",
+    "Link": "Laika",
     "CompatibilityTags": [
-      "BEAST_WEAPON",
-      "KAVAT_WEAPON"
+      "HOUND_WEAPON",
+      "NO_HEAVY_ATTACK"
     ],
     "Users": [
-      "Panzer Vulpaphyla"
+      "Laika"
     ],
     "Attacks": [
       {
-        "CritChance": 0.25,
+        "CritChance": 0.3,
         "FireRate": 1,
         "Multishot": 1,
         "IsSilent": false,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "PunchThrough": 0,
-        "StatusChance": 0.125,
+        "StatusChance": 0.25,
         "Damage": {
-          "Slash": 45,
-          "Toxin": 45
+          "Puncture": 75,
+          "Slash": 225,
+          "Impact": 75
         },
-        "CritMultiplier": 2
+        "CritMultiplier": 3
       }
     ],
     "Tradable": 5,
-    "Name": "Panzer Claws",
-    "Slot": "Beast",
-    "Family": "Panzer Claws",
+    "Name": "Stena-Zix",
+    "Slot": "Hound",
+    "Family": "Stena-Zix",
     "SellPrice": 0,
     "Mastery": 0,
     "BlockAngle": 90
